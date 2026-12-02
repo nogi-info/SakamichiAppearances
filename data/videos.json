@@ -2,10 +2,10 @@
  "meta": {
   "collected_total": 5011,
   "official": 31,
-  "appearance": 217,
-  "excluded_not_legit_or_noise": 4752,
-  "excluded_user": 10,
-  "held_no_member_match": 1
+  "appearance": 218,
+  "excluded_not_legit_or_noise": 4751,
+  "excluded_user": 11,
+  "held_no_member_match": 0
  },
  "videos": [
   {
@@ -368,6 +368,27 @@
    "views": 86753,
    "likes": 1392,
    "comments": 22,
+   "stats_at": "2026-12-02T17:56:59.220099+09:00",
+   "oar": null,
+   "is_short": false
+  },
+  {
+   "video_id": "mE_LKMKKfCs",
+   "title": "🔵独自【井上和】 舞台『千と千尋の神隠し』新キャスト登壇！千尋役7人体制でワールドツアー決定【THE TIME, 放送】",
+   "url": "https://www.youtube.com/watch?v=mE_LKMKKfCs",
+   "thumbnail": "https://i.ytimg.com/vi/mE_LKMKKfCs/mqdefault.jpg",
+   "channel_id": "UC10yrUCYhfXiFp6f0HseMNQ",
+   "channel_title": "【公式】TBS芸能&情報まとめ",
+   "published_at": "2026-12-01T10:37:58Z",
+   "category": "appearance",
+   "members": [
+    "井上和"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 7779,
+   "likes": 72,
+   "comments": 5,
    "stats_at": "2026-12-02T17:56:59.220099+09:00",
    "oar": null,
    "is_short": false
