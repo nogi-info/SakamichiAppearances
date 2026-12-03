@@ -48,7 +48,7 @@
    "comments": 0,
    "stats_at": "2026-12-02T17:56:59.220099+09:00",
    "oar": null,
-   "is_short": false
+   "is_short": true
   },
   {
    "video_id": "ag1orpd57Js",
@@ -202,7 +202,7 @@
     1080,
     1920
    ],
-   "is_short": false
+   "is_short": true
   },
   {
    "video_id": "CVhUm-YzXV4",
@@ -299,7 +299,7 @@
     1080,
     1920
    ],
-   "is_short": false
+   "is_short": true
   },
   {
    "video_id": "94hzVnyESjU",
@@ -324,7 +324,7 @@
    "comments": 35,
    "stats_at": "2026-12-02T17:56:59.220099+09:00",
    "oar": null,
-   "is_short": false
+   "is_short": true
   },
   {
    "video_id": "Bhh-FwympiM",
@@ -345,7 +345,7 @@
    "comments": 15,
    "stats_at": "2026-12-02T17:56:59.220099+09:00",
    "oar": null,
-   "is_short": false
+   "is_short": true
   },
   {
    "video_id": "tzyAgvnoPH4",
@@ -370,7 +370,7 @@
    "comments": 22,
    "stats_at": "2026-12-02T17:56:59.220099+09:00",
    "oar": null,
-   "is_short": false
+   "is_short": true
   },
   {
    "video_id": "mE_LKMKKfCs",
@@ -416,7 +416,7 @@
    "comments": 31,
    "stats_at": "2026-12-02T17:56:59.220099+09:00",
    "oar": null,
-   "is_short": false
+   "is_short": true
   },
   {
    "video_id": "o1r4qlTmbns",
@@ -440,7 +440,7 @@
     1080,
     1920
    ],
-   "is_short": false
+   "is_short": true
   },
   {
    "video_id": "Lvf28DcUrKU",
@@ -767,7 +767,7 @@
    "comments": 16,
    "stats_at": "2026-12-02T17:56:59.220099+09:00",
    "oar": null,
-   "is_short": false
+   "is_short": true
   },
   {
    "video_id": "lmxTV3-o4iM",
