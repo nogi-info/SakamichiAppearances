@@ -1,8 +1,8 @@
 {
  "meta": {
-  "collected_total": 5574,
+  "collected_total": 5575,
   "official": 33,
-  "appearance": 225,
+  "appearance": 226,
   "excluded_not_legit_or_noise": 5305,
   "excluded_user": 11,
   "held_no_member_match": 0
@@ -643,6 +643,29 @@
     1920
    ],
    "is_short": true
+  },
+  {
+   "video_id": "wA0ZKZDlgac",
+   "title": "【日向坂46】山下・正源司が過激派ラーメン組織に潜入調査｜『アナザーゾーン』ABEMAで無料配信中",
+   "url": "https://www.youtube.com/watch?v=wA0ZKZDlgac",
+   "thumbnail": "https://i.ytimg.com/vi/wA0ZKZDlgac/mqdefault.jpg",
+   "channel_id": "UC9OvLVXb-okaVtoK9V8Biwg",
+   "channel_title": "ABEMA バラエティ【公式】",
+   "published_at": "2026-12-01T10:00:01Z",
+   "category": "appearance",
+   "members": [
+    "白石麻衣",
+    "山下葉留花",
+    "正源司陽子"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 149432,
+   "likes": 1752,
+   "comments": 119,
+   "stats_at": "2026-12-03T21:10:54.516589+09:00",
+   "oar": null,
+   "is_short": false
   },
   {
    "video_id": "Lvf28DcUrKU",
