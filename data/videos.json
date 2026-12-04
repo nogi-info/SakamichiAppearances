@@ -2,8 +2,8 @@
  "meta": {
   "collected_total": 6097,
   "official": 33,
-  "appearance": 240,
-  "excluded_not_legit_or_noise": 5813,
+  "appearance": 237,
+  "excluded_not_legit_or_noise": 5816,
   "excluded_user": 11,
   "held_no_member_match": 0
  },
@@ -144,27 +144,6 @@
    "is_short": false
   },
   {
-   "video_id": "TfirPj3Uhzg",
-   "title": "生駒里奈さん、生駒警察署一日署長に！",
-   "url": "https://www.youtube.com/watch?v=TfirPj3Uhzg",
-   "thumbnail": "https://i.ytimg.com/vi/TfirPj3Uhzg/mqdefault.jpg",
-   "channel_id": "UCMCmmNKlzXNuS_N96h5wS0A",
-   "channel_title": "コムちゃんねる",
-   "published_at": "2026-12-03T14:17:21Z",
-   "category": "appearance",
-   "members": [
-    "生駒里奈"
-   ],
-   "broadcast_content": "none",
-   "scheduled_start_time": null,
-   "views": 532,
-   "likes": 1,
-   "comments": 0,
-   "stats_at": "2026-12-04T17:57:15.205596+09:00",
-   "oar": null,
-   "is_short": true
-  },
-  {
    "video_id": "g37E4nD7FWE",
    "title": "好きになる瞬間はいつもこんな時  川後陽菜 & YONAKA Band『銀河鉄道、メテオ行き』（2nd EP『Meteor』収録）",
    "url": "https://www.youtube.com/watch?v=g37E4nD7FWE",
@@ -271,30 +250,6 @@
    "stats_at": "2026-12-04T17:57:15.205596+09:00",
    "oar": [
     1080,
-    1920
-   ],
-   "is_short": true
-  },
-  {
-   "video_id": "W0wGv4dwVXA",
-   "title": "【睡眠が命】山下美月に聞く「いい仕事」をするためのマイルール #山下美月 #仕事 #キャリア #Womantype",
-   "url": "https://www.youtube.com/watch?v=W0wGv4dwVXA",
-   "thumbnail": "https://i.ytimg.com/vi/W0wGv4dwVXA/mqdefault.jpg",
-   "channel_id": "UCoYQGDBTu45azkRDxCxLYeQ",
-   "channel_title": "Woman type公式チャンネル",
-   "published_at": "2026-12-03T04:32:08Z",
-   "category": "appearance",
-   "members": [
-    "山下美月"
-   ],
-   "broadcast_content": "none",
-   "scheduled_start_time": null,
-   "views": 945,
-   "likes": 15,
-   "comments": 0,
-   "stats_at": "2026-12-04T17:57:15.205596+09:00",
-   "oar": [
-    1077,
     1920
    ],
    "is_short": true
@@ -5287,30 +5242,6 @@
    "stats_at": "2026-12-04T17:57:15.205596+09:00",
    "oar": null,
    "is_short": false
-  },
-  {
-   "video_id": "YOSoQ5ozBLo",
-   "title": "堀未央奈さんご来店✨ ありがとうございました✨#ヘアスタイル #オススメ #おすすめ #fip #リフトレイヤー #ヘアカラー #小顔カッ...",
-   "url": "https://www.youtube.com/watch?v=YOSoQ5ozBLo",
-   "thumbnail": "https://i.ytimg.com/vi/YOSoQ5ozBLo/mqdefault.jpg",
-   "channel_id": "UCfC3nnTzvHqtw2U_wvSo6vQ",
-   "channel_title": "小西恭平 美容師 レイヤーカット 透明感カラー",
-   "published_at": "2026-11-20T22:35:29Z",
-   "category": "appearance",
-   "members": [
-    "堀未央奈"
-   ],
-   "broadcast_content": "none",
-   "scheduled_start_time": null,
-   "views": 22,
-   "likes": 0,
-   "comments": 0,
-   "stats_at": "2026-12-04T17:57:15.205596+09:00",
-   "oar": [
-    720,
-    960
-   ],
-   "is_short": true
   },
   {
    "video_id": "-0UuQPpT_BI",
