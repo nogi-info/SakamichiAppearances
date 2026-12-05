@@ -2,8 +2,8 @@
  "meta": {
   "collected_total": 6608,
   "official": 35,
-  "appearance": 255,
-  "excluded_not_legit_or_noise": 6306,
+  "appearance": 256,
+  "excluded_not_legit_or_noise": 6305,
   "excluded_user": 11,
   "held_no_member_match": 1
  },
@@ -635,6 +635,28 @@
    "views": 9798,
    "likes": 66,
    "comments": 6,
+   "stats_at": "2026-12-05T17:56:59.769662+09:00",
+   "oar": null,
+   "is_short": false
+  },
+  {
+   "video_id": "17QFdIs5xXc",
+   "title": "【後編】東村芽依さんとスプラトゥーン3で本気の勝負🌈【初ゲーム実況】",
+   "url": "https://www.youtube.com/watch?v=17QFdIs5xXc",
+   "thumbnail": "https://i.ytimg.com/vi/17QFdIs5xXc/mqdefault.jpg",
+   "channel_id": "UCc9brsi2PFhGYlY0eguY__A",
+   "channel_title": "矢久保美緒",
+   "published_at": "2026-12-03T11:00:22Z",
+   "category": "appearance",
+   "members": [
+    "矢久保美緒",
+    "東村芽依"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 16415,
+   "likes": 726,
+   "comments": 49,
    "stats_at": "2026-12-05T17:56:59.769662+09:00",
    "oar": null,
    "is_short": false
