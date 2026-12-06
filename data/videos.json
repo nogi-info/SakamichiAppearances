@@ -2,8 +2,8 @@
  "meta": {
   "collected_total": 6608,
   "official": 35,
-  "appearance": 256,
-  "excluded_not_legit_or_noise": 6305,
+  "appearance": 254,
+  "excluded_not_legit_or_noise": 6307,
   "excluded_user": 11,
   "held_no_member_match": 1
  },
@@ -945,27 +945,6 @@
    "is_short": false
   },
   {
-   "video_id": "MwnltcoL7t0",
-   "title": "高田文夫のラジオビバリー昼ズ ゲスト : 乃木坂46井上和 さん青山新 さん 2026.12.02",
-   "url": "https://www.youtube.com/watch?v=MwnltcoL7t0",
-   "thumbnail": "https://i.ytimg.com/vi/MwnltcoL7t0/mqdefault.jpg",
-   "channel_id": "UCOBrpWiEnogA56XrycZOZWg",
-   "channel_title": "Radioshow",
-   "published_at": "2026-12-02T04:17:26Z",
-   "category": "appearance",
-   "members": [
-    "井上和"
-   ],
-   "broadcast_content": "none",
-   "scheduled_start_time": null,
-   "views": 4185,
-   "likes": 26,
-   "comments": 1,
-   "stats_at": "2026-12-05T17:56:59.769662+09:00",
-   "oar": null,
-   "is_short": false
-  },
-  {
    "video_id": "yQmMe1hT5oA",
    "title": "【松村沙友理】「第1子誕生後初のクリスマス」自身の変化も実感＜芸能動画＞(2026年12月2日)",
    "url": "https://www.youtube.com/watch?v=yQmMe1hT5oA",
@@ -1023,27 +1002,6 @@
    "scheduled_start_time": null,
    "views": 2413,
    "likes": 13,
-   "comments": 0,
-   "stats_at": "2026-12-05T17:56:59.769662+09:00",
-   "oar": null,
-   "is_short": false
-  },
-  {
-   "video_id": "H34PvPZN8FY",
-   "title": "ナイツ ザ・ラジオショー （乃木坂46   井上和） 2026 12 01",
-   "url": "https://www.youtube.com/watch?v=H34PvPZN8FY",
-   "thumbnail": "https://i.ytimg.com/vi/H34PvPZN8FY/mqdefault.jpg",
-   "channel_id": "UCOBrpWiEnogA56XrycZOZWg",
-   "channel_title": "Radioshow",
-   "published_at": "2026-12-01T13:44:54Z",
-   "category": "appearance",
-   "members": [
-    "井上和"
-   ],
-   "broadcast_content": "none",
-   "scheduled_start_time": null,
-   "views": 6043,
-   "likes": 35,
    "comments": 0,
    "stats_at": "2026-12-05T17:56:59.769662+09:00",
    "oar": null,
