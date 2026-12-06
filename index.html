@@ -190,7 +190,7 @@ footer.site{margin-top:56px;background:var(--surface-container-low)}
   <!-- 新着動画 -->
   <section id="view-new" class="hidden">
     <div class="page-head">
-      <p class="summary"><span class="dot"></span><span>直近24時間で <b id="sum-total">-</b> 件の新着（うちOGの出演 <b class="og" id="sum-og">-</b> 件）</span></p>
+      <p class="summary"><span class="dot"></span><span>直近24時間で <b id="sum-total">-</b> 件の新着（うちOGの出演 <b class="og" id="sum-og">-</b> 件）</span><span id="sum-updated"></span></p>
       <div class="head-row">
         <div class="segment" id="seg-new" role="tablist" aria-label="メンバー区分フィルター">
           <button type="button" data-filter="all" class="on">すべて</button>
@@ -294,7 +294,7 @@ const todayStr = () => { const d = new Date(); return d.getFullYear()+"-"+String
 const statusOf = m => (!m.graduation_date || m.graduation_date > todayStr()) ? "active" : "og";
 const genKeyOf = m => m.family + ":" + (m.generation.group == null ? "label:" + m.generation.label : "group:" + m.generation.group);
 
-let MEMBERS = [], VIDEOS = [], MEMBERS_META = {};
+let MEMBERS = [], VIDEOS = [], MEMBERS_META = {}, VIDEOS_META = {};
 const memberByName = {};
 const memberStats = {}; // name -> {count, latest}
 
@@ -390,7 +390,10 @@ function cardHTML(v, now){
 }
 function renderNew(){
   const now = new Date();
-  const win = VIDEOS.filter(v => v.pub >= new Date(now.getTime() - 24*3600*1000) && v.pub <= now);
+  const anchor = VIDEOS_META.updated_at ? new Date(VIDEOS_META.updated_at) : now;
+  const win = VIDEOS.filter(v => v.pub >= new Date(anchor.getTime() - 24*3600*1000) && v.pub <= anchor);
+  const upd = document.getElementById("sum-updated");
+  if(upd) upd.textContent = "（" + (anchor.getMonth()+1) + "月" + anchor.getDate() + "日 " + String(anchor.getHours()).padStart(2,"0") + ":" + String(anchor.getMinutes()).padStart(2,"0") + " 更新時点）";
   const vis = win.filter(v => newFilter === "all" || (newFilter === "active" ? v.hasActive : v.hasOG));
   document.getElementById("sum-total").textContent = vis.length;
   document.getElementById("sum-og").textContent = vis.filter(v => v.hasOG).length;
@@ -535,6 +538,7 @@ async function init(){
       fetch("data/videos.json").then(r => r.json()),
     ]);
     MEMBERS = mj.members; MEMBERS_META = mj.meta || {};
+    VIDEOS_META = vj.meta || {};
     MEMBERS.forEach(m => memberByName[m.name] = m);
     VIDEOS = vj.videos.map(enrich).sort((a,b) => b.pub - a.pub);
     VIDEOS.forEach(v => v.members.forEach(n => {
