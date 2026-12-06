@@ -530,6 +530,26 @@ function genOptions(sel){
   });
 }
 
+function cascadeFamily(prefix){
+  const fam = document.getElementById(prefix + "-family").value;
+  const genSel = document.getElementById(prefix + "-gen");
+  for(const opt of genSel.options){
+    if(!opt.value) continue;
+    const ok = !fam || opt.value.startsWith(fam + ":");
+    opt.hidden = !ok; opt.disabled = !ok;
+  }
+  if(genSel.value && fam && !genSel.value.startsWith(fam + ":")) genSel.value = "";
+  if(prefix === "af"){
+    const memSel = document.getElementById("af-member");
+    for(const grp of memSel.querySelectorAll("optgroup")){
+      const ok = !fam || grp.dataset.family === fam;
+      grp.hidden = !ok; grp.disabled = !ok;
+    }
+    const sel = memSel.selectedOptions[0];
+    if(memSel.value && fam && sel && sel.parentElement.dataset.family !== fam) memSel.value = "";
+  }
+}
+
 async function init(){
   try {
     const [mj, vj] = await Promise.all([
@@ -550,6 +570,7 @@ async function init(){
     for(const fam of ["nogizaka", "keyaki_sakura", "keyaki_hinata"]){
       const og = document.createElement("optgroup");
       og.label = (MEMBERS_META.families || {})[fam] || fam;
+      og.dataset.family = fam;
       MEMBERS.filter(m => m.family === fam).forEach(m => {
         const el = document.createElement("option");
         el.value = m.name; el.textContent = m.name + "（" + m.generation.label + "）";
@@ -562,10 +583,12 @@ async function init(){
     wireSegment("seg-new", f => { newFilter = f; renderNew(); });
     wireSegment("seg-all", f => { allFilter = f; renderAll(); });
     wireSegment("seg-members", f => { memFilter = f; renderMembers(); });
-    ["aq", "af-family", "af-category", "af-member", "af-gen", "af-sort"].forEach(id =>
+    ["aq", "af-category", "af-member", "af-gen", "af-sort"].forEach(id =>
       document.getElementById(id).addEventListener("input", renderAll));
-    ["mq", "mf-family", "mf-gen", "mf-sort"].forEach(id =>
+    ["mq", "mf-gen", "mf-sort"].forEach(id =>
       document.getElementById(id).addEventListener("input", renderMembers));
+    document.getElementById("af-family").addEventListener("input", () => { cascadeFamily("af"); renderAll(); });
+    document.getElementById("mf-family").addEventListener("input", () => { cascadeFamily("mf"); renderMembers(); });
     document.getElementById("loading").classList.add("hidden");
     window.addEventListener("hashchange", route);
     route();
