@@ -97,8 +97,8 @@ section.day{padding:28px 0 12px}
 .count-line b{color:var(--primary);font-size:15px}
 .vlist{display:flex;flex-direction:column;gap:12px}
 .vrow{display:flex;gap:16px;background:var(--surface-container-lowest);border-radius:12px;overflow:hidden;box-shadow:0 1px 3px rgba(27,28,25,.07);padding:12px;align-items:center}
-.vrow .th{height:88px;aspect-ratio:var(--arstr);border-radius:8px;overflow:hidden;flex:none;background:var(--surface-container-highest);display:block}
-.vrow .th img{width:100%;height:100%;object-fit:cover;display:block}
+.vrow .th{width:156px;height:88px;border-radius:8px;overflow:hidden;flex:none;background:var(--surface-container-highest);display:block}
+.vrow .th img{width:100%;height:100%;object-fit:contain;display:block}
 .vrow .info{flex:1;min-width:0}
 .vrow .t{font-size:15px;line-height:22px;font-weight:600;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .vrow .t:hover{text-decoration:underline}
@@ -154,7 +154,7 @@ footer.site{margin-top:56px;background:var(--surface-container-low)}
   .mtext{display:block}
   .day-head h2,h2.view-title{font-size:22px;line-height:30px}
   .vrow{gap:12px;padding:10px}
-  .vrow .th{height:72px}
+  .vrow .th{width:128px;height:72px}
   .mgrid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
   .footer-in{padding:24px 20px}
   .footer-note{padding:0 20px 24px}
@@ -174,7 +174,6 @@ footer.site{margin-top:56px;background:var(--surface-container-low)}
         <a href="#/all" data-route="all">全動画</a>
         <a href="#/members" data-route="members">メンバー</a>
       </nav>
-      <div class="avatar"><span class="material-symbols-outlined">person</span></div>
     </div>
   </div>
   <nav class="mobile" id="nav-mobile">
@@ -197,7 +196,7 @@ footer.site{margin-top:56px;background:var(--surface-container-low)}
           <button type="button" data-filter="active">現役</button>
           <button type="button" data-filter="og">OG</button>
         </div>
-        <span class="update-note"><span class="material-symbols-outlined">schedule</span>データは毎日18時ごろ更新されます</span>
+        <span class="update-note"><span class="material-symbols-outlined">schedule</span>データは毎日6時ごろ更新されます</span>
       </div>
     </div>
     <div id="days"></div>
@@ -415,7 +414,7 @@ function vrowHTML(v){
   const pills = (v.category === "official" ? ' <span class="pill">公式</span>' : "")
     + (upcoming ? ' <span class="pill solid">公開予約' + (when ? " " + hm(when) : "") + '</span>' : "");
   return '<article class="vrow">'
-    + '<a class="th" style="--arstr:' + v.arw + '/' + v.arh + '" href="' + esc(v.url) + '" target="_blank" rel="noopener"><img src="' + v.src + '" alt="" loading="lazy" onerror="this.onerror=null;this.src=\'' + v.fallback + '\'"></a>'
+    + '<a class="th" href="' + esc(v.url) + '" target="_blank" rel="noopener"><img src="' + v.src + '" alt="" loading="lazy" onerror="this.onerror=null;this.src=\'' + v.fallback + '\'"></a>'
     + '<div class="info"><a class="t" href="' + esc(v.url) + '" target="_blank" rel="noopener">' + esc(v.title) + '</a>' + pills
     + memberLinks(v)
     + '<div class="meta">' + esc(v.channel_title) + ' ・ ' + ymd(v.pub) + " " + hm(v.pub).split(" ")[1] + ' ・ 再生 ' + fmtViews(v.views) + ' ・ 高評価 ' + (v.likes == null ? "―" : v.likes.toLocaleString("ja-JP")) + '</div>'
