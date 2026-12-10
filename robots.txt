@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nogi-info.github.io/SakamichiAppearances/sitemap.xml
