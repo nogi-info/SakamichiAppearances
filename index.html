@@ -562,8 +562,10 @@ function cascadeFamily(prefix){
 async function init(){
   try {
     const [mj, vj] = await Promise.all([
-      fetch("data/members.json").then(r => r.json()),
-      fetch("data/videos.json").then(r => r.json()),
+      // GitHub Pages は max-age=600 で配信するため、再検証を強制しないと
+      // 更新直後でもブラウザキャッシュの古いデータが表示される（2026-12-11）
+      fetch("data/members.json", { cache: "no-cache" }).then(r => r.json()),
+      fetch("data/videos.json", { cache: "no-cache" }).then(r => r.json()),
     ]);
     MEMBERS = mj.members; MEMBERS_META = mj.meta || {};
     VIDEOS_META = vj.meta || {};
