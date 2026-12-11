@@ -2,11 +2,11 @@
  "meta": {
   "collected_total": 9473,
   "official": 46,
-  "appearance": 346,
+  "appearance": 353,
   "excluded_not_legit_or_noise": 9052,
-  "excluded_user": 12,
-  "held_no_member_match": 17,
-  "updated_at": "2026-12-11T21:05:34.945057+09:00"
+  "excluded_user": 22,
+  "held_no_member_match": 0,
+  "updated_at": "2026-12-11T21:17:51.595197+09:00"
  },
  "videos": [
   {
@@ -200,6 +200,30 @@
    "is_short": false
   },
   {
+   "video_id": "sJ3ayaINYKg",
+   "title": "鳥肌注意🔥浪川大輔×岡本信彦が本気の生アフレコ！📺✨ #Shorts",
+   "url": "https://www.youtube.com/watch?v=sJ3ayaINYKg",
+   "thumbnail": "https://i.ytimg.com/vi/sJ3ayaINYKg/mqdefault.jpg",
+   "channel_id": "UCxYLCQb_nlNa2koTqSrZ3Vw",
+   "channel_title": "BS10公式",
+   "published_at": "2026-12-10T09:30:14Z",
+   "category": "appearance",
+   "members": [
+    "河田陽菜"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 1197,
+   "likes": 12,
+   "comments": 0,
+   "stats_at": "2026-12-11T05:57:55.145763+09:00",
+   "oar": [
+    1080,
+    1920
+   ],
+   "is_short": true
+  },
+  {
    "video_id": "njUeirwo0FU",
    "title": "【麻雀プロへの道】#3 現役Mリーガー東城&中田が面接のポイントを伝授！",
    "url": "https://www.youtube.com/watch?v=njUeirwo0FU",
@@ -243,6 +267,78 @@
    "is_short": false
   },
   {
+   "video_id": "_Wl8lD8cbdk",
+   "title": "#岡本信彦 も心躍る！「浪川＆岡本 ボイコミラボ」が特番で帰ってきた【BS10】世界を駆けるマンガ「The O piece」浪川＆岡本 Japan Expo Parisへの道！",
+   "url": "https://www.youtube.com/watch?v=_Wl8lD8cbdk",
+   "thumbnail": "https://i.ytimg.com/vi/_Wl8lD8cbdk/mqdefault.jpg",
+   "channel_id": "UCxYLCQb_nlNa2koTqSrZ3Vw",
+   "channel_title": "BS10公式",
+   "published_at": "2026-12-10T09:00:14Z",
+   "category": "appearance",
+   "members": [
+    "河田陽菜"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 1021,
+   "likes": 6,
+   "comments": 0,
+   "stats_at": "2026-12-11T05:57:55.145763+09:00",
+   "oar": [
+    1080,
+    1920
+   ],
+   "is_short": true
+  },
+  {
+   "video_id": "9pj1TiYMsAQ",
+   "title": "喧嘩勃発！？ナイフを手にまさかの事態に…『アナザーゾーン~リリスの世界へようこそ~』異世界に迷い込んでしまった人たちの行く末を見届ける ｜ABEMAで無料放送中！#ABEMA",
+   "url": "https://www.youtube.com/watch?v=9pj1TiYMsAQ",
+   "thumbnail": "https://i.ytimg.com/vi/9pj1TiYMsAQ/mqdefault.jpg",
+   "channel_id": "UC9OvLVXb-okaVtoK9V8Biwg",
+   "channel_title": "ABEMA バラエティ【公式】",
+   "published_at": "2026-12-10T09:00:02Z",
+   "category": "appearance",
+   "members": [
+    "白石麻衣"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 130262,
+   "likes": 308,
+   "comments": 25,
+   "stats_at": "2026-12-11T05:57:55.145763+09:00",
+   "oar": [
+    1080,
+    1920
+   ],
+   "is_short": true
+  },
+  {
+   "video_id": "ayDju3RK8IA",
+   "title": "【モデルプレスヒット予測2027発表🎊】あなたが思う“ヒット予測“をコメントで教えて📢 #shorts",
+   "url": "https://www.youtube.com/watch?v=ayDju3RK8IA",
+   "thumbnail": "https://i.ytimg.com/vi/ayDju3RK8IA/mqdefault.jpg",
+   "channel_id": "UC1Vo3GM-NOGFVwsidmkYVwg",
+   "channel_title": "モデルプレス | modelpress",
+   "published_at": "2026-12-10T07:30:32Z",
+   "category": "appearance",
+   "members": [
+    "大野愛実"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 1210,
+   "likes": 10,
+   "comments": 0,
+   "stats_at": "2026-12-11T05:57:55.145763+09:00",
+   "oar": [
+    720,
+    1280
+   ],
+   "is_short": true
+  },
+  {
    "video_id": "I71fVmnzkC4",
    "title": "＼ #イチバン研究所 見逃し配信中！／#宮地すみれ さんが #きらやか銀行 さんを研究してきました！地域全体の活性化を目指す！地域課題をサポートして信頼度地域イチバンを目指す銀行！",
    "url": "https://www.youtube.com/watch?v=I71fVmnzkC4",
@@ -262,6 +358,27 @@
    "stats_at": "2026-12-11T05:57:55.145763+09:00",
    "oar": null,
    "is_short": true
+  },
+  {
+   "video_id": "jxMu30H-E1I",
+   "title": "#ダレハナアーカイブ ~ゲスト  スタイリスト FUKAMIさん~(2026年12月3日)",
+   "url": "https://www.youtube.com/watch?v=jxMu30H-E1I",
+   "thumbnail": "https://i.ytimg.com/vi/jxMu30H-E1I/mqdefault.jpg",
+   "channel_id": "UCEfb_QMfEb3p0pnAUAqsN2A",
+   "channel_title": "TOKYO FM Podcasts",
+   "published_at": "2026-12-10T06:07:20Z",
+   "category": "appearance",
+   "members": [
+    "潮紗理菜"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 376,
+   "likes": 4,
+   "comments": 1,
+   "stats_at": "2026-12-11T05:57:55.145763+09:00",
+   "oar": null,
+   "is_short": false
   },
   {
    "video_id": "n_57gWY00Nw",
@@ -286,6 +403,27 @@
     1920
    ],
    "is_short": true
+  },
+  {
+   "video_id": "nAujTqZNvug",
+   "title": "⽣⽥絵梨花、海外での一人旅の思い出を明かす「長蛇の列に並んでみたり…」　JO MALONE LONDON フォトコール",
+   "url": "https://www.youtube.com/watch?v=nAujTqZNvug",
+   "thumbnail": "https://i.ytimg.com/vi/nAujTqZNvug/mqdefault.jpg",
+   "channel_id": "UCbZvkG2uAgr6Oiva4FytscQ",
+   "channel_title": "oricon",
+   "published_at": "2026-12-10T04:00:28Z",
+   "category": "appearance",
+   "members": [
+    "生田絵梨花"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 3538,
+   "likes": 35,
+   "comments": 2,
+   "stats_at": "2026-12-11T05:57:55.145763+09:00",
+   "oar": null,
+   "is_short": false
   },
   {
    "video_id": "-pPuaQrtIwo",
@@ -391,6 +529,27 @@
    "stats_at": "2026-12-11T05:57:55.145763+09:00",
    "oar": null,
    "is_short": false
+  },
+  {
+   "video_id": "c2_Gd0gC6us",
+   "title": "「うごく！ざんねんなまもの事典 特別篇」おまけ動画 その③ 【ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ×ざんねんないきもの事典 公式コラボ】",
+   "url": "https://www.youtube.com/watch?v=c2_Gd0gC6us",
+   "thumbnail": "https://i.ytimg.com/vi/c2_Gd0gC6us/mqdefault.jpg",
+   "channel_id": "UC6SmH9mR82nj28_NNg_rZvA",
+   "channel_title": "スクウェア・エニックス",
+   "published_at": "2026-12-09T22:00:13Z",
+   "category": "appearance",
+   "members": [
+    "一ノ瀬美空"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 25519,
+   "likes": null,
+   "comments": null,
+   "stats_at": "2026-12-11T05:57:55.145763+09:00",
+   "oar": null,
+   "is_short": true
   },
   {
    "video_id": "ETezsjTUNQg",
