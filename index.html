@@ -206,7 +206,7 @@ footer.site{margin-top:56px;background:var(--surface-container-low)}
   <!-- 新着動画 -->
   <section id="view-new" class="hidden">
     <div class="page-head">
-      <p class="summary"><span class="dot"></span><span>直近24時間で <b id="sum-total">-</b> 件の新着（うちOGの出演 <b class="og" id="sum-og">-</b> 件）</span><span id="sum-updated"></span></p>
+      <p class="summary"><span class="dot"></span><span>朝6時までの24時間で <b id="sum-total">-</b> 件の新着（うちOGの出演 <b class="og" id="sum-og">-</b> 件）</span><span id="sum-updated"></span></p>
       <div class="head-row">
         <div class="segment" id="seg-new" role="tablist" aria-label="メンバー区分フィルター">
           <button type="button" data-filter="all" class="on">すべて</button>
@@ -407,17 +407,27 @@ function cardHTML(v, now){
 }
 function renderNew(){
   const now = new Date();
-  const anchor = VIDEOS_META.updated_at ? new Date(VIDEOS_META.updated_at) : now;
-  const win = VIDEOS.filter(v => v.pub >= new Date(anchor.getTime() - 24*3600*1000) && v.pub <= anchor);
+  // 新着の基準は毎朝6時（JST）に固定する（2026-12-11ユーザーの決定）。
+  // データ更新時刻以前で最も新しい朝6時を基準に、そこから遡る24時間に
+  // 公開された動画を出す。夕方以降の再生成で枠がずれて
+  // その日の新着が消えるのを防ぐため。
+  const updAt = VIDEOS_META.updated_at ? new Date(VIDEOS_META.updated_at) : now;
+  const j = jst(updAt);
+  let anchorJst = Date.UTC(j.getUTCFullYear(), j.getUTCMonth(), j.getUTCDate(), 6, 0, 0);
+  if(anchorJst > j.getTime()) anchorJst -= 24*3600*1000;
+  const anchor = new Date(anchorJst - 9*3600*1000);
+  const winStart = new Date(anchor.getTime() - 24*3600*1000);
+  const win = VIDEOS.filter(v => v.pub >= winStart && v.pub <= anchor);
   const upd = document.getElementById("sum-updated");
-  if(upd) upd.textContent = "（" + (anchor.getMonth()+1) + "月" + anchor.getDate() + "日 " + String(anchor.getHours()).padStart(2,"0") + ":" + String(anchor.getMinutes()).padStart(2,"0") + " 更新時点）";
+  const aj = jst(anchor), bj = jst(winStart);
+  if(upd) upd.textContent = "（" + (bj.getUTCMonth()+1) + "月" + bj.getUTCDate() + "日6時〜" + (aj.getUTCMonth()+1) + "月" + aj.getUTCDate() + "日6時に公開）";
   const vis = win.filter(v => newFilter === "all" || (newFilter === "active" ? v.hasActive : v.hasOG));
   document.getElementById("sum-total").textContent = vis.length;
   document.getElementById("sum-og").textContent = vis.filter(v => v.hasOG).length;
   const groups = new Map();
   vis.forEach(v => { const k = dayKey(v.pub); if(!groups.has(k)) groups.set(k, []); groups.get(k).push(v); });
   const root = document.getElementById("days");
-  if(vis.length === 0){ root.innerHTML = '<p class="empty">直近24時間の新着動画はありません。</p>'; return; }
+  if(vis.length === 0){ root.innerHTML = '<p class="empty">この24時間の新着動画はありません。</p>'; return; }
   root.innerHTML = Array.from(groups.entries()).map(([k, list]) =>
     '<section class="day"><div class="day-head"><h2>' + dayLabel(list[0].pub, now) + '</h2><span class="count">' + list.length + '件</span></div>'
     + '<div class="gallery">' + list.map(v => cardHTML(v, now)).join("") + '</div></section>'
