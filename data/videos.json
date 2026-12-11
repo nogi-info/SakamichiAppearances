@@ -2,11 +2,11 @@
  "meta": {
   "collected_total": 9473,
   "official": 46,
-  "appearance": 345,
+  "appearance": 346,
   "excluded_not_legit_or_noise": 9052,
   "excluded_user": 12,
-  "held_no_member_match": 18,
-  "updated_at": "2026-12-11T06:04:00.951363+09:00"
+  "held_no_member_match": 17,
+  "updated_at": "2026-12-11T21:05:34.945057+09:00"
  },
  "videos": [
   {
@@ -74,6 +74,25 @@
    "stats_at": "2026-12-11T05:57:55.145763+09:00",
    "oar": null,
    "is_short": false
+  },
+  {
+   "video_id": "v0NoVsj6xJ4",
+   "title": "【MUSIC EXPO 2026】Camera Reaction - 櫻坂46｜NHK",
+   "url": "https://www.youtube.com/watch?v=v0NoVsj6xJ4",
+   "thumbnail": "https://i.ytimg.com/vi/v0NoVsj6xJ4/mqdefault.jpg",
+   "channel_id": "UC8T8_deSUS97DWZeKO_TL9Q",
+   "channel_title": "NHK MUSIC",
+   "published_at": "2026-12-10T11:01:37Z",
+   "category": "appearance",
+   "members": [],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 5675,
+   "likes": 166,
+   "comments": 6,
+   "stats_at": "2026-12-11T05:57:55.145763+09:00",
+   "oar": null,
+   "is_short": true
   },
   {
    "video_id": "Z3SO0ZK4zKA",
