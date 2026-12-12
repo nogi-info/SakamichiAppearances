@@ -81,7 +81,7 @@ section.day{padding:28px 0 12px}
 .day-head .count{font-size:13px;line-height:18px;font-weight:500;color:var(--primary);background:var(--primary-fixed);padding:2px 8px;border-radius:9999px}
 .gallery{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start}
 .gallery::after{content:"";flex-grow:100000;flex-basis:0;height:0}
-.card{flex-grow:calc(var(--arr)*100);flex-basis:calc(var(--arr)*var(--rowh));min-width:0;background:var(--surface-container-lowest);border-radius:12px;overflow:hidden;box-shadow:0 1px 3px rgba(27,28,25,.07);transition:box-shadow .3s;display:block}
+.card{cursor:pointer;-webkit-tap-highlight-color:transparent;flex-grow:calc(var(--arr)*100);flex-basis:calc(var(--arr)*var(--rowh));min-width:0;background:var(--surface-container-lowest);border-radius:12px;overflow:hidden;box-shadow:0 1px 3px rgba(27,28,25,.07);transition:box-shadow .3s;display:block}
 .card:hover{box-shadow:0 16px 32px -12px rgba(27,28,25,.28)}
 .thumb{position:relative;aspect-ratio:var(--arstr);overflow:hidden;background:var(--surface-container-highest)}
 .thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
@@ -144,6 +144,60 @@ section.day{padding:28px 0 12px}
 .member-facts div b{display:block;font-size:14px;color:var(--on-surface);margin-top:1px}
 .member-note{font-size:13px;color:var(--on-surface-variant);margin:6px 0 2px}
 h3.sec{font-size:18px;font-weight:600;margin:26px 0 14px}
+
+/* ---------- watch status ---------- */
+.watch-summary{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}
+.watch-summary .ws{background:var(--surface-container-high);border-radius:9999px;padding:5px 14px;font-size:13px;font-weight:500;color:var(--on-surface-variant)}
+.watch-summary .ws b{color:var(--on-surface);font-size:14px}
+.seg-scroll{overflow-x:auto;max-width:100%;padding-bottom:2px}
+.seg-scroll .segment{white-space:nowrap}
+.watch-alert{background:#fdecea;border:1px solid #e5a09b;color:#7a1f1a;border-radius:12px;padding:12px 16px;font-size:13px;line-height:20px;margin:12px 0 4px}
+.watch-tools{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.watch-tools button{font-family:inherit;font-size:13px;font-weight:500;padding:8px 16px;border:1px solid var(--outline-variant);border-radius:9999px;background:var(--surface-container-lowest);color:var(--on-surface);cursor:pointer}
+.watch-tools button:hover{border-color:var(--primary);color:var(--primary)}
+.vrow{cursor:pointer;-webkit-tap-highlight-color:transparent}
+.card .state-btn{position:absolute;right:12px;bottom:12px;z-index:3;background:rgba(255,255,255,.92);backdrop-filter:blur(6px);box-shadow:0 1px 4px rgba(0,0,0,.18)}
+.card .state-btn.st-later{background:#fff3d6}
+.wrow{display:flex;gap:16px;cursor:pointer;-webkit-tap-highlight-color:transparent;background:var(--surface-container-lowest);border-radius:12px;overflow:hidden;box-shadow:0 1px 3px rgba(27,28,25,.07);padding:12px;align-items:center}
+.wrow .th{width:156px;height:88px;border-radius:8px;overflow:hidden;flex:none;background:var(--surface-container-highest);display:block}
+.wrow .th img{width:100%;height:100%;object-fit:contain;display:block}
+.wrow .info{flex:1;min-width:0}
+.wrow .t{font-size:15px;line-height:22px;font-weight:600;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.wrow .t:hover{text-decoration:underline}
+.wrow .mem{display:flex;align-items:center;gap:7px;margin-top:6px;font-size:13px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wrow .mem .dot{width:8px;height:8px;border-radius:9999px;flex:none}
+.wrow .meta{margin-top:4px;font-size:12px;font-weight:500;color:var(--on-surface-variant);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.state-btn{flex:none;display:inline-flex;align-items:center;gap:4px;min-height:36px;padding:5px 12px;border-radius:9999px;border:1px solid var(--outline-variant);background:var(--surface-container-lowest);font-family:inherit;font-size:12px;font-weight:600;color:var(--on-surface-variant);cursor:pointer}
+.state-btn .material-symbols-outlined{font-size:16px}
+.state-btn .st-label{display:none}
+@media (min-width:640px){ .state-btn .st-label{display:inline} }
+.state-btn.st-watched{background:#e3f2e4;border-color:#9ccc9f;color:#256b2e}
+.state-btn.st-later{background:#fff3d6;border-color:#ecc96a;color:#7a5b00}
+.state-btn.st-skip{background:var(--surface-container-high);border-color:var(--outline-variant);color:var(--on-surface-variant)}
+.state-badge{display:inline-block;font-size:11px;line-height:14px;font-weight:600;padding:2px 8px;border-radius:9999px;vertical-align:2px;margin-left:6px}
+.state-badge.st-watched{background:#e3f2e4;color:#256b2e}
+.state-badge.st-later{background:#fff3d6;color:#7a5b00}
+.state-badge.st-skip{background:var(--surface-container-high);color:var(--on-surface-variant)}
+.sheet-back{position:fixed;inset:0;background:rgba(20,16,28,.45);z-index:90;display:flex;align-items:center;justify-content:center;padding:20px}
+.sheet{background:var(--surface-container-lowest);width:100%;max-width:480px;max-height:calc(100dvh - 40px);overflow-y:auto;border-radius:20px;padding:20px;box-shadow:0 16px 48px rgba(0,0,0,.3)}
+.sheet h3{font-size:15px;line-height:22px;font-weight:600;margin:0 0 4px;max-height:66px;overflow-y:auto;-webkit-overflow-scrolling:touch}
+.sheet .sheet-sub{font-size:12px;color:var(--on-surface-variant);margin-bottom:14px}
+.sheet .opt{display:flex;align-items:center;gap:12px;width:100%;min-height:52px;padding:10px 14px;border:1px solid var(--outline-variant);border-radius:12px;background:var(--surface-container-lowest);font-family:inherit;font-size:15px;font-weight:500;color:var(--on-surface);cursor:pointer;margin-bottom:8px;text-align:left}
+.sheet .opt .material-symbols-outlined{font-size:22px}
+.sheet .opt.sel{border-color:var(--primary);background:var(--primary-fixed);font-weight:600}
+.sheet .sheet-meta{font-size:12px;font-weight:500;color:var(--on-surface-variant);margin:2px 0 12px}
+.sheet .mem{display:flex;align-items:center;gap:7px;margin:6px 0 2px;font-size:13px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sheet .mem .dot{width:8px;height:8px;border-radius:9999px;flex:none}
+.sheet .mem a:hover{color:var(--primary);text-decoration:underline}
+.sheet .opt .opt-thumb{width:96px;height:54px;border-radius:8px;overflow:hidden;flex:none;background:var(--surface-container-highest);display:block}
+.sheet .opt .opt-thumb img{width:100%;height:100%;object-fit:contain;display:block}
+.sheet button.cancel{width:100%;min-height:48px;border:0;background:transparent;font-family:inherit;font-size:14px;font-weight:500;color:var(--on-surface-variant);cursor:pointer}
+@media (max-width:767px){
+  .wrow{gap:12px;padding:10px}
+  .wrow .th{width:112px;height:64px}
+  .state-btn{padding:5px 9px}
+  .segment button{padding:6px 14px}
+}
 
 /* ---------- footer ---------- */
 footer.site{margin-top:56px;background:var(--surface-container-low)}
@@ -251,9 +305,25 @@ footer.site{margin-top:56px;background:var(--surface-container-low)}
         <option value="views">再生数順</option>
       </select>
     </div>
+    <div class="seg-scroll"><div class="segment" id="seg-all-state" role="tablist" aria-label="視聴状態フィルター">
+      <button type="button" data-filter="all" class="on">状態：すべて</button>
+      <button type="button" data-filter="unset">未設定</button>
+      <button type="button" data-filter="watched">視聴済み</button>
+      <button type="button" data-filter="later">あとで見る</button>
+      <button type="button" data-filter="skip">視聴予定なし</button>
+    </div></div>
+    <p class="watch-alert hidden" id="watch-storage-alert" role="alert"></p>
+    <div class="watch-summary" id="watch-summary"></div>
     <p class="count-line" id="all-count"></p>
     <div class="vlist" id="all-list"></div>
     <p class="empty hidden" id="all-empty">条件に合う動画がありません。</p>
+    <div class="watch-tools">
+      <button type="button" id="watch-export">視聴状況を書き出す（JSON）</button>
+      <button type="button" id="watch-import">視聴状況を読み込む（JSON）</button>
+      <input type="file" id="watch-import-file" accept="application/json,.json" class="hidden">
+    </div>
+    <p class="view-note">視聴状態はこの端末のブラウザ内に保存されます。カードをタップすると詳細と状態選択が開き、時計ボタンで「あとで見る」を切り替えられます。</p>
+    <p class="view-note" id="watch-io-note"></p>
   </section>
 
   <!-- メンバー -->
@@ -286,6 +356,7 @@ footer.site{margin-top:56px;background:var(--surface-container-low)}
     <div class="mgrid" id="members-grid"></div>
     <p class="empty hidden" id="members-empty">条件に合うメンバーがいません。</p>
   </section>
+
 
   <!-- メンバー詳細 -->
   <section id="view-member" class="hidden">
@@ -405,19 +476,20 @@ function cardHTML(v, now){
   const badge = upcoming ? '<span class="badge-upcoming">公開予約 ' + hm(when) + '</span>' : "";
   const official = v.category === "official" ? '<span class="badge-official">公式</span>' : "";
   const arr = (v.arw/v.arh).toFixed(4);
-  return '<a class="card' + (v.vertical ? " portrait" : "") + '" style="--arr:' + arr + ';--arstr:' + v.arw + '/' + v.arh + '" href="' + esc(v.url) + '" target="_blank" rel="noopener">'
-    + '<div class="thumb"><img src="' + v.src + '" alt="" loading="lazy" onerror="this.onerror=null;this.src=\'' + v.fallback + '\'">'
+  return '<article class="card' + (v.vertical ? " portrait" : "") + '" data-watch-card="' + esc(v.video_id) + '" style="--arr:' + arr + ';--arstr:' + v.arw + '/' + v.arh + '">'
+    + '<div class="thumb"><img src="' + esc(v.src) + '" data-fallback="' + esc(v.fallback) + '" alt="" loading="lazy">'
     + '<span class="chip"><span class="dot" style="background:' + dotColor + '"></span>' + relTime(v.pub, now) + '</span>'
     + badge
     + '<div class="overlay"><div class="ov-chan">' + official + '<span class="ch-name">' + esc(v.channel_title) + '</span></div>'
     + '<div class="ov-title">' + esc(v.title) + '</div>'
     + '<div class="ov-meta"><span class="ov-members"><span class="dot" style="background:' + dotColor + '"></span>' + esc(ml.text) + '</span>'
     + '<span class="ov-when">' + hm(v.pub) + ' ・ ' + fmtViews(v.views) + '</span></div></div>'
+    + stateBtnHTML(v)
     + '</div>'
-    + '<div class="mtext"><div class="t">' + esc(v.title) + '</div>'
+    + '<div class="mtext"><div class="t">' + esc(v.title) + '</div>' + stateBadgeHTML(v)
     + '<div class="mrow"><span class="dot" style="background:' + dotColor + '"></span>' + esc(ml.text) + '</div>'
     + '<div class="meta">' + esc(v.channel_title) + ' ・ ' + relTime(v.pub, now) + ' ・ ' + fmtViews(v.views) + '</div></div>'
-    + '</a>';
+    + '</article>';
 }
 function renderNew(){
   const now = new Date();
@@ -455,12 +527,12 @@ function vrowHTML(v){
   const when = upcoming && v.scheduled_start_time ? new Date(v.scheduled_start_time) : null;
   const pills = (v.category === "official" ? ' <span class="pill">公式</span>' : "")
     + (upcoming ? ' <span class="pill solid">公開予約' + (when ? " " + hm(when) : "") + '</span>' : "");
-  return '<article class="vrow">'
-    + '<a class="th" href="' + esc(v.url) + '" target="_blank" rel="noopener"><img src="' + v.src + '" alt="" loading="lazy" onerror="this.onerror=null;this.src=\'' + v.fallback + '\'"></a>'
-    + '<div class="info"><a class="t" href="' + esc(v.url) + '" target="_blank" rel="noopener">' + esc(v.title) + '</a>' + pills
+  return '<article class="vrow" data-watch-card="' + esc(v.video_id) + '">'
+    + '<span class="th"><img src="' + esc(v.src) + '" data-fallback="' + esc(v.fallback) + '" alt="" loading="lazy"></span>'
+    + '<div class="info"><span class="t">' + esc(v.title) + '</span>' + pills + stateBadgeHTML(v)
     + memberLinks(v)
     + '<div class="meta">' + esc(v.channel_title) + ' ・ ' + ymd(v.pub) + " " + hm(v.pub).split(" ")[1] + ' ・ 再生 ' + fmtViews(v.views) + ' ・ 高評価 ' + (v.likes == null ? "―" : v.likes.toLocaleString("ja-JP")) + '</div>'
-    + '</div></article>';
+    + '</div>' + stateBtnHTML(v) + '</article>';
 }
 function renderAll(){
   const q = document.getElementById("aq").value.trim();
@@ -469,8 +541,11 @@ function renderAll(){
   const mem = document.getElementById("af-member").value;
   const gen = document.getElementById("af-gen").value;
   const sort = document.getElementById("af-sort").value;
+  renderWatchSummary();
   let list = VIDEOS.filter(v =>
     (allFilter === "all" || (allFilter === "active" ? v.hasActive : v.hasOG)) &&
+    (allStateFilter === "all"
+      || (allStateFilter === "unset" ? !WatchStore.get(v.video_id) : WatchStore.get(v.video_id) === allStateFilter)) &&
     (!q || v.title.includes(q) || (v.channel_title || "").includes(q) || v.members.some(n => n.includes(q))) &&
     (!cat || v.category === cat) &&
     (!fam || v.members.some(n => { const m = memberByName[n]; return m && m.family === fam; })) &&
@@ -512,7 +587,9 @@ function renderMembers(){
   }).join("");
   document.getElementById("members-empty").classList.toggle("hidden", list.length > 0);
 }
+let currentMember = null;
 function renderMember(name){
+  currentMember = name;
   const m = memberByName[name];
   const root = document.getElementById("member-detail");
   if(!m){ root.innerHTML = '<p class="empty">メンバーが見つかりません。</p>'; return; }
@@ -532,6 +609,285 @@ function renderMember(name){
     + (m.note ? '<p class="member-note">' + esc(m.note) + '</p>' : "")
     + '<h3 class="sec">出演動画</h3>'
     + (list.length ? '<div class="vlist">' + list.map(vrowHTML).join("") + '</div>' : '<p class="empty">掲載中の出演動画はまだありません。</p>');
+}
+
+/* ---------- 視聴状況ストア（画面から独立） ---------- */
+/* 保存形式: {version:1, items:{動画ID:{s:"watched"|"later"|"skip"|null, t:更新時刻ms}}}
+   s:null は解除のトゥームストーン。第2段階の同期・競合解決はこの層の外で別途設計する。 */
+const WATCH_STATES = {
+  watched: {label:"視聴済み", icon:"check_circle"},
+  later:   {label:"あとで見る", icon:"schedule"},
+  skip:    {label:"視聴予定なし", icon:"block"},
+};
+const WatchStore = (() => {
+  const KEY = "sakamichi-watch-v1";
+  const listeners = new Set();
+  let loadError = false;   // 読み込み失敗（アクセス不可・破損）。保存に成功したら解消
+  let backupFailed = false; // 破損データの退避にも失敗
+  let readError = false;    // storageイベント時の再読み込み失敗（現在のdataは保持）
+  let unsaved = false;     // メモリ上の変更が保存できていない
+  let data = load();
+  function empty(){ return {version:1, items:Object.create(null)}; }
+  function validItem(it){
+    return it && typeof it === "object"
+      && (it.s === null || Object.prototype.hasOwnProperty.call(WATCH_STATES, it.s))
+      && typeof it.t === "number" && isFinite(it.t) && it.t >= 0;
+  }
+  function validate(obj){
+    if(!obj || typeof obj !== "object" || obj.version !== 1
+       || !obj.items || typeof obj.items !== "object" || Array.isArray(obj.items)) return null;
+    const items = Object.create(null);
+    for(const [id, it] of Object.entries(obj.items)){
+      if(typeof id !== "string" || !/^[A-Za-z0-9_-]{1,64}$/.test(id)
+         || id === "__proto__" || id === "constructor" || id === "prototype"
+         || !validItem(it)) return null;
+      items[id] = {s: it.s, t: it.t};
+    }
+    return {version:1, items};
+  }
+  /* 読み込みを試みるだけの関数。失敗しても現在の状態には触れない。
+     戻り値: {ok:true, data} / {ok:false, raw}（rawは破損時の退避用、取得不可ならnull） */
+  function tryRead(){
+    let raw;
+    try { raw = localStorage.getItem(KEY); }
+    catch(e){ return {ok:false, raw:null}; }
+    if(!raw) return {ok:true, data:empty()};
+    let parsed = null;
+    try { parsed = validate(JSON.parse(raw)); } catch(e){}
+    if(!parsed) return {ok:false, raw};
+    return {ok:true, data:parsed};
+  }
+  function load(){
+    const r = tryRead();
+    if(r.ok) return r.data;
+    loadError = true;
+    if(r.raw){
+      /* 破損データを黙って捨てず、退避を試みてから空で開始する */
+      try { localStorage.setItem(KEY + "-backup", r.raw); }
+      catch(e){ backupFailed = true; }
+    }
+    return empty();
+  }
+  function persist(){
+    /* 保存直前に保存領域を読み直し、他タブの変更と動画ごとに統合してから書く。
+       これにより、異なる動画への同時変更が互いを上書きしない。 */
+    const r = tryRead();
+    if(r.ok){
+      for(const [id, it] of Object.entries(r.data.items)){
+        const cur = data.items[id];
+        if(!cur || it.t > cur.t) data.items[id] = it;
+      }
+    }
+    try {
+      localStorage.setItem(KEY, JSON.stringify(data));
+      unsaved = false;
+      loadError = false;
+      backupFailed = false;
+      readError = false;
+      return true;
+    } catch(e){
+      /* setItem の失敗では既存の保存データは書き換わらない */
+      unsaved = true;
+      return false;
+    }
+  }
+  function notify(){ listeners.forEach(fn => { try { fn(); } catch(e){} }); }
+  window.addEventListener("storage", e => {
+    if(e.key !== KEY) return;
+    const r = tryRead();
+    if(!r.ok){
+      /* 読み込み失敗時は現在のdataと未保存状態をそのまま保持する */
+      readError = true;
+      notify();
+      return;
+    }
+    readError = false;
+    loadError = false;
+    backupFailed = false;
+    if(unsaved){
+      /* 未保存の変更がある場合は、他タブの内容と動画ごとに新しい方を残して統合し、
+         未保存状態と警告は維持する */
+      for(const [id, it] of Object.entries(r.data.items)){
+        const cur = data.items[id];
+        if(!cur || it.t > cur.t) data.items[id] = it;
+      }
+    } else {
+      data = r.data;
+    }
+    notify();
+  });
+  return {
+    get(videoId){
+      const it = data.items[videoId];
+      return it && it.s ? it.s : null;
+    },
+    set(videoId, state){
+      if(state !== null && !WATCH_STATES[state]) return false;
+      data.items[videoId] = {s: state, t: Date.now()};
+      const ok = persist();
+      notify();
+      return ok;
+    },
+    counts(videoIds){
+      const c = {all:0, unset:0, watched:0, later:0, skip:0};
+      for(const id of videoIds){
+        c.all++;
+        const s = this.get(id);
+        if(s) c[s]++; else c.unset++;
+      }
+      return c;
+    },
+    exportJSON(){
+      return JSON.stringify({version:1, exported_at:new Date().toISOString(), items:data.items}, null, 2);
+    },
+    /* 検証に失敗したら既存データを変更せず null を返す。成功時は統合件数を返す。 */
+    importJSON(text){
+      let parsed;
+      try { parsed = JSON.parse(text); } catch(e){ return null; }
+      const incoming = validate(parsed);
+      if(!incoming) return null;
+      let changed = 0;
+      for(const [id, it] of Object.entries(incoming.items)){
+        const cur = data.items[id];
+        if(!cur || it.t > cur.t){ data.items[id] = it; changed++; }
+      }
+      let saved = true;
+      if(changed > 0){ saved = persist(); notify(); }
+      return {total:Object.keys(incoming.items).length, changed, saved};
+    },
+    onChange(fn){ listeners.add(fn); },
+    status(){ return {loadError, backupFailed, readError, unsaved}; },
+  };
+})();
+
+/* ---------- 視聴状況（全ページ共通） ---------- */
+let allStateFilter = "all";
+function stateBtnHTML(v){
+  const s = WatchStore.get(v.video_id);
+  if(s === "watched" || s === "skip") return "";
+  const on = s === "later";
+  return '<button type="button" class="state-btn' + (on ? " st-later" : "") + '" data-watch-quick="' + esc(v.video_id) + '" aria-pressed="' + on + '" aria-label="あとで見る' + (on ? "を解除" : "に追加") + '">'
+    + '<span class="material-symbols-outlined">schedule</span><span class="st-label">あとで見る</span></button>';
+}
+function stateBadgeHTML(v){
+  const s = WatchStore.get(v.video_id);
+  if(!s) return "";
+  return '<span class="state-badge st-' + s + '">' + WATCH_STATES[s].label + '</span>';
+}
+function renderWatchSummary(){
+  const st = WatchStore.status();
+  const alert = document.getElementById("watch-storage-alert");
+  const msgs = [];
+  if(st.loadError) msgs.push("保存されていた視聴状況を読み込めませんでした。記録が破損しているか、ブラウザが保存領域へのアクセスを制限している可能性があります。"
+    + (st.backupFailed
+      ? "元のデータの退避にも失敗したため、新しく状態を保存すると元の記録は上書きされます。必要であれば、保存する前にブラウザの保存領域を確認してください。"
+      : "元のデータは退避済みで、新しく状態を保存するとこの警告は消えます。"));
+  if(st.readError) msgs.push("他のタブでの変更を読み込めませんでした。現在の表示内容を保持しています。");
+  if(st.unsaved) msgs.push("視聴状況をこの端末に保存できていません。画面上の変更は未保存で、ページを閉じると失われます。ブラウザの保存容量やプライベートブラウズの設定を確認してください。");
+  alert.textContent = msgs.join(" ");
+  alert.classList.toggle("hidden", msgs.length === 0);
+  const counts = WatchStore.counts(VIDEOS.map(v => v.video_id));
+  document.getElementById("watch-summary").innerHTML =
+    '<span class="ws">全 <b>' + counts.all + '</b> 本</span>'
+    + '<span class="ws">未設定 <b>' + counts.unset + '</b></span>'
+    + '<span class="ws">視聴済み <b>' + counts.watched + '</b></span>'
+    + '<span class="ws">あとで見る <b>' + counts.later + '</b></span>'
+    + '<span class="ws">視聴予定なし <b>' + counts.skip + '</b></span>';
+}
+function openWatchMenu(videoId){
+  const v = VIDEOS.find(x => x.video_id === videoId);
+  if(!v) return;
+  const cur = WatchStore.get(videoId);
+  const back = document.createElement("div");
+  back.className = "sheet-back";
+  const opts = Object.entries(WATCH_STATES).map(([key, meta]) =>
+    '<button type="button" class="opt' + (cur === key ? " sel" : "") + '" data-state="' + key + '">'
+    + '<span class="material-symbols-outlined">' + meta.icon + '</span>' + meta.label
+    + (cur === key ? '<span style="margin-left:auto;font-size:12px;color:var(--on-surface-variant)">もう一度タップで未設定に戻す</span>' : '')
+    + '</button>').join("");
+  const upcoming = v.broadcast_content === "upcoming";
+  const when = upcoming && v.scheduled_start_time ? new Date(v.scheduled_start_time) : null;
+  const pills = (v.category === "official" ? ' <span class="pill">公式</span>' : "")
+    + (upcoming ? ' <span class="pill solid">公開予約' + (when ? " " + hm(when) : "") + '</span>' : "");
+  back.innerHTML = '<div class="sheet" role="dialog" aria-label="動画の詳細">'
+    + '<h3>' + esc(v.title) + '</h3>' + pills + stateBadgeHTML(v)
+    + memberLinks(v)
+    + '<p class="sheet-meta">' + esc(v.channel_title) + ' ・ ' + ymd(v.pub) + " " + hm(v.pub).split(" ")[1] + ' ・ 再生 ' + fmtViews(v.views) + '</p>'
+    + '<a class="opt" href="' + esc(v.url) + '" target="_blank" rel="noopener" style="text-decoration:none">'
+    + '<span class="opt-thumb"><img src="' + esc(v.src) + '" data-fallback="' + esc(v.fallback) + '" alt=""></span>'
+    + '<span class="material-symbols-outlined">play_circle</span>YouTubeで開く</a>'
+    + opts
+    + '<button type="button" class="cancel">キャンセル</button></div>';
+  function close(){
+    document.removeEventListener("keydown", onKey);
+    back.remove();
+  }
+  function onKey(e){
+    if(e.key === "Escape") close();
+  }
+  document.addEventListener("keydown", onKey);
+  back.addEventListener("click", e => {
+    if(e.target === back || e.target.closest(".cancel")){ close(); return; }
+    if(e.target.closest("a")){ close(); return; }
+    const btn = e.target.closest("button.opt");
+    if(!btn) return;
+    WatchStore.set(videoId, btn.dataset.state === cur ? null : btn.dataset.state);
+    close();
+  });
+  document.body.appendChild(back);
+}
+function wireWatch(){
+  document.addEventListener("error", e => {
+    const img = e.target;
+    if(img && img.tagName === "IMG" && img.dataset.fallback){
+      const fb = img.dataset.fallback;
+      delete img.dataset.fallback;
+      img.src = fb;
+    }
+  }, true);
+  document.addEventListener("click", e => {
+    const quick = e.target.closest("[data-watch-quick]");
+    if(quick){
+      const id = quick.dataset.watchQuick;
+      WatchStore.set(id, WatchStore.get(id) === "later" ? null : "later");
+      return;
+    }
+    if(e.target.closest("a")) return;
+    const card = e.target.closest("[data-watch-card]");
+    if(card) openWatchMenu(card.dataset.watchCard);
+  });
+  WatchStore.onChange(() => {
+    const y = window.scrollY;
+    if(!document.getElementById("view-all").classList.contains("hidden")) renderAll();
+    else if(!document.getElementById("view-new").classList.contains("hidden")) renderNew();
+    else if(!document.getElementById("view-member").classList.contains("hidden") && currentMember) renderMember(currentMember);
+    window.scrollTo(0, y);
+  });
+  document.getElementById("watch-export").addEventListener("click", () => {
+    const blob = new Blob([WatchStore.exportJSON()], {type:"application/json"});
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "sakamichi-watch-status.json";
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  });
+  const fileInput = document.getElementById("watch-import-file");
+  document.getElementById("watch-import").addEventListener("click", () => fileInput.click());
+  fileInput.addEventListener("change", async () => {
+    const note = document.getElementById("watch-io-note");
+    const file = fileInput.files[0];
+    fileInput.value = "";
+    if(!file) return;
+    const text = await file.text();
+    const result = WatchStore.importJSON(text);
+    if(!result){
+      note.textContent = "読み込めませんでした。ファイルの形式が正しくないため、既存の記録は変更していません。";
+    } else if(!result.saved){
+      note.textContent = "読み込んだ内容（" + result.total + "件中 " + result.changed + "件）を画面には反映しましたが、この端末に保存できませんでした。未保存のため、ページを閉じると失われます。";
+    } else {
+      note.textContent = "読み込みました（" + result.total + "件中 " + result.changed + "件を反映）。既存の記録は、更新時刻が新しい方を優先して統合しています。";
+    }
+  });
 }
 
 /* ---------- ルーター ---------- */
@@ -581,8 +937,8 @@ function cascadeFamily(prefix){
     opt.hidden = !ok; opt.disabled = !ok;
   }
   if(genSel.value && fam && !genSel.value.startsWith(fam + ":")) genSel.value = "";
-  if(prefix === "af"){
-    const memSel = document.getElementById("af-member");
+  if(prefix === "af" || prefix === "wf"){
+    const memSel = document.getElementById(prefix + "-member");
     for(const grp of memSel.querySelectorAll("optgroup")){
       const ok = !fam || grp.dataset.family === fam;
       grp.hidden = !ok; grp.disabled = !ok;
@@ -627,6 +983,8 @@ async function init(){
     wireSegment("seg-new", f => { newFilter = f; renderNew(); });
     wireSegment("seg-all", f => { allFilter = f; renderAll(); });
     wireSegment("seg-members", f => { memFilter = f; renderMembers(); });
+    wireSegment("seg-all-state", f => { allStateFilter = f; renderAll(); });
+    wireWatch();
     ["aq", "af-category", "af-member", "af-gen", "af-sort"].forEach(id =>
       document.getElementById(id).addEventListener("input", renderAll));
     ["mq", "mf-gen", "mf-sort"].forEach(id =>
