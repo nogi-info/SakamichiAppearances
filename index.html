@@ -477,7 +477,7 @@ function cardHTML(v, now){
   const official = v.category === "official" ? '<span class="badge-official">公式</span>' : "";
   const arr = (v.arw/v.arh).toFixed(4);
   return '<article class="card' + (v.vertical ? " portrait" : "") + '" data-watch-card="' + esc(v.video_id) + '" style="--arr:' + arr + ';--arstr:' + v.arw + '/' + v.arh + '">'
-    + '<div class="thumb"><img src="' + v.src + '" alt="" loading="lazy" onerror="this.onerror=null;this.src=\'' + v.fallback + '\'">'
+    + '<div class="thumb"><img src="' + esc(v.src) + '" data-fallback="' + esc(v.fallback) + '" alt="" loading="lazy">'
     + '<span class="chip"><span class="dot" style="background:' + dotColor + '"></span>' + relTime(v.pub, now) + '</span>'
     + badge
     + '<div class="overlay"><div class="ov-chan">' + official + '<span class="ch-name">' + esc(v.channel_title) + '</span></div>'
@@ -528,7 +528,7 @@ function vrowHTML(v){
   const pills = (v.category === "official" ? ' <span class="pill">公式</span>' : "")
     + (upcoming ? ' <span class="pill solid">公開予約' + (when ? " " + hm(when) : "") + '</span>' : "");
   return '<article class="vrow" data-watch-card="' + esc(v.video_id) + '">'
-    + '<span class="th"><img src="' + v.src + '" alt="" loading="lazy" onerror="this.onerror=null;this.src=\'' + v.fallback + '\'"></span>'
+    + '<span class="th"><img src="' + esc(v.src) + '" data-fallback="' + esc(v.fallback) + '" alt="" loading="lazy"></span>'
     + '<div class="info"><span class="t">' + esc(v.title) + '</span>' + pills + stateBadgeHTML(v)
     + memberLinks(v)
     + '<div class="meta">' + esc(v.channel_title) + ' ・ ' + ymd(v.pub) + " " + hm(v.pub).split(" ")[1] + ' ・ 再生 ' + fmtViews(v.views) + ' ・ 高評価 ' + (v.likes == null ? "―" : v.likes.toLocaleString("ja-JP")) + '</div>'
@@ -669,6 +669,15 @@ const WatchStore = (() => {
     return empty();
   }
   function persist(){
+    /* 保存直前に保存領域を読み直し、他タブの変更と動画ごとに統合してから書く。
+       これにより、異なる動画への同時変更が互いを上書きしない。 */
+    const r = tryRead();
+    if(r.ok){
+      for(const [id, it] of Object.entries(r.data.items)){
+        const cur = data.items[id];
+        if(!cur || it.t > cur.t) data.items[id] = it;
+      }
+    }
     try {
       localStorage.setItem(KEY, JSON.stringify(data));
       unsaved = false;
@@ -805,21 +814,37 @@ function openWatchMenu(videoId){
     + memberLinks(v)
     + '<p class="sheet-meta">' + esc(v.channel_title) + ' ・ ' + ymd(v.pub) + " " + hm(v.pub).split(" ")[1] + ' ・ 再生 ' + fmtViews(v.views) + '</p>'
     + '<a class="opt" href="' + esc(v.url) + '" target="_blank" rel="noopener" style="text-decoration:none">'
-    + '<span class="opt-thumb"><img src="' + v.src + '" alt="" onerror="this.onerror=null;this.src=\'' + v.fallback + '\'"></span>'
+    + '<span class="opt-thumb"><img src="' + esc(v.src) + '" data-fallback="' + esc(v.fallback) + '" alt=""></span>'
     + '<span class="material-symbols-outlined">play_circle</span>YouTubeで開く</a>'
     + opts
     + '<button type="button" class="cancel">キャンセル</button></div>';
+  function close(){
+    document.removeEventListener("keydown", onKey);
+    back.remove();
+  }
+  function onKey(e){
+    if(e.key === "Escape") close();
+  }
+  document.addEventListener("keydown", onKey);
   back.addEventListener("click", e => {
-    if(e.target === back || e.target.closest(".cancel")){ back.remove(); return; }
-    if(e.target.closest("a")){ back.remove(); return; }
+    if(e.target === back || e.target.closest(".cancel")){ close(); return; }
+    if(e.target.closest("a")){ close(); return; }
     const btn = e.target.closest("button.opt");
     if(!btn) return;
     WatchStore.set(videoId, btn.dataset.state === cur ? null : btn.dataset.state);
-    back.remove();
+    close();
   });
   document.body.appendChild(back);
 }
 function wireWatch(){
+  document.addEventListener("error", e => {
+    const img = e.target;
+    if(img && img.tagName === "IMG" && img.dataset.fallback){
+      const fb = img.dataset.fallback;
+      delete img.dataset.fallback;
+      img.src = fb;
+    }
+  }, true);
   document.addEventListener("click", e => {
     const quick = e.target.closest("[data-watch-quick]");
     if(quick){
