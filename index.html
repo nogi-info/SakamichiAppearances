@@ -359,14 +359,28 @@ function fmtViews(v){
   if(v >= 10000){ const s = (Math.round(v/1000)/10).toString().replace(/\.0$/,""); return s + "万回"; }
   return v.toLocaleString("ja-JP") + "回";
 }
+/* 個人名が特定できない動画は、タイトル・チャンネル名からグループ名を特定して表示する */
+const GROUP_NAMES = [
+  {name:"乃木坂46", fam:"nogizaka", pats:["乃木坂46","乃木坂配信中"]},
+  {name:"櫻坂46", fam:"keyaki_sakura", pats:["櫻坂46"]},
+  {name:"欅坂46", fam:"keyaki_sakura", pats:["欅坂46"]},
+  {name:"日向坂46", fam:"keyaki_hinata", pats:["日向坂46","日向坂ちゃんねる","ひなた坂46"]},
+  {name:"けやき坂46", fam:"keyaki_hinata", pats:["けやき坂46"]},
+];
+function groupLabel(v){
+  const hay = (v.title || "") + " " + (v.channel_title || "");
+  const found = GROUP_NAMES.filter(g => g.pats.some(p => hay.includes(p)));
+  if(found.length === 0) return {text:"坂道グループ", fam:null};
+  return {text: found.map(g => g.name).join("、"), fam: found[0].fam};
+}
 function memberLabel(v){
-  if(v.members.length === 0) return {text:"グループ公式動画", fam:null};
+  if(v.members.length === 0) return groupLabel(v);
   const names = v.members.slice(0,2).join("、");
   const rest = v.members.length > 2 ? " ほか" + (v.members.length-2) + "名" : "";
   return {text: names + rest, fam: famOf(v.members[0])};
 }
 function memberLinks(v){
-  if(v.members.length === 0) return '<span class="mem"><span class="dot" style="background:var(--primary-fixed-dim)"></span>グループ公式動画</span>';
+  if(v.members.length === 0){ const g = groupLabel(v); return '<span class="mem"><span class="dot" style="background:' + (g.fam ? FAMCOLOR[g.fam] : "var(--primary-fixed-dim)") + '"></span>' + esc(g.text) + '</span>'; }
   const fam = famOf(v.members[0]);
   const links = v.members.map(n => '<a href="#/member/' + encodeURIComponent(n) + '">' + esc(n) + '</a>').join("、");
   return '<span class="mem"><span class="dot" style="background:' + (fam ? FAMCOLOR[fam] : "var(--primary-fixed-dim)") + '"></span><span style="overflow:hidden;text-overflow:ellipsis">' + links + '</span></span>';
