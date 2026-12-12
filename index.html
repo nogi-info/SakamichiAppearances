@@ -145,6 +145,46 @@ section.day{padding:28px 0 12px}
 .member-note{font-size:13px;color:var(--on-surface-variant);margin:6px 0 2px}
 h3.sec{font-size:18px;font-weight:600;margin:26px 0 14px}
 
+/* ---------- watch status ---------- */
+.watch-summary{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}
+.watch-summary .ws{background:var(--surface-container-high);border-radius:9999px;padding:5px 14px;font-size:13px;font-weight:500;color:var(--on-surface-variant)}
+.watch-summary .ws b{color:var(--on-surface);font-size:14px}
+.seg-scroll{overflow-x:auto;max-width:100%;padding-bottom:2px}
+.seg-scroll .segment{white-space:nowrap}
+.watch-alert{background:#fdecea;border:1px solid #e5a09b;color:#7a1f1a;border-radius:12px;padding:12px 16px;font-size:13px;line-height:20px;margin:12px 0 4px}
+.watch-tools{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.watch-tools button{font-family:inherit;font-size:13px;font-weight:500;padding:8px 16px;border:1px solid var(--outline-variant);border-radius:9999px;background:var(--surface-container-lowest);color:var(--on-surface);cursor:pointer}
+.watch-tools button:hover{border-color:var(--primary);color:var(--primary)}
+.wrow{display:flex;gap:16px;background:var(--surface-container-lowest);border-radius:12px;overflow:hidden;box-shadow:0 1px 3px rgba(27,28,25,.07);padding:12px;align-items:center}
+.wrow .th{width:156px;height:88px;border-radius:8px;overflow:hidden;flex:none;background:var(--surface-container-highest);display:block}
+.wrow .th img{width:100%;height:100%;object-fit:contain;display:block}
+.wrow .info{flex:1;min-width:0}
+.wrow .t{font-size:15px;line-height:22px;font-weight:600;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.wrow .t:hover{text-decoration:underline}
+.wrow .mem{display:flex;align-items:center;gap:7px;margin-top:6px;font-size:13px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wrow .mem .dot{width:8px;height:8px;border-radius:9999px;flex:none}
+.wrow .meta{margin-top:4px;font-size:12px;font-weight:500;color:var(--on-surface-variant);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.state-btn{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:8px 16px;border-radius:9999px;border:1px solid var(--outline-variant);background:var(--surface-container-lowest);font-family:inherit;font-size:13px;font-weight:600;color:var(--on-surface-variant);cursor:pointer}
+.state-btn .material-symbols-outlined{font-size:18px}
+.state-btn.st-watched{background:#e3f2e4;border-color:#9ccc9f;color:#256b2e}
+.state-btn.st-later{background:#fff3d6;border-color:#ecc96a;color:#7a5b00}
+.state-btn.st-skip{background:var(--surface-container-high);border-color:var(--outline-variant);color:var(--on-surface-variant)}
+.sheet-back{position:fixed;inset:0;background:rgba(20,16,28,.45);z-index:90;display:flex;align-items:flex-end;justify-content:center}
+.sheet{background:var(--surface-container-lowest);width:100%;max-width:480px;border-radius:20px 20px 0 0;padding:20px 20px 28px;box-shadow:0 -8px 32px rgba(0,0,0,.25)}
+.sheet h3{font-size:15px;font-weight:600;margin:0 0 4px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.sheet .sheet-sub{font-size:12px;color:var(--on-surface-variant);margin-bottom:14px}
+.sheet button.opt{display:flex;align-items:center;gap:12px;width:100%;min-height:52px;padding:10px 14px;border:1px solid var(--outline-variant);border-radius:12px;background:var(--surface-container-lowest);font-family:inherit;font-size:15px;font-weight:500;color:var(--on-surface);cursor:pointer;margin-bottom:8px;text-align:left}
+.sheet button.opt .material-symbols-outlined{font-size:22px}
+.sheet button.opt.sel{border-color:var(--primary);background:var(--primary-fixed);font-weight:600}
+.sheet button.cancel{width:100%;min-height:48px;border:0;background:transparent;font-family:inherit;font-size:14px;font-weight:500;color:var(--on-surface-variant);cursor:pointer}
+@media (max-width:767px){
+  .wrow{gap:12px;padding:10px}
+  .wrow .th{width:112px;height:64px}
+  .state-btn{padding:8px 10px}
+  .state-btn .st-label{display:none}
+  .segment button{padding:6px 14px}
+}
+
 /* ---------- footer ---------- */
 footer.site{margin-top:56px;background:var(--surface-container-low)}
 .footer-in{max-width:1280px;margin:0 auto;padding:32px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
@@ -190,6 +230,7 @@ footer.site{margin-top:56px;background:var(--surface-container-low)}
         <a href="#/new" data-route="new">新着動画</a>
         <a href="#/all" data-route="all">全動画</a>
         <a href="#/members" data-route="members">メンバー</a>
+        <a href="#/watch" data-route="watch">視聴状況</a>
       </nav>
     </div>
   </div>
@@ -197,6 +238,7 @@ footer.site{margin-top:56px;background:var(--surface-container-low)}
     <a href="#/new" data-route="new">新着動画</a>
     <a href="#/all" data-route="all">全動画</a>
     <a href="#/members" data-route="members">メンバー</a>
+    <a href="#/watch" data-route="watch">視聴状況</a>
   </nav>
 </header>
 
@@ -285,6 +327,53 @@ footer.site{margin-top:56px;background:var(--surface-container-low)}
     <p class="count-line" id="members-count"></p>
     <div class="mgrid" id="members-grid"></div>
     <p class="empty hidden" id="members-empty">条件に合うメンバーがいません。</p>
+  </section>
+
+  <!-- 視聴状況 -->
+  <section id="view-watch" class="hidden">
+    <h2 class="view-title">視聴状況</h2>
+    <p class="view-sub">各動画に「視聴済み」「あとで見る」「視聴予定なし」を設定して管理できます。</p>
+    <p class="view-note">状態はこの端末のブラウザ内に保存されます。ブラウザのデータを消去すると失われるため、大切な記録は下の「書き出し」で保存してください。</p>
+    <p class="watch-alert hidden" id="watch-storage-alert" role="alert"></p>
+    <div class="watch-summary" id="watch-summary"></div>
+    <div class="toolbar">
+      <input id="wq" type="search" placeholder="タイトル・チャンネル名・メンバー名で検索">
+    </div>
+    <div class="seg-scroll"><div class="segment" id="seg-watch-state" role="tablist" aria-label="視聴状態フィルター">
+      <button type="button" data-filter="all" class="on">すべて</button>
+      <button type="button" data-filter="unset">未設定</button>
+      <button type="button" data-filter="watched">視聴済み</button>
+      <button type="button" data-filter="later">あとで見る</button>
+      <button type="button" data-filter="skip">視聴予定なし</button>
+    </div></div>
+    <div class="toolbar">
+      <div class="segment" id="seg-watch" role="tablist" aria-label="メンバー区分フィルター">
+        <button type="button" data-filter="all" class="on">すべて</button>
+        <button type="button" data-filter="active">現役</button>
+        <button type="button" data-filter="og">OG</button>
+      </div>
+      <select id="wf-family">
+        <option value="">グループ：すべて</option>
+        <option value="nogizaka">乃木坂46系</option>
+        <option value="keyaki_sakura">欅坂46・櫻坂46系</option>
+        <option value="keyaki_hinata">けやき坂46・日向坂46系</option>
+      </select>
+      <select id="wf-member"><option value="">メンバー：すべて</option></select>
+      <select id="wf-gen"><option value="">期：すべて</option></select>
+      <select id="wf-sort">
+        <option value="new">新着順</option>
+        <option value="views">再生数順</option>
+      </select>
+    </div>
+    <p class="count-line" id="watch-count"></p>
+    <div class="vlist" id="watch-list"></div>
+    <p class="empty hidden" id="watch-empty">条件に合う動画がありません。</p>
+    <div class="watch-tools">
+      <button type="button" id="watch-export">視聴状況を書き出す（JSON）</button>
+      <button type="button" id="watch-import">視聴状況を読み込む（JSON）</button>
+      <input type="file" id="watch-import-file" accept="application/json,.json" class="hidden">
+    </div>
+    <p class="view-note" id="watch-io-note"></p>
   </section>
 
   <!-- メンバー詳細 -->
@@ -534,14 +623,272 @@ function renderMember(name){
     + (list.length ? '<div class="vlist">' + list.map(vrowHTML).join("") + '</div>' : '<p class="empty">掲載中の出演動画はまだありません。</p>');
 }
 
+/* ---------- 視聴状況ストア（画面から独立） ---------- */
+/* 保存形式: {version:1, items:{動画ID:{s:"watched"|"later"|"skip"|null, t:更新時刻ms}}}
+   s:null は解除のトゥームストーン。第2段階の同期・競合解決はこの層の外で別途設計する。 */
+const WATCH_STATES = {
+  watched: {label:"視聴済み", icon:"check_circle"},
+  later:   {label:"あとで見る", icon:"schedule"},
+  skip:    {label:"視聴予定なし", icon:"block"},
+};
+const WatchStore = (() => {
+  const KEY = "sakamichi-watch-v1";
+  const listeners = new Set();
+  let loadError = false;   // 読み込み失敗（アクセス不可・破損）。保存に成功したら解消
+  let backupFailed = false; // 破損データの退避にも失敗
+  let readError = false;    // storageイベント時の再読み込み失敗（現在のdataは保持）
+  let unsaved = false;     // メモリ上の変更が保存できていない
+  let data = load();
+  function empty(){ return {version:1, items:Object.create(null)}; }
+  function validItem(it){
+    return it && typeof it === "object"
+      && (it.s === null || Object.prototype.hasOwnProperty.call(WATCH_STATES, it.s))
+      && typeof it.t === "number" && isFinite(it.t) && it.t >= 0;
+  }
+  function validate(obj){
+    if(!obj || typeof obj !== "object" || obj.version !== 1
+       || !obj.items || typeof obj.items !== "object" || Array.isArray(obj.items)) return null;
+    const items = Object.create(null);
+    for(const [id, it] of Object.entries(obj.items)){
+      if(typeof id !== "string" || !/^[A-Za-z0-9_-]{1,64}$/.test(id)
+         || id === "__proto__" || id === "constructor" || id === "prototype"
+         || !validItem(it)) return null;
+      items[id] = {s: it.s, t: it.t};
+    }
+    return {version:1, items};
+  }
+  /* 読み込みを試みるだけの関数。失敗しても現在の状態には触れない。
+     戻り値: {ok:true, data} / {ok:false, raw}（rawは破損時の退避用、取得不可ならnull） */
+  function tryRead(){
+    let raw;
+    try { raw = localStorage.getItem(KEY); }
+    catch(e){ return {ok:false, raw:null}; }
+    if(!raw) return {ok:true, data:empty()};
+    let parsed = null;
+    try { parsed = validate(JSON.parse(raw)); } catch(e){}
+    if(!parsed) return {ok:false, raw};
+    return {ok:true, data:parsed};
+  }
+  function load(){
+    const r = tryRead();
+    if(r.ok) return r.data;
+    loadError = true;
+    if(r.raw){
+      /* 破損データを黙って捨てず、退避を試みてから空で開始する */
+      try { localStorage.setItem(KEY + "-backup", r.raw); }
+      catch(e){ backupFailed = true; }
+    }
+    return empty();
+  }
+  function persist(){
+    try {
+      localStorage.setItem(KEY, JSON.stringify(data));
+      unsaved = false;
+      loadError = false;
+      backupFailed = false;
+      readError = false;
+      return true;
+    } catch(e){
+      /* setItem の失敗では既存の保存データは書き換わらない */
+      unsaved = true;
+      return false;
+    }
+  }
+  function notify(){ listeners.forEach(fn => { try { fn(); } catch(e){} }); }
+  window.addEventListener("storage", e => {
+    if(e.key !== KEY) return;
+    const r = tryRead();
+    if(!r.ok){
+      /* 読み込み失敗時は現在のdataと未保存状態をそのまま保持する */
+      readError = true;
+      notify();
+      return;
+    }
+    readError = false;
+    loadError = false;
+    backupFailed = false;
+    if(unsaved){
+      /* 未保存の変更がある場合は、他タブの内容と動画ごとに新しい方を残して統合し、
+         未保存状態と警告は維持する */
+      for(const [id, it] of Object.entries(r.data.items)){
+        const cur = data.items[id];
+        if(!cur || it.t > cur.t) data.items[id] = it;
+      }
+    } else {
+      data = r.data;
+    }
+    notify();
+  });
+  return {
+    get(videoId){
+      const it = data.items[videoId];
+      return it && it.s ? it.s : null;
+    },
+    set(videoId, state){
+      if(state !== null && !WATCH_STATES[state]) return false;
+      data.items[videoId] = {s: state, t: Date.now()};
+      const ok = persist();
+      notify();
+      return ok;
+    },
+    counts(videoIds){
+      const c = {all:0, unset:0, watched:0, later:0, skip:0};
+      for(const id of videoIds){
+        c.all++;
+        const s = this.get(id);
+        if(s) c[s]++; else c.unset++;
+      }
+      return c;
+    },
+    exportJSON(){
+      return JSON.stringify({version:1, exported_at:new Date().toISOString(), items:data.items}, null, 2);
+    },
+    /* 検証に失敗したら既存データを変更せず null を返す。成功時は統合件数を返す。 */
+    importJSON(text){
+      let parsed;
+      try { parsed = JSON.parse(text); } catch(e){ return null; }
+      const incoming = validate(parsed);
+      if(!incoming) return null;
+      let changed = 0;
+      for(const [id, it] of Object.entries(incoming.items)){
+        const cur = data.items[id];
+        if(!cur || it.t > cur.t){ data.items[id] = it; changed++; }
+      }
+      let saved = true;
+      if(changed > 0){ saved = persist(); notify(); }
+      return {total:Object.keys(incoming.items).length, changed, saved};
+    },
+    onChange(fn){ listeners.add(fn); },
+    status(){ return {loadError, backupFailed, readError, unsaved}; },
+  };
+})();
+
+/* ---------- 視聴状況ページ ---------- */
+let watchFilter = "all";
+let watchStateFilter = "all";
+function stateBtnHTML(v){
+  const s = WatchStore.get(v.video_id);
+  const meta = s ? WATCH_STATES[s] : {label:"未設定", icon:"radio_button_unchecked"};
+  return '<button type="button" class="state-btn' + (s ? " st-" + s : "") + '" data-watch-btn="' + esc(v.video_id) + '" aria-label="視聴状態を変更：現在' + meta.label + '">'
+    + '<span class="material-symbols-outlined">' + meta.icon + '</span><span class="st-label">' + meta.label + '</span></button>';
+}
+function wrowHTML(v){
+  const upcoming = v.broadcast_content === "upcoming";
+  const when = upcoming && v.scheduled_start_time ? new Date(v.scheduled_start_time) : null;
+  const pills = (v.category === "official" ? ' <span class="pill">公式</span>' : "")
+    + (upcoming ? ' <span class="pill solid">公開予約' + (when ? " " + hm(when) : "") + '</span>' : "");
+  return '<article class="wrow">'
+    + '<a class="th" href="' + esc(v.url) + '" target="_blank" rel="noopener"><img src="' + v.src + '" alt="" loading="lazy" onerror="this.onerror=null;this.src=\'' + v.fallback + '\'"></a>'
+    + '<div class="info"><a class="t" href="' + esc(v.url) + '" target="_blank" rel="noopener">' + esc(v.title) + '</a>' + pills
+    + memberLinks(v)
+    + '<div class="meta">' + esc(v.channel_title) + ' ・ ' + ymd(v.pub) + " " + hm(v.pub).split(" ")[1] + ' ・ 再生 ' + fmtViews(v.views) + '</div>'
+    + '</div>' + stateBtnHTML(v) + '</article>';
+}
+function renderWatch(){
+  const q = document.getElementById("wq").value.trim();
+  const fam = document.getElementById("wf-family").value;
+  const mem = document.getElementById("wf-member").value;
+  const gen = document.getElementById("wf-gen").value;
+  const sort = document.getElementById("wf-sort").value;
+  const st = WatchStore.status();
+  const alert = document.getElementById("watch-storage-alert");
+  const msgs = [];
+  if(st.loadError) msgs.push("保存されていた視聴状況を読み込めませんでした。記録が破損しているか、ブラウザが保存領域へのアクセスを制限している可能性があります。"
+    + (st.backupFailed
+      ? "元のデータの退避にも失敗したため、新しく状態を保存すると元の記録は上書きされます。必要であれば、保存する前にブラウザの保存領域を確認してください。"
+      : "元のデータは退避済みで、新しく状態を保存するとこの警告は消えます。"));
+  if(st.readError) msgs.push("他のタブでの変更を読み込めませんでした。現在の表示内容を保持しています。");
+  if(st.unsaved) msgs.push("視聴状況をこの端末に保存できていません。画面上の変更は未保存で、ページを閉じると失われます。ブラウザの保存容量やプライベートブラウズの設定を確認してください。");
+  alert.textContent = msgs.join(" ");
+  alert.classList.toggle("hidden", msgs.length === 0);
+  const counts = WatchStore.counts(VIDEOS.map(v => v.video_id));
+  document.getElementById("watch-summary").innerHTML =
+    '<span class="ws">全 <b>' + counts.all + '</b> 本</span>'
+    + '<span class="ws">未設定 <b>' + counts.unset + '</b></span>'
+    + '<span class="ws">視聴済み <b>' + counts.watched + '</b></span>'
+    + '<span class="ws">あとで見る <b>' + counts.later + '</b></span>'
+    + '<span class="ws">視聴予定なし <b>' + counts.skip + '</b></span>';
+  let list = VIDEOS.filter(v =>
+    (watchFilter === "all" || (watchFilter === "active" ? v.hasActive : v.hasOG)) &&
+    (watchStateFilter === "all"
+      || (watchStateFilter === "unset" ? !WatchStore.get(v.video_id) : WatchStore.get(v.video_id) === watchStateFilter)) &&
+    (!q || v.title.includes(q) || (v.channel_title || "").includes(q) || v.members.some(n => n.includes(q))) &&
+    (!fam || v.members.some(n => { const m = memberByName[n]; return m && m.family === fam; })) &&
+    (!mem || v.members.includes(mem)) &&
+    (!gen || v.members.some(n => { const m = memberByName[n]; return m && genKeyOf(m) === gen; }))
+  );
+  list.sort((a,b) => sort === "views" ? (b.views ?? -1) - (a.views ?? -1) : b.pub - a.pub);
+  document.getElementById("watch-count").innerHTML = "<b>" + list.length + "</b> 件の動画";
+  document.getElementById("watch-list").innerHTML = list.map(wrowHTML).join("");
+  document.getElementById("watch-empty").classList.toggle("hidden", list.length > 0);
+}
+function openWatchMenu(videoId){
+  const v = VIDEOS.find(x => x.video_id === videoId);
+  if(!v) return;
+  const cur = WatchStore.get(videoId);
+  const back = document.createElement("div");
+  back.className = "sheet-back";
+  const opts = Object.entries(WATCH_STATES).map(([key, meta]) =>
+    '<button type="button" class="opt' + (cur === key ? " sel" : "") + '" data-state="' + key + '">'
+    + '<span class="material-symbols-outlined">' + meta.icon + '</span>' + meta.label + '</button>').join("")
+    + '<button type="button" class="opt' + (!cur ? " sel" : "") + '" data-state="">'
+    + '<span class="material-symbols-outlined">radio_button_unchecked</span>未設定に戻す</button>';
+  back.innerHTML = '<div class="sheet" role="dialog" aria-label="視聴状態の変更">'
+    + '<h3>' + esc(v.title) + '</h3><p class="sheet-sub">' + esc(v.channel_title) + '</p>'
+    + opts + '<button type="button" class="cancel">キャンセル</button></div>';
+  back.addEventListener("click", e => {
+    if(e.target === back || e.target.closest(".cancel")){ back.remove(); return; }
+    const btn = e.target.closest("button.opt");
+    if(!btn) return;
+    WatchStore.set(videoId, btn.dataset.state || null);
+    back.remove();
+  });
+  document.body.appendChild(back);
+}
+function wireWatch(){
+  document.getElementById("watch-list").addEventListener("click", e => {
+    const btn = e.target.closest("[data-watch-btn]");
+    if(btn) openWatchMenu(btn.dataset.watchBtn);
+  });
+  WatchStore.onChange(() => {
+    if(!document.getElementById("view-watch").classList.contains("hidden")) renderWatch();
+  });
+  document.getElementById("watch-export").addEventListener("click", () => {
+    const blob = new Blob([WatchStore.exportJSON()], {type:"application/json"});
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "sakamichi-watch-status.json";
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  });
+  const fileInput = document.getElementById("watch-import-file");
+  document.getElementById("watch-import").addEventListener("click", () => fileInput.click());
+  fileInput.addEventListener("change", async () => {
+    const note = document.getElementById("watch-io-note");
+    const file = fileInput.files[0];
+    fileInput.value = "";
+    if(!file) return;
+    const text = await file.text();
+    const result = WatchStore.importJSON(text);
+    if(!result){
+      note.textContent = "読み込めませんでした。ファイルの形式が正しくないため、既存の記録は変更していません。";
+    } else if(!result.saved){
+      note.textContent = "読み込んだ内容（" + result.total + "件中 " + result.changed + "件）を画面には反映しましたが、この端末に保存できませんでした。未保存のため、ページを閉じると失われます。";
+    } else {
+      note.textContent = "読み込みました（" + result.total + "件中 " + result.changed + "件を反映）。既存の記録は、更新時刻が新しい方を優先して統合しています。";
+    }
+  });
+}
+
 /* ---------- ルーター ---------- */
-const VIEWS = ["new", "all", "members", "member"];
+const VIEWS = ["new", "all", "members", "member", "watch"];
 function route(){
   const h = location.hash || "#/new";
   let view = "new", param = null;
   if(h.startsWith("#/all")) view = "all";
   else if(h.startsWith("#/members")) view = "members";
   else if(h.startsWith("#/member/")){ view = "member"; param = decodeURIComponent(h.slice("#/member/".length)); }
+  else if(h.startsWith("#/watch")) view = "watch";
   VIEWS.forEach(v => document.getElementById("view-" + v).classList.toggle("hidden", v !== view));
   const navKey = view === "member" ? "members" : view;
   document.querySelectorAll("nav a[data-route]").forEach(a => a.classList.toggle("active", a.dataset.route === navKey));
@@ -549,6 +896,7 @@ function route(){
   else if(view === "all") renderAll();
   else if(view === "members") renderMembers();
   else if(view === "member") renderMember(param);
+  else if(view === "watch") renderWatch();
   window.scrollTo(0, 0);
 }
 function wireSegment(id, set){
@@ -581,8 +929,8 @@ function cascadeFamily(prefix){
     opt.hidden = !ok; opt.disabled = !ok;
   }
   if(genSel.value && fam && !genSel.value.startsWith(fam + ":")) genSel.value = "";
-  if(prefix === "af"){
-    const memSel = document.getElementById("af-member");
+  if(prefix === "af" || prefix === "wf"){
+    const memSel = document.getElementById(prefix + "-member");
     for(const grp of memSel.querySelectorAll("optgroup")){
       const ok = !fam || grp.dataset.family === fam;
       grp.hidden = !ok; grp.disabled = !ok;
@@ -622,11 +970,20 @@ async function init(){
       });
       memSel.appendChild(og);
     }
+    const wfMemSel = document.getElementById("wf-member");
+    for(const grp of memSel.querySelectorAll("optgroup")) wfMemSel.appendChild(grp.cloneNode(true));
     genOptions(document.getElementById("af-gen"));
     genOptions(document.getElementById("mf-gen"));
+    genOptions(document.getElementById("wf-gen"));
     wireSegment("seg-new", f => { newFilter = f; renderNew(); });
     wireSegment("seg-all", f => { allFilter = f; renderAll(); });
     wireSegment("seg-members", f => { memFilter = f; renderMembers(); });
+    wireSegment("seg-watch", f => { watchFilter = f; renderWatch(); });
+    wireSegment("seg-watch-state", f => { watchStateFilter = f; renderWatch(); });
+    ["wq", "wf-member", "wf-gen", "wf-sort"].forEach(id =>
+      document.getElementById(id).addEventListener("input", renderWatch));
+    document.getElementById("wf-family").addEventListener("input", () => { cascadeFamily("wf"); renderWatch(); });
+    wireWatch();
     ["aq", "af-category", "af-member", "af-gen", "af-sort"].forEach(id =>
       document.getElementById(id).addEventListener("input", renderAll));
     ["mq", "mf-gen", "mf-sort"].forEach(id =>
