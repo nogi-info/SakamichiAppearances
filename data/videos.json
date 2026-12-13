@@ -2,13 +2,54 @@
  "meta": {
   "collected_total": 10609,
   "official": 49,
-  "appearance": 388,
+  "appearance": 391,
   "excluded_not_legit_or_noise": 10130,
-  "excluded_user": 31,
-  "held_no_member_match": 11,
-  "updated_at": "2026-12-13T06:04:50.211109+09:00"
+  "excluded_user": 39,
+  "held_no_member_match": 0,
+  "updated_at": "2026-12-13T11:23:54.993267+09:00"
  },
  "videos": [
+  {
+   "video_id": "MhrfmJgJbYw",
+   "title": "【#NHK紅白】 #乃木坂46 「Same numbers」 #紅白こえてないけどおどっちゃった  ｜紅白歌合戦｜NHK｜#shorts",
+   "url": "https://www.youtube.com/watch?v=MhrfmJgJbYw",
+   "thumbnail": "https://i.ytimg.com/vi/MhrfmJgJbYw/mqdefault.jpg",
+   "channel_id": "UC8T8_deSUS97DWZeKO_TL9Q",
+   "channel_title": "NHK MUSIC",
+   "published_at": "2026-12-12T16:39:31Z",
+   "category": "appearance",
+   "members": [],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 2034,
+   "likes": 94,
+   "comments": 2,
+   "stats_at": "2026-12-13T05:57:53.710130+09:00",
+   "oar": [
+    1080,
+    1920
+   ],
+   "is_short": true
+  },
+  {
+   "video_id": "Xxo0DlSPIyA",
+   "title": "【Venue101】乃木坂46 / 君ロス│孤独と喪失を描いた「別れ」がテーマの最新曲 フード付きのSP衣装に注目│NHK",
+   "url": "https://www.youtube.com/watch?v=Xxo0DlSPIyA",
+   "thumbnail": "https://i.ytimg.com/vi/Xxo0DlSPIyA/mqdefault.jpg",
+   "channel_id": "UC8T8_deSUS97DWZeKO_TL9Q",
+   "channel_title": "NHK MUSIC",
+   "published_at": "2026-12-12T16:38:44Z",
+   "category": "appearance",
+   "members": [],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 4822,
+   "likes": 242,
+   "comments": null,
+   "stats_at": "2026-12-13T05:57:53.710130+09:00",
+   "oar": null,
+   "is_short": false
+  },
   {
    "video_id": "mJM4h1SnTl8",
    "title": "櫻坂TALK ABOUT #73【アイドルになって本当によかった、と思った瞬間/大園玲/田村保乃/松田里奈】",
@@ -49,6 +90,27 @@
    "views": 6068,
    "likes": 189,
    "comments": 18,
+   "stats_at": "2026-12-13T05:57:53.710130+09:00",
+   "oar": null,
+   "is_short": false
+  },
+  {
+   "video_id": "Sqd7IOa0ONk",
+   "title": "【購入品紹介】神戸レタスで冬の大当たりアイテムGET◎",
+   "url": "https://www.youtube.com/watch?v=Sqd7IOa0ONk",
+   "thumbnail": "https://i.ytimg.com/vi/Sqd7IOa0ONk/mqdefault.jpg",
+   "channel_id": "UCC4iZzCZMJBVxghrzwvMp8w",
+   "channel_title": "畠中清羅 / Seira Hatanaka",
+   "published_at": "2026-12-12T11:00:28Z",
+   "category": "appearance",
+   "members": [
+    "畠中清羅"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 2342,
+   "likes": 28,
+   "comments": 3,
    "stats_at": "2026-12-13T05:57:53.710130+09:00",
    "oar": null,
    "is_short": false
