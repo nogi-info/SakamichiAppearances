@@ -2,11 +2,11 @@
  "meta": {
   "collected_total": 11208,
   "official": 52,
-  "appearance": 399,
+  "appearance": 404,
   "excluded_not_legit_or_noise": 10707,
   "excluded_user": 45,
-  "held_no_member_match": 5,
-  "updated_at": "2026-12-14T08:44:55.381697+09:00"
+  "held_no_member_match": 0,
+  "updated_at": "2026-12-14T08:53:55.854358+09:00"
  },
  "videos": [
   {
@@ -225,6 +225,118 @@
    "views": 161607,
    "likes": 6385,
    "comments": 611,
+   "stats_at": "2026-12-14T05:57:53.298626+09:00",
+   "oar": null,
+   "is_short": false
+  },
+  {
+   "video_id": "kcg2rGBF5KE",
+   "title": "【乃木坂46】喋りすぎた結果、ラジオのコーナーが消えたアイドル？？？【エンタメNOW！】#やんなお",
+   "url": "https://www.youtube.com/watch?v=kcg2rGBF5KE",
+   "thumbnail": "https://i.ytimg.com/vi/kcg2rGBF5KE/mqdefault.jpg",
+   "channel_id": "UCKYjLMFZKK5f4fxBteryDSA",
+   "channel_title": "RUNWAY+ by GirlsAward",
+   "published_at": "2026-12-13T09:00:35Z",
+   "category": "appearance",
+   "members": [
+    "弓木奈於"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 10280,
+   "likes": 136,
+   "comments": 4,
+   "stats_at": "2026-12-14T05:57:53.298626+09:00",
+   "oar": [
+    1080,
+    1920
+   ],
+   "is_short": true
+  },
+  {
+   "video_id": "qRGOU5xE9YY",
+   "title": "いつもとはひと味違う表情に💎✨",
+   "url": "https://www.youtube.com/watch?v=qRGOU5xE9YY",
+   "thumbnail": "https://i.ytimg.com/vi/qRGOU5xE9YY/mqdefault.jpg",
+   "channel_id": "UCibcCKODsjYLMYjKVs145Cg",
+   "channel_title": "CanCam",
+   "published_at": "2026-12-13T06:00:08Z",
+   "category": "appearance",
+   "members": [
+    "川﨑桜",
+    "大野愛実"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 2183,
+   "likes": 117,
+   "comments": 1,
+   "stats_at": "2026-12-14T05:57:53.298626+09:00",
+   "oar": [
+    1080,
+    1920
+   ],
+   "is_short": true
+  },
+  {
+   "video_id": "b-zNyOv56OQ",
+   "title": "12/20(日) 『ゆたかな食の未来をさがして』／多種多様な“りんご”が紡ぐ長野 飯綱町の未来【TBS】",
+   "url": "https://www.youtube.com/watch?v=b-zNyOv56OQ",
+   "thumbnail": "https://i.ytimg.com/vi/b-zNyOv56OQ/mqdefault.jpg",
+   "channel_id": "UCbi8JAl4aaCg1KWxQSnIe7g",
+   "channel_title": "TBS『ゆたかな食の未来をさがして』",
+   "published_at": "2026-12-13T04:01:18Z",
+   "category": "appearance",
+   "members": [
+    "長濱ねる"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 317,
+   "likes": 23,
+   "comments": 0,
+   "stats_at": "2026-12-14T05:57:53.298626+09:00",
+   "oar": null,
+   "is_short": false
+  },
+  {
+   "video_id": "hgTN6O2TKcU",
+   "title": "長野 飯綱町「りんご」③持続可能なりんご活用法／『ゆたかな食の未来をさがして』【TBS】",
+   "url": "https://www.youtube.com/watch?v=hgTN6O2TKcU",
+   "thumbnail": "https://i.ytimg.com/vi/hgTN6O2TKcU/mqdefault.jpg",
+   "channel_id": "UCbi8JAl4aaCg1KWxQSnIe7g",
+   "channel_title": "TBS『ゆたかな食の未来をさがして』",
+   "published_at": "2026-12-13T04:00:13Z",
+   "category": "appearance",
+   "members": [
+    "長濱ねる"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 350,
+   "likes": 23,
+   "comments": 2,
+   "stats_at": "2026-12-14T05:57:53.298626+09:00",
+   "oar": null,
+   "is_short": false
+  },
+  {
+   "video_id": "Lpfvcc5l39k",
+   "title": "まなびより Vol.141 【もうかるはずが、ダマされる！SNS型投資詐欺】",
+   "url": "https://www.youtube.com/watch?v=Lpfvcc5l39k",
+   "thumbnail": "https://i.ytimg.com/vi/Lpfvcc5l39k/mqdefault.jpg",
+   "channel_id": "UCEfb_QMfEb3p0pnAUAqsN2A",
+   "channel_title": "TOKYO FM Podcasts",
+   "published_at": "2026-12-13T01:06:29Z",
+   "category": "appearance",
+   "members": [
+    "松井玲奈"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 252,
+   "likes": 1,
+   "comments": 0,
    "stats_at": "2026-12-14T05:57:53.298626+09:00",
    "oar": null,
    "is_short": false
