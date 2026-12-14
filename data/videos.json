@@ -2,11 +2,11 @@
  "meta": {
   "collected_total": 11805,
   "official": 55,
-  "appearance": 423,
+  "appearance": 427,
   "excluded_not_legit_or_noise": 11266,
-  "excluded_user": 45,
-  "held_no_member_match": 16,
-  "updated_at": "2026-12-15T06:06:30.710669+09:00"
+  "excluded_user": 57,
+  "held_no_member_match": 0,
+  "updated_at": "2026-12-15T08:13:56.040462+09:00"
  },
  "videos": [
   {
@@ -171,6 +171,27 @@
    "is_short": true
   },
   {
+   "video_id": "VxCne8TU4VE",
+   "title": "2026年12月13日(日)土田晃之 日曜のへそ",
+   "url": "https://www.youtube.com/watch?v=VxCne8TU4VE",
+   "thumbnail": "https://i.ytimg.com/vi/VxCne8TU4VE/mqdefault.jpg",
+   "channel_id": "UCYAyn8wOO_JIsIDtnnqgvGw",
+   "channel_title": "ニッポン放送PODCAST STATION",
+   "published_at": "2026-12-14T10:06:53Z",
+   "category": "appearance",
+   "members": [
+    "新内眞衣"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 581,
+   "likes": 4,
+   "comments": 0,
+   "stats_at": "2026-12-15T05:57:55.575285+09:00",
+   "oar": null,
+   "is_short": false
+  },
+  {
    "video_id": "mNwYHl7chVs",
    "title": "【じもきら98話】竹内希来里 番組初イベント＆竹原のうさぎパフェ！ | Kirari's First Fan Event & a Bunny Parfait",
    "url": "https://www.youtube.com/watch?v=mNwYHl7chVs",
@@ -256,6 +277,52 @@
    "is_short": true
   },
   {
+   "video_id": "4sX1huzBWLI",
+   "title": "【しんみと乃木坂46】結成4ヶ月、M-1ファイナリスト森本「しんみ」の結成秘話　語ってます。【エンタメNOW！】#やんなお #祝決勝進出",
+   "url": "https://www.youtube.com/watch?v=4sX1huzBWLI",
+   "thumbnail": "https://i.ytimg.com/vi/4sX1huzBWLI/mqdefault.jpg",
+   "channel_id": "UCKYjLMFZKK5f4fxBteryDSA",
+   "channel_title": "RUNWAY+ by GirlsAward",
+   "published_at": "2026-12-14T09:00:44Z",
+   "category": "appearance",
+   "members": [
+    "弓木奈於",
+    "金川沙耶"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 3273,
+   "likes": 50,
+   "comments": 0,
+   "stats_at": "2026-12-15T05:57:55.575285+09:00",
+   "oar": [
+    1080,
+    1920
+   ],
+   "is_short": true
+  },
+  {
+   "video_id": "YLOEqjDBYQQ",
+   "title": "【京子オールナイトニッポン裏話】京子の緊張を解くヒコロヒー/ヒコロヒー山田洋次監督からの感動のお手紙 /新コンテンツ「こそこそキョコロヒー」【だらだら本音】",
+   "url": "https://www.youtube.com/watch?v=YLOEqjDBYQQ",
+   "thumbnail": "https://i.ytimg.com/vi/YLOEqjDBYQQ/mqdefault.jpg",
+   "channel_id": "UCkGCQ4TN-8gvb8QCYIqygHw",
+   "channel_title": "動画、はじめてみました【テレビ朝日公式】",
+   "published_at": "2026-12-14T09:00:20Z",
+   "category": "appearance",
+   "members": [
+    "齊藤京子"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 31235,
+   "likes": 366,
+   "comments": 13,
+   "stats_at": "2026-12-15T05:57:55.575285+09:00",
+   "oar": null,
+   "is_short": false
+  },
+  {
    "video_id": "pAeuo8gFWIw",
    "title": "応援する姿までこんなに可愛いの？！与田祐希のバレーボール観戦💗",
    "url": "https://www.youtube.com/watch?v=pAeuo8gFWIw",
@@ -274,6 +341,30 @@
    "comments": 1,
    "stats_at": "2026-12-15T05:57:55.575285+09:00",
    "oar": null,
+   "is_short": true
+  },
+  {
+   "video_id": "nJ8nt1-ZP2E",
+   "title": "わしじゃないんか【大河ドラマ 豊臣兄弟！】| NHK | #shorts",
+   "url": "https://www.youtube.com/watch?v=nJ8nt1-ZP2E",
+   "thumbnail": "https://i.ytimg.com/vi/nJ8nt1-ZP2E/mqdefault.jpg",
+   "channel_id": "UCip8ve30-AoX2y2OtAAmqFA",
+   "channel_title": "NHK",
+   "published_at": "2026-12-14T03:45:22Z",
+   "category": "appearance",
+   "members": [
+    "菅井友香"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 42451,
+   "likes": 531,
+   "comments": 15,
+   "stats_at": "2026-12-15T05:57:55.575285+09:00",
+   "oar": [
+    1080,
+    1920
+   ],
    "is_short": true
   },
   {
