@@ -1,12 +1,12 @@
 {
  "meta": {
-  "collected_total": 11208,
+  "collected_total": 11209,
   "official": 52,
-  "appearance": 404,
+  "appearance": 405,
   "excluded_not_legit_or_noise": 10707,
   "excluded_user": 45,
   "held_no_member_match": 0,
-  "updated_at": "2026-12-14T08:53:55.854358+09:00"
+  "updated_at": "2026-12-15T00:10:05.597992+09:00"
  },
  "videos": [
   {
@@ -423,6 +423,27 @@
    "likes": 358,
    "comments": 8,
    "stats_at": "2026-12-14T05:57:53.298626+09:00",
+   "oar": null,
+   "is_short": false
+  },
+  {
+   "video_id": "AGve31pQoyY",
+   "title": "【独自視点でジャンプアニメをプレゼン！】俺だけ気づいちゃった大賞",
+   "url": "https://www.youtube.com/watch?v=AGve31pQoyY",
+   "thumbnail": "https://i.ytimg.com/vi/AGve31pQoyY/mqdefault.jpg",
+   "channel_id": "UC47AYUs8AVU1QsT5LhpXjaw",
+   "channel_title": "ジャンプチャンネル",
+   "published_at": "2026-12-12T12:00:10Z",
+   "category": "appearance",
+   "members": [
+    "田村真佑"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 91602,
+   "likes": 848,
+   "comments": 44,
+   "stats_at": "2026-12-15T00:09:53.941150+09:00",
    "oar": null,
    "is_short": false
   },
