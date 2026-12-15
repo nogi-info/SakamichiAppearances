@@ -2,13 +2,34 @@
  "meta": {
   "collected_total": 12302,
   "official": 58,
-  "appearance": 438,
+  "appearance": 445,
   "excluded_not_legit_or_noise": 11738,
-  "excluded_user": 57,
-  "held_no_member_match": 11,
-  "updated_at": "2026-12-16T06:06:06.713738+09:00"
+  "excluded_user": 61,
+  "held_no_member_match": 0,
+  "updated_at": "2026-12-16T08:34:47.946856+09:00"
  },
  "videos": [
+  {
+   "video_id": "Gy7XKGERsPM",
+   "title": "鹿児島の地の物を取りそろえるレストラン「Zino」で鹿児島の新名物！？漆黒の「薩黒鍋」を味わう！",
+   "url": "https://www.youtube.com/watch?v=Gy7XKGERsPM",
+   "thumbnail": "https://i.ytimg.com/vi/Gy7XKGERsPM/mqdefault.jpg",
+   "channel_id": "UCnYJK7R2UXQtdyA0rdqOpXA",
+   "channel_title": "ゆるふわちゃんねる",
+   "published_at": "2026-12-15T14:04:25Z",
+   "category": "appearance",
+   "members": [
+    "秋元真夏"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 5299,
+   "likes": 272,
+   "comments": 22,
+   "stats_at": "2026-12-16T05:58:05.562532+09:00",
+   "oar": null,
+   "is_short": false
+  },
   {
    "video_id": "Xop5ekzHsiI",
    "title": "【背徳メシ チーズ推し】レインボーのジャンボたかおさん、松村沙友理さんが食べ尽くす！",
@@ -120,6 +141,75 @@
    "is_short": true
   },
   {
+   "video_id": "SRno1mWwAAU",
+   "title": "台本飛ばしネキ",
+   "url": "https://www.youtube.com/watch?v=SRno1mWwAAU",
+   "thumbnail": "https://i.ytimg.com/vi/SRno1mWwAAU/mqdefault.jpg",
+   "channel_id": "UCYAyn8wOO_JIsIDtnnqgvGw",
+   "channel_title": "ニッポン放送PODCAST STATION",
+   "published_at": "2026-12-15T11:00:36Z",
+   "category": "appearance",
+   "members": [
+    "富田鈴花"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 7780,
+   "likes": 149,
+   "comments": 2,
+   "stats_at": "2026-12-16T05:58:05.562532+09:00",
+   "oar": [
+    1080,
+    1920
+   ],
+   "is_short": true
+  },
+  {
+   "video_id": "N9n5l4pDrLE",
+   "title": "そろそろダウンが恋しくなる季節❄️",
+   "url": "https://www.youtube.com/watch?v=N9n5l4pDrLE",
+   "thumbnail": "https://i.ytimg.com/vi/N9n5l4pDrLE/mqdefault.jpg",
+   "channel_id": "UCibcCKODsjYLMYjKVs145Cg",
+   "channel_title": "CanCam",
+   "published_at": "2026-12-15T11:00:30Z",
+   "category": "appearance",
+   "members": [
+    "川﨑桜"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 1672,
+   "likes": 69,
+   "comments": 1,
+   "stats_at": "2026-12-16T05:58:05.562532+09:00",
+   "oar": [
+    1080,
+    1920
+   ],
+   "is_short": true
+  },
+  {
+   "video_id": "299o5Mvqnhw",
+   "title": "【大号泣】AKB48八木愛月が収録でスタッフに子供扱いされて...『アナザーゾーン』ABEMAで無料配信中",
+   "url": "https://www.youtube.com/watch?v=299o5Mvqnhw",
+   "thumbnail": "https://i.ytimg.com/vi/299o5Mvqnhw/mqdefault.jpg",
+   "channel_id": "UC9OvLVXb-okaVtoK9V8Biwg",
+   "channel_title": "ABEMA バラエティ【公式】",
+   "published_at": "2026-12-15T10:00:02Z",
+   "category": "appearance",
+   "members": [
+    "白石麻衣"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 26805,
+   "likes": 277,
+   "comments": 29,
+   "stats_at": "2026-12-16T05:58:05.562532+09:00",
+   "oar": null,
+   "is_short": false
+  },
+  {
    "video_id": "oGMTxBpUmgQ",
    "title": "生駒里奈さん・相場詩織さんのユニット「いこしお秋田」ラジオ公開収録　東京で通じなかった秋田弁などのエピソード披露　秋田",
    "url": "https://www.youtube.com/watch?v=oGMTxBpUmgQ",
@@ -187,6 +277,27 @@
    "is_short": true
   },
   {
+   "video_id": "7JyRWDHWN5I",
+   "title": "#5 考えろ少しぐらいよ！",
+   "url": "https://www.youtube.com/watch?v=7JyRWDHWN5I",
+   "thumbnail": "https://i.ytimg.com/vi/7JyRWDHWN5I/mqdefault.jpg",
+   "channel_id": "UCYAyn8wOO_JIsIDtnnqgvGw",
+   "channel_title": "ニッポン放送PODCAST STATION",
+   "published_at": "2026-12-15T09:00:17Z",
+   "category": "appearance",
+   "members": [
+    "富田鈴花"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 11755,
+   "likes": 390,
+   "comments": 19,
+   "stats_at": "2026-12-16T05:58:05.562532+09:00",
+   "oar": null,
+   "is_short": false
+  },
+  {
    "video_id": "anReyl8SAw8",
    "title": "【乃木坂46】田村真佑＆代打MC金川紗耶　「生のアイドルが好き」アフタートーク （2026/12/5(土)放送）",
    "url": "https://www.youtube.com/watch?v=anReyl8SAw8",
@@ -234,6 +345,30 @@
    "is_short": true
   },
   {
+   "video_id": "scQWBIAxfP0",
+   "title": "日向坂46が他イベントのステージに出るのって珍しいですか？",
+   "url": "https://www.youtube.com/watch?v=scQWBIAxfP0",
+   "thumbnail": "https://i.ytimg.com/vi/scQWBIAxfP0/mqdefault.jpg",
+   "channel_id": "UCouV316ueTMMIlXvzKoe6kA",
+   "channel_title": "TSSオンデマンド",
+   "published_at": "2026-12-15T08:00:34Z",
+   "category": "appearance",
+   "members": [
+    "竹内希来里"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 5068,
+   "likes": 388,
+   "comments": 13,
+   "stats_at": "2026-12-16T05:58:05.562532+09:00",
+   "oar": [
+    1080,
+    1920
+   ],
+   "is_short": true
+  },
+  {
    "video_id": "110ozat6h7g",
    "title": "【公式】影山優佳さん出演 タウンハウジング 2026-2027 CF",
    "url": "https://www.youtube.com/watch?v=110ozat6h7g",
@@ -271,6 +406,27 @@
    "views": 213,
    "likes": null,
    "comments": null,
+   "stats_at": "2026-12-16T05:58:05.562532+09:00",
+   "oar": null,
+   "is_short": false
+  },
+  {
+   "video_id": "E4G-xheFCeE",
+   "title": "#124　絵でやってしまおうホトトギス",
+   "url": "https://www.youtube.com/watch?v=E4G-xheFCeE",
+   "thumbnail": "https://i.ytimg.com/vi/E4G-xheFCeE/mqdefault.jpg",
+   "channel_id": "UCYAyn8wOO_JIsIDtnnqgvGw",
+   "channel_title": "ニッポン放送PODCAST STATION",
+   "published_at": "2026-12-15T07:55:48Z",
+   "category": "appearance",
+   "members": [
+    "新内眞衣"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 3261,
+   "likes": 79,
+   "comments": 5,
    "stats_at": "2026-12-16T05:58:05.562532+09:00",
    "oar": null,
    "is_short": false
