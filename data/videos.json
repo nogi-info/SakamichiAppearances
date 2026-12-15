@@ -1,12 +1,12 @@
 {
  "meta": {
-  "collected_total": 12302,
+  "collected_total": 12303,
   "official": 58,
-  "appearance": 445,
+  "appearance": 446,
   "excluded_not_legit_or_noise": 11738,
   "excluded_user": 61,
   "held_no_member_match": 0,
-  "updated_at": "2026-12-16T08:34:47.946856+09:00"
+  "updated_at": "2026-12-16T08:46:31.780436+09:00"
  },
  "videos": [
   {
@@ -470,6 +470,28 @@
    "likes": 421,
    "comments": 13,
    "stats_at": "2026-12-16T05:58:05.562532+09:00",
+   "oar": null,
+   "is_short": false
+  },
+  {
+   "video_id": "FRNS99LJl-s",
+   "title": "【予告】手仕込大きいとん勝つカレー（12月17日より数量限定で販売）",
+   "url": "https://www.youtube.com/watch?v=FRNS99LJl-s",
+   "thumbnail": "https://i.ytimg.com/vi/FRNS99LJl-s/mqdefault.jpg",
+   "channel_id": "UCN4Dbqt67WAyK-krKNSLPxw",
+   "channel_title": "カレーハウスCoCo壱番屋【ココイチ】公式YouTubeチャンネル",
+   "published_at": "2026-12-15T00:59:20Z",
+   "category": "appearance",
+   "members": [
+    "松田好花",
+    "河田陽菜"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 83148,
+   "likes": 2755,
+   "comments": null,
+   "stats_at": "2026-12-16T08:46:14.646680+09:00",
    "oar": null,
    "is_short": false
   },
