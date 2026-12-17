@@ -2,11 +2,11 @@
  "meta": {
   "collected_total": 13348,
   "official": 65,
-  "appearance": 503,
+  "appearance": 505,
   "excluded_not_legit_or_noise": 12707,
-  "excluded_user": 64,
-  "held_no_member_match": 9,
-  "updated_at": "2026-12-18T06:09:40.086885+09:00"
+  "excluded_user": 71,
+  "held_no_member_match": 0,
+  "updated_at": "2026-12-18T08:12:42.167275+09:00"
  },
  "videos": [
   {
@@ -529,6 +529,27 @@
    "is_short": true
   },
   {
+   "video_id": "vE83mziXY4Q",
+   "title": "#ダレハナアーカイブ ~ゲスト  終活クラブ  少年あああああさん~(2026年12月10日)",
+   "url": "https://www.youtube.com/watch?v=vE83mziXY4Q",
+   "thumbnail": "https://i.ytimg.com/vi/vE83mziXY4Q/mqdefault.jpg",
+   "channel_id": "UCEfb_QMfEb3p0pnAUAqsN2A",
+   "channel_title": "TOKYO FM Podcasts",
+   "published_at": "2026-12-17T06:08:23Z",
+   "category": "appearance",
+   "members": [
+    "潮紗理菜"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 222,
+   "likes": 2,
+   "comments": 0,
+   "stats_at": "2026-12-18T05:57:58.919342+09:00",
+   "oar": null,
+   "is_short": false
+  },
+  {
    "video_id": "Po2psWbb7_E",
    "title": "真ん中に座りたくなるよね👻⚡️ #shorts #日向坂ちゃんねる #日向坂46",
    "url": "https://www.youtube.com/watch?v=Po2psWbb7_E",
@@ -609,6 +630,27 @@
    "views": 6862,
    "likes": 35,
    "comments": 0,
+   "stats_at": "2026-12-18T05:57:58.919342+09:00",
+   "oar": null,
+   "is_short": false
+  },
+  {
+   "video_id": "FxxHkT5KCzc",
+   "title": "もしも、人生のガチャを引き直せるとしたら　映画『ガチャ-廻世界-』本予告",
+   "url": "https://www.youtube.com/watch?v=FxxHkT5KCzc",
+   "thumbnail": "https://i.ytimg.com/vi/FxxHkT5KCzc/mqdefault.jpg",
+   "channel_id": "UCRxDTCmIjgli-Xgh2KPE9dA",
+   "channel_title": "シネマトゥデイ",
+   "published_at": "2026-12-16T22:00:16Z",
+   "category": "appearance",
+   "members": [
+    "与田祐希"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 7284,
+   "likes": 61,
+   "comments": 6,
    "stats_at": "2026-12-18T05:57:58.919342+09:00",
    "oar": null,
    "is_short": false
