@@ -379,7 +379,7 @@ const FAM_SHORT = {nogizaka:"乃木坂", keyaki_sakura:"櫻坂系", keyaki_hinat
 const WD = ["日","月","火","水","木","金","土"];
 const esc = s => String(s ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
 const todayStr = () => { const d = new Date(); return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"); };
-const statusOf = m => (!m.graduation_date || m.graduation_date > todayStr()) ? "active" : "og";
+const statusOf = m => (!m.graduation_date || m.graduation_date >= todayStr()) ? "active" : "og";
 const genKeyOf = m => m.family + ":" + (m.generation.group == null ? "label:" + m.generation.label : "group:" + m.generation.group);
 
 let MEMBERS = [], VIDEOS = [], MEMBERS_META = {}, VIDEOS_META = {};
