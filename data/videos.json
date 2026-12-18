@@ -2,11 +2,11 @@
  "meta": {
   "collected_total": 13840,
   "official": 68,
-  "appearance": 528,
+  "appearance": 535,
   "excluded_not_legit_or_noise": 13159,
-  "excluded_user": 71,
-  "held_no_member_match": 14,
-  "updated_at": "2026-12-19T06:10:28.194755+09:00"
+  "excluded_user": 78,
+  "held_no_member_match": 0,
+  "updated_at": "2026-12-19T08:52:31.312880+09:00"
  },
  "videos": [
   {
@@ -75,6 +75,29 @@
    "stats_at": "2026-12-19T05:58:21.861228+09:00",
    "oar": null,
    "is_short": true
+  },
+  {
+   "video_id": "a_YA0z3T9LM",
+   "title": "【ひら砲】電機メーカーがプロジェクションマッピング！？銀行が挑む地域創生とは？老舗2社の知られざるイチバンを研究！【# 133】",
+   "url": "https://www.youtube.com/watch?v=a_YA0z3T9LM",
+   "thumbnail": "https://i.ytimg.com/vi/a_YA0z3T9LM/mqdefault.jpg",
+   "channel_id": "UCahRezMHsbBWG_4yRnNQhbA",
+   "channel_title": "カンニング竹山のイチバン研究所【公式】",
+   "published_at": "2026-12-18T12:30:36Z",
+   "category": "appearance",
+   "members": [
+    "伊藤かりん",
+    "中田花奈",
+    "平尾帆夏"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 5352,
+   "likes": 337,
+   "comments": 15,
+   "stats_at": "2026-12-19T05:58:21.861228+09:00",
+   "oar": null,
+   "is_short": false
   },
   {
    "video_id": "gnnjvjX7h1g",
@@ -189,6 +212,27 @@
     720,
     1280
    ],
+   "is_short": true
+  },
+  {
+   "video_id": "IE4fJVIwCpI",
+   "title": "年末年始の予定 with 日向坂OG",
+   "url": "https://www.youtube.com/watch?v=IE4fJVIwCpI",
+   "thumbnail": "https://i.ytimg.com/vi/IE4fJVIwCpI/mqdefault.jpg",
+   "channel_id": "UCYAyn8wOO_JIsIDtnnqgvGw",
+   "channel_title": "ニッポン放送PODCAST STATION",
+   "published_at": "2026-12-18T11:00:25Z",
+   "category": "appearance",
+   "members": [
+    "富田鈴花"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 9158,
+   "likes": 173,
+   "comments": 2,
+   "stats_at": "2026-12-19T05:58:21.861228+09:00",
+   "oar": null,
    "is_short": true
   },
   {
@@ -417,6 +461,28 @@
    "is_short": false
   },
   {
+   "video_id": "6PL24DHtI_Q",
+   "title": "#CDTVライブライブ ⚡️#櫻坂46 のみなさんからコメント到着！ #shorts",
+   "url": "https://www.youtube.com/watch?v=6PL24DHtI_Q",
+   "thumbnail": "https://i.ytimg.com/vi/6PL24DHtI_Q/mqdefault.jpg",
+   "channel_id": "UC8RGSE6ESHAr-M71qcY4Oqw",
+   "channel_title": "CDTV 公式YouTube",
+   "published_at": "2026-12-18T09:00:34Z",
+   "category": "appearance",
+   "members": [],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 5861,
+   "likes": 408,
+   "comments": 15,
+   "stats_at": "2026-12-19T05:58:21.861228+09:00",
+   "oar": [
+    1080,
+    1920
+   ],
+   "is_short": true
+  },
+  {
    "video_id": "W4rBvN3Fh-g",
    "title": "【珍現象】スピードを落とさず原宿駅に突入する弓木奈於",
    "url": "https://www.youtube.com/watch?v=W4rBvN3Fh-g",
@@ -485,6 +551,25 @@
     1920
    ],
    "is_short": true
+  },
+  {
+   "video_id": "wJq8aTn54Bg",
+   "title": "【CDTV】櫻坂46⚡️的野、ひらめきました💡",
+   "url": "https://www.youtube.com/watch?v=wJq8aTn54Bg",
+   "thumbnail": "https://i.ytimg.com/vi/wJq8aTn54Bg/mqdefault.jpg",
+   "channel_id": "UC8RGSE6ESHAr-M71qcY4Oqw",
+   "channel_title": "CDTV 公式YouTube",
+   "published_at": "2026-12-18T09:00:07Z",
+   "category": "appearance",
+   "members": [],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 24111,
+   "likes": 1047,
+   "comments": 53,
+   "stats_at": "2026-12-19T05:58:21.861228+09:00",
+   "oar": null,
+   "is_short": false
   },
   {
    "video_id": "3MFa1cI0pjs",
@@ -578,6 +663,72 @@
     1920
    ],
    "is_short": true
+  },
+  {
+   "video_id": "eMbWNM4f44o",
+   "title": "絶賛上演中！舞台『赤ひげ』ダイジェスト映像",
+   "url": "https://www.youtube.com/watch?v=eMbWNM4f44o",
+   "thumbnail": "https://i.ytimg.com/vi/eMbWNM4f44o/mqdefault.jpg",
+   "channel_id": "UCG1gvkmxc78Z-3ZEjPTC5Fw",
+   "channel_title": "明治座公式YouTubeチャンネル",
+   "published_at": "2026-12-18T06:30:04Z",
+   "category": "appearance",
+   "members": [
+    "丹生明里"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 1352,
+   "likes": 139,
+   "comments": 7,
+   "stats_at": "2026-12-19T05:58:21.861228+09:00",
+   "oar": null,
+   "is_short": false
+  },
+  {
+   "video_id": "NljhOYuGozU",
+   "title": "まなみんが魅せるホリデーメイク❄️✨",
+   "url": "https://www.youtube.com/watch?v=NljhOYuGozU",
+   "thumbnail": "https://i.ytimg.com/vi/NljhOYuGozU/mqdefault.jpg",
+   "channel_id": "UCibcCKODsjYLMYjKVs145Cg",
+   "channel_title": "CanCam",
+   "published_at": "2026-12-18T06:00:24Z",
+   "category": "appearance",
+   "members": [
+    "大野愛実"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 1812,
+   "likes": 109,
+   "comments": 10,
+   "stats_at": "2026-12-19T05:58:21.861228+09:00",
+   "oar": [
+    1080,
+    1920
+   ],
+   "is_short": true
+  },
+  {
+   "video_id": "2CZMvodK-14",
+   "title": "夜ドラ [青の花 器の森] スピンオフ「あの子の口紅」予告 | 12/21(月)夜11:00放送 | 前田拳太郎主演。もうひとつの、波佐見焼をめぐるラブストーリー | NHK",
+   "url": "https://www.youtube.com/watch?v=2CZMvodK-14",
+   "thumbnail": "https://i.ytimg.com/vi/2CZMvodK-14/mqdefault.jpg",
+   "channel_id": "UCip8ve30-AoX2y2OtAAmqFA",
+   "channel_title": "NHK",
+   "published_at": "2026-12-18T03:00:21Z",
+   "category": "appearance",
+   "members": [
+    "松井玲奈"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 15115,
+   "likes": 66,
+   "comments": null,
+   "stats_at": "2026-12-19T05:58:21.861228+09:00",
+   "oar": null,
+   "is_short": false
   },
   {
    "video_id": "eKN54dOtsnU",
