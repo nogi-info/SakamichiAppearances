@@ -2,11 +2,11 @@
  "meta": {
   "collected_total": 14388,
   "official": 69,
-  "appearance": 547,
+  "appearance": 552,
   "excluded_not_legit_or_noise": 13677,
-  "excluded_user": 78,
-  "held_no_member_match": 17,
-  "updated_at": "2026-12-20T06:07:50.676103+09:00"
+  "excluded_user": 90,
+  "held_no_member_match": 0,
+  "updated_at": "2026-12-20T10:36:14.320285+09:00"
  },
  "videos": [
   {
@@ -169,6 +169,51 @@
    "is_short": true
   },
   {
+   "video_id": "6ylJ6GOQB7g",
+   "title": "みんなでつなぐ、ひとつの物語。📕　#ミュージカルアーモンド 矢島暁子訳／祥伝社文庫",
+   "url": "https://www.youtube.com/watch?v=6ylJ6GOQB7g",
+   "thumbnail": "https://i.ytimg.com/vi/6ylJ6GOQB7g/mqdefault.jpg",
+   "channel_id": "UCuXI4zqsFnMSzC8fX5Cbbmg",
+   "channel_title": "EXシアター有明",
+   "published_at": "2026-12-19T10:10:34Z",
+   "category": "appearance",
+   "members": [
+    "富田鈴花"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 323,
+   "likes": 3,
+   "comments": 1,
+   "stats_at": "2026-12-20T05:58:22.056331+09:00",
+   "oar": [
+    1080,
+    1920
+   ],
+   "is_short": true
+  },
+  {
+   "video_id": "q0EATGKqLyM",
+   "title": "#66 「ゆいのり写真展振り返り」",
+   "url": "https://www.youtube.com/watch?v=q0EATGKqLyM",
+   "thumbnail": "https://i.ytimg.com/vi/q0EATGKqLyM/mqdefault.jpg",
+   "channel_id": "UCcHpt8DMdqihZ7mR0ItHluA",
+   "channel_title": "SBS Radio",
+   "published_at": "2026-12-19T10:07:44Z",
+   "category": "appearance",
+   "members": [
+    "今泉佑唯"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 128,
+   "likes": 4,
+   "comments": null,
+   "stats_at": "2026-12-20T05:58:22.056331+09:00",
+   "oar": null,
+   "is_short": false
+  },
+  {
    "video_id": "1A22QQl1i70",
    "title": "能條愛未のとある日常Vlog💇‍♀️🫧",
    "url": "https://www.youtube.com/watch?v=1A22QQl1i70",
@@ -259,6 +304,31 @@
    "is_short": true
   },
   {
+   "video_id": "xdDTOUj8c14",
+   "title": "撮影中も愛が止まらない…！",
+   "url": "https://www.youtube.com/watch?v=xdDTOUj8c14",
+   "thumbnail": "https://i.ytimg.com/vi/xdDTOUj8c14/mqdefault.jpg",
+   "channel_id": "UCibcCKODsjYLMYjKVs145Cg",
+   "channel_title": "CanCam",
+   "published_at": "2026-12-19T02:00:39Z",
+   "category": "appearance",
+   "members": [
+    "山下美月",
+    "加藤史帆"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 2105,
+   "likes": 108,
+   "comments": 9,
+   "stats_at": "2026-12-20T05:58:22.056331+09:00",
+   "oar": [
+    720,
+    1280
+   ],
+   "is_short": true
+  },
+  {
    "video_id": "24YlivdPGa8",
    "title": "【最年長&最年少コンビ】バレずに売り切れるのか⁉「日向坂46 CAFE 2026」キッチンカーに潜入！",
    "url": "https://www.youtube.com/watch?v=24YlivdPGa8",
@@ -297,6 +367,48 @@
    "views": 181,
    "likes": 4,
    "comments": 0,
+   "stats_at": "2026-12-20T05:58:22.056331+09:00",
+   "oar": null,
+   "is_short": false
+  },
+  {
+   "video_id": "udaM944olD8",
+   "title": "【自分でボケた映像に自分で突っ込め】さや香新山の伏線回収＆マユリカ阪本のキラーツッコミ『就職面接に１００社落ちた男の自己PR』〜ボケもツッコミもできる最強芸人　スイッチGP〜",
+   "url": "https://www.youtube.com/watch?v=udaM944olD8",
+   "thumbnail": "https://i.ytimg.com/vi/udaM944olD8/mqdefault.jpg",
+   "channel_id": "UCrEU0b3lpZyrFh7VImwWkxA",
+   "channel_title": "tvasahi",
+   "published_at": "2026-12-18T23:00:30Z",
+   "category": "appearance",
+   "members": [
+    "佐々木美玲"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 7730,
+   "likes": 43,
+   "comments": 3,
+   "stats_at": "2026-12-20T05:58:22.056331+09:00",
+   "oar": null,
+   "is_short": false
+  },
+  {
+   "video_id": "FZqx2oeTqug",
+   "title": "【自分でボケた映像に自分で突っ込め】ロコディ堂前神回答＆さまぁ〜ず三村ツッコミ炸裂『突然、タクシーの運転手が話しかけてきました』　〜ボケもツッコミもできる最強芸人　スイッチGP〜",
+   "url": "https://www.youtube.com/watch?v=FZqx2oeTqug",
+   "thumbnail": "https://i.ytimg.com/vi/FZqx2oeTqug/mqdefault.jpg",
+   "channel_id": "UCrEU0b3lpZyrFh7VImwWkxA",
+   "channel_title": "tvasahi",
+   "published_at": "2026-12-18T23:00:09Z",
+   "category": "appearance",
+   "members": [
+    "佐々木美玲"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 33654,
+   "likes": 254,
+   "comments": 17,
    "stats_at": "2026-12-20T05:58:22.056331+09:00",
    "oar": null,
    "is_short": false
