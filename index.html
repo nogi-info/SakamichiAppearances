@@ -260,14 +260,14 @@ footer.site{margin-top:56px;background:var(--surface-container-low)}
   <!-- 新着動画 -->
   <section id="view-new" class="hidden">
     <div class="page-head">
-      <p class="summary"><span class="dot"></span><span>朝6時までの24時間で <b id="sum-total">-</b> 件の新着（うちOGの出演 <b class="og" id="sum-og">-</b> 件）</span><span id="sum-updated"></span></p>
+      <p class="summary"><span class="dot"></span><span>前日0時〜24時の24時間で <b id="sum-total">-</b> 件の新着（うちOGの出演 <b class="og" id="sum-og">-</b> 件）</span><span id="sum-updated"></span></p>
       <div class="head-row">
         <div class="segment" id="seg-new" role="tablist" aria-label="メンバー区分フィルター">
           <button type="button" data-filter="all" class="on">すべて</button>
           <button type="button" data-filter="active">現役</button>
           <button type="button" data-filter="og">OG</button>
         </div>
-        <span class="update-note"><span class="material-symbols-outlined">schedule</span>データは毎日6時ごろ更新されます</span>
+        <span class="update-note"><span class="material-symbols-outlined">schedule</span>データは毎日0時ごろ更新されます</span>
       </div>
     </div>
     <div id="days"></div>
@@ -493,20 +493,19 @@ function cardHTML(v, now){
 }
 function renderNew(){
   const now = new Date();
-  // 新着の基準は毎朝6時（JST）に固定する（2026-12-11ユーザーの決定）。
-  // データ更新時刻以前で最も新しい朝6時を基準に、そこから遡る24時間に
-  // 公開された動画を出す。夕方以降の再生成で枠がずれて
-  // その日の新着が消えるのを防ぐため。
+  // 新着の基準は0時（JST）に固定する（2026-12-20新運用。収集は0:00開始）。
+  // データ更新時刻以前で最も新しい0時を基準に、そこから遡る24時間
+  // （前日0:00〜24:00）に公開された動画を出す。
   const updAt = VIDEOS_META.updated_at ? new Date(VIDEOS_META.updated_at) : now;
   const j = jst(updAt);
-  let anchorJst = Date.UTC(j.getUTCFullYear(), j.getUTCMonth(), j.getUTCDate(), 6, 0, 0);
+  let anchorJst = Date.UTC(j.getUTCFullYear(), j.getUTCMonth(), j.getUTCDate(), 0, 0, 0);
   if(anchorJst > j.getTime()) anchorJst -= 24*3600*1000;
   const anchor = new Date(anchorJst - 9*3600*1000);
   const winStart = new Date(anchor.getTime() - 24*3600*1000);
-  const win = VIDEOS.filter(v => v.pub >= winStart && v.pub <= anchor);
+  const win = VIDEOS.filter(v => v.pub >= winStart && v.pub < anchor);
   const upd = document.getElementById("sum-updated");
   const aj = jst(anchor), bj = jst(winStart);
-  if(upd) upd.textContent = "（" + (bj.getUTCMonth()+1) + "月" + bj.getUTCDate() + "日6時〜" + (aj.getUTCMonth()+1) + "月" + aj.getUTCDate() + "日6時に公開）";
+  if(upd) upd.textContent = "（" + (bj.getUTCMonth()+1) + "月" + bj.getUTCDate() + "日0時〜" + (aj.getUTCMonth()+1) + "月" + aj.getUTCDate() + "日0時に公開）";
   const vis = win.filter(v => newFilter === "all" || (newFilter === "active" ? v.hasActive : v.hasOG));
   document.getElementById("sum-total").textContent = vis.length;
   document.getElementById("sum-og").textContent = vis.filter(v => v.hasOG).length;
