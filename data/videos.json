@@ -2,11 +2,11 @@
  "meta": {
   "collected_total": 14825,
   "official": 69,
-  "appearance": 560,
+  "appearance": 567,
   "excluded_not_legit_or_noise": 14095,
-  "excluded_user": 90,
-  "held_no_member_match": 11,
-  "updated_at": "2026-12-21T00:10:41.703687+09:00"
+  "excluded_user": 94,
+  "held_no_member_match": 0,
+  "updated_at": "2026-12-21T00:23:27.719455+09:00"
  },
  "videos": [
   {
@@ -56,6 +56,27 @@
     1920
    ],
    "is_short": true
+  },
+  {
+   "video_id": "kQimlLJotaU",
+   "title": "【女流麻雀〜GEKOKUJYO〜2】#4 予選4回戦",
+   "url": "https://www.youtube.com/watch?v=kQimlLJotaU",
+   "thumbnail": "https://i.ytimg.com/vi/kQimlLJotaU/mqdefault.jpg",
+   "channel_id": "UCgZS8DeWLTe_wF1LXIaKGYw",
+   "channel_title": "麻雀メーテレNEXT【女流麻雀・理麗麻雀・天空麻雀】",
+   "published_at": "2026-12-20T12:00:16Z",
+   "category": "appearance",
+   "members": [
+    "中田花奈"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 630,
+   "likes": 15,
+   "comments": 5,
+   "stats_at": "2026-12-21T00:00:43.791513+09:00",
+   "oar": null,
+   "is_short": false
   },
   {
    "video_id": "crREddwuMps",
@@ -150,6 +171,70 @@
    "is_short": false
   },
   {
+   "video_id": "S-YrfmVfxxI",
+   "title": "【神実況】GⅠ未勝利の推し馬（惜し馬！？）が時代を超えて激突！岡安譲アナが夢の有馬記念を実況！フルレース実況を限定公開！【麒麟川島のクイズdeグランプリ・後編】",
+   "url": "https://www.youtube.com/watch?v=S-YrfmVfxxI",
+   "thumbnail": "https://i.ytimg.com/vi/S-YrfmVfxxI/mqdefault.jpg",
+   "channel_id": "UCJw-lp-C-Rhwe4WOTZkOxaw",
+   "channel_title": "カンテレ競馬【公式】",
+   "published_at": "2026-12-20T09:30:23Z",
+   "category": "appearance",
+   "members": [
+    "松田好花"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 12375,
+   "likes": 266,
+   "comments": 10,
+   "stats_at": "2026-12-21T00:00:43.791513+09:00",
+   "oar": null,
+   "is_short": false
+  },
+  {
+   "video_id": "78IZOEn-UfA",
+   "title": "【有馬記念2026】麒麟川島と楽しむ競馬クイズ！名馬伝説＆感動秘話！あなたは何問正解できる？【麒麟川島のクイズdeグランプリ】",
+   "url": "https://www.youtube.com/watch?v=78IZOEn-UfA",
+   "thumbnail": "https://i.ytimg.com/vi/78IZOEn-UfA/mqdefault.jpg",
+   "channel_id": "UCJw-lp-C-Rhwe4WOTZkOxaw",
+   "channel_title": "カンテレ競馬【公式】",
+   "published_at": "2026-12-20T09:00:06Z",
+   "category": "appearance",
+   "members": [
+    "松田好花"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 20863,
+   "likes": 525,
+   "comments": 5,
+   "stats_at": "2026-12-21T00:00:43.791513+09:00",
+   "oar": null,
+   "is_short": false
+  },
+  {
+   "video_id": "N1Swj1wMB8M",
+   "title": "#CDTVライブライブ ⚡️#乃木坂46 のみなさんからコメント到着！ #shorts",
+   "url": "https://www.youtube.com/watch?v=N1Swj1wMB8M",
+   "thumbnail": "https://i.ytimg.com/vi/N1Swj1wMB8M/mqdefault.jpg",
+   "channel_id": "UC8RGSE6ESHAr-M71qcY4Oqw",
+   "channel_title": "CDTV 公式YouTube",
+   "published_at": "2026-12-20T09:00:05Z",
+   "category": "appearance",
+   "members": [],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 2092,
+   "likes": 317,
+   "comments": 9,
+   "stats_at": "2026-12-21T00:00:43.791513+09:00",
+   "oar": [
+    1080,
+    1920
+   ],
+   "is_short": true
+  },
+  {
    "video_id": "e3ZUOMAjJPo",
    "title": "【全編無料放送】お顔出しなしゲーム配信 Vol.11【いくつかのおすすめをやります】",
    "url": "https://www.youtube.com/watch?v=e3ZUOMAjJPo",
@@ -171,6 +256,48 @@
    "is_short": false
   },
   {
+   "video_id": "IR3vf1IvHjw",
+   "title": "『ゆたかな食の未来をさがして』毎週日曜ひる１２:５４【TBS】",
+   "url": "https://www.youtube.com/watch?v=IR3vf1IvHjw",
+   "thumbnail": "https://i.ytimg.com/vi/IR3vf1IvHjw/mqdefault.jpg",
+   "channel_id": "UCbi8JAl4aaCg1KWxQSnIe7g",
+   "channel_title": "TBS『ゆたかな食の未来をさがして』",
+   "published_at": "2026-12-20T04:01:22Z",
+   "category": "appearance",
+   "members": [
+    "長濱ねる"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 134,
+   "likes": 12,
+   "comments": 0,
+   "stats_at": "2026-12-21T00:00:43.791513+09:00",
+   "oar": null,
+   "is_short": false
+  },
+  {
+   "video_id": "S1vH5P-vDeA",
+   "title": "長野 飯綱町「りんご」④多種多様なりんごが紡ぐ未来／『ゆたかな食の未来をさがして』【TBS】",
+   "url": "https://www.youtube.com/watch?v=S1vH5P-vDeA",
+   "thumbnail": "https://i.ytimg.com/vi/S1vH5P-vDeA/mqdefault.jpg",
+   "channel_id": "UCbi8JAl4aaCg1KWxQSnIe7g",
+   "channel_title": "TBS『ゆたかな食の未来をさがして』",
+   "published_at": "2026-12-20T04:00:15Z",
+   "category": "appearance",
+   "members": [
+    "長濱ねる"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 235,
+   "likes": 18,
+   "comments": 1,
+   "stats_at": "2026-12-21T00:00:43.791513+09:00",
+   "oar": null,
+   "is_short": false
+  },
+  {
    "video_id": "FgYMiTAvBrE",
    "title": "【サプライズ】日向坂46下田衣珠季さんへ、伊豆急行からのラブレター",
    "url": "https://www.youtube.com/watch?v=FgYMiTAvBrE",
@@ -187,6 +314,27 @@
    "views": 152258,
    "likes": 13723,
    "comments": 1226,
+   "stats_at": "2026-12-21T00:00:43.791513+09:00",
+   "oar": null,
+   "is_short": false
+  },
+  {
+   "video_id": "3Vaj38_cAqs",
+   "title": "まなびより Vol.142 【もしものときの新常識！あなたの命を守るマイナ救急】",
+   "url": "https://www.youtube.com/watch?v=3Vaj38_cAqs",
+   "thumbnail": "https://i.ytimg.com/vi/3Vaj38_cAqs/mqdefault.jpg",
+   "channel_id": "UCEfb_QMfEb3p0pnAUAqsN2A",
+   "channel_title": "TOKYO FM Podcasts",
+   "published_at": "2026-12-20T01:03:42Z",
+   "category": "appearance",
+   "members": [
+    "松井玲奈"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 244,
+   "likes": 4,
+   "comments": 1,
    "stats_at": "2026-12-21T00:00:43.791513+09:00",
    "oar": null,
    "is_short": false
