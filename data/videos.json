@@ -2,13 +2,34 @@
  "meta": {
   "collected_total": 15378,
   "official": 74,
-  "appearance": 581,
+  "appearance": 594,
   "excluded_not_legit_or_noise": 14609,
-  "excluded_user": 94,
-  "held_no_member_match": 20,
-  "updated_at": "2026-12-22T00:09:14.456892+09:00"
+  "excluded_user": 101,
+  "held_no_member_match": 0,
+  "updated_at": "2026-12-22T00:17:44.392744+09:00"
  },
  "videos": [
+  {
+   "video_id": "4gH-HNUNDLc",
+   "title": "池内博之、窪塚愛流と初共演「さすがキングの息子」と印象明かす　撮影現場で笑顔の2ショット",
+   "url": "https://www.youtube.com/watch?v=4gH-HNUNDLc",
+   "thumbnail": "https://i.ytimg.com/vi/4gH-HNUNDLc/mqdefault.jpg",
+   "channel_id": "UCDE_gujqIP9wEBZy0lVH_8Q",
+   "channel_title": "MANTAN TV",
+   "published_at": "2026-12-21T14:14:21Z",
+   "category": "appearance",
+   "members": [
+    "清宮レイ"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 64,
+   "likes": 10,
+   "comments": 0,
+   "stats_at": "2026-12-21T23:58:38.247547+09:00",
+   "oar": null,
+   "is_short": false
+  },
   {
    "video_id": "-tZSBwRW2lU",
    "title": "【Pxrge Trxxxper×般若 W主演】窪塚愛流、清宮レイ、 Jin Dogg、吉村界人、池内博之 ドラマ『警視庁麻薬取締課 MOGURA −黒トクリュウ潜入捜査−』配信記念プレミアイベント",
@@ -31,6 +52,27 @@
    "is_short": false
   },
   {
+   "video_id": "rQKwtFXX40I",
+   "title": "ラッパーの般若、W主演のPxrge Trxxxperを称賛「めっちゃ頑張ったよね」",
+   "url": "https://www.youtube.com/watch?v=rQKwtFXX40I",
+   "thumbnail": "https://i.ytimg.com/vi/rQKwtFXX40I/mqdefault.jpg",
+   "channel_id": "UCVCjfH_lIJGUdfotrN5Fftg",
+   "channel_title": "ENCOUNT｜エンカウント",
+   "published_at": "2026-12-21T13:10:37Z",
+   "category": "appearance",
+   "members": [
+    "清宮レイ"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 4,
+   "likes": 2,
+   "comments": 0,
+   "stats_at": "2026-12-21T23:58:38.247547+09:00",
+   "oar": null,
+   "is_short": false
+  },
+  {
    "video_id": "524AhkEMGDw",
    "title": "【12月21日(月)22:00～】「週刊乃木坂ニュース」MC：菅原咲月【スケジュールの都合により収録でお届け】",
    "url": "https://www.youtube.com/watch?v=524AhkEMGDw",
@@ -47,6 +89,27 @@
    "views": 20226,
    "likes": 1446,
    "comments": 39,
+   "stats_at": "2026-12-21T23:58:38.247547+09:00",
+   "oar": null,
+   "is_short": false
+  },
+  {
+   "video_id": "x5C0ZEV0lI8",
+   "title": "「MOGURA」劇中ラップバトルの対戦カード公開！　般若「Barkさんだけは絶対に出してくれ」と要望",
+   "url": "https://www.youtube.com/watch?v=x5C0ZEV0lI8",
+   "thumbnail": "https://i.ytimg.com/vi/x5C0ZEV0lI8/mqdefault.jpg",
+   "channel_id": "UCDE_gujqIP9wEBZy0lVH_8Q",
+   "channel_title": "MANTAN TV",
+   "published_at": "2026-12-21T12:30:04Z",
+   "category": "appearance",
+   "members": [
+    "清宮レイ"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 240,
+   "likes": 0,
+   "comments": 0,
    "stats_at": "2026-12-21T23:58:38.247547+09:00",
    "oar": null,
    "is_short": false
@@ -77,6 +140,90 @@
     1920
    ],
    "is_short": true
+  },
+  {
+   "video_id": "X_aK7PtJ6Xs",
+   "title": "【麻雀】第４期紅龍戦Ａ卓決勝１回戦",
+   "url": "https://www.youtube.com/watch?v=X_aK7PtJ6Xs",
+   "thumbnail": "https://i.ytimg.com/vi/X_aK7PtJ6Xs/mqdefault.jpg",
+   "channel_id": "UCqHDeUer8bgaqswSuFP7FxQ",
+   "channel_title": "日本プロ麻雀連盟",
+   "published_at": "2026-12-21T12:00:17Z",
+   "category": "appearance",
+   "members": [
+    "中田花奈"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 3140,
+   "likes": 16,
+   "comments": 0,
+   "stats_at": "2026-12-21T23:58:38.247547+09:00",
+   "oar": null,
+   "is_short": false
+  },
+  {
+   "video_id": "Y11SCD1nAY8",
+   "title": "般若、武尊とのアクションシーンは「ヒップホップ版クローズ？」　「武器持っても勝てない」",
+   "url": "https://www.youtube.com/watch?v=Y11SCD1nAY8",
+   "thumbnail": "https://i.ytimg.com/vi/Y11SCD1nAY8/mqdefault.jpg",
+   "channel_id": "UCDE_gujqIP9wEBZy0lVH_8Q",
+   "channel_title": "MANTAN TV",
+   "published_at": "2026-12-21T11:30:10Z",
+   "category": "appearance",
+   "members": [
+    "清宮レイ"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 499,
+   "likes": 2,
+   "comments": 0,
+   "stats_at": "2026-12-21T23:58:38.247547+09:00",
+   "oar": null,
+   "is_short": false
+  },
+  {
+   "video_id": "_w69U-1yjF4",
+   "title": "般若、武尊とのガチアクションに興奮「誰かロッタンみたいになるじゃん…」｜『警視庁麻薬取締課 MOGURA』",
+   "url": "https://www.youtube.com/watch?v=_w69U-1yjF4",
+   "thumbnail": "https://i.ytimg.com/vi/_w69U-1yjF4/mqdefault.jpg",
+   "channel_id": "UCD0CcyMnVhEeAV5tNVM04cg",
+   "channel_title": "マイナビニュース【エンタメ・ホビー】",
+   "published_at": "2026-12-21T11:26:44Z",
+   "category": "appearance",
+   "members": [
+    "清宮レイ"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 961,
+   "likes": 5,
+   "comments": 0,
+   "stats_at": "2026-12-21T23:58:38.247547+09:00",
+   "oar": null,
+   "is_short": false
+  },
+  {
+   "video_id": "_Sbnv83ZaOg",
+   "title": "Pxrge Trxxxper、初演技でW主演「脇役とかだと思ってた」　般若「がんばったよね。よかったよね」とねぎらう　「MOGURA」続編プレミアイベント",
+   "url": "https://www.youtube.com/watch?v=_Sbnv83ZaOg",
+   "thumbnail": "https://i.ytimg.com/vi/_Sbnv83ZaOg/mqdefault.jpg",
+   "channel_id": "UCDE_gujqIP9wEBZy0lVH_8Q",
+   "channel_title": "MANTAN TV",
+   "published_at": "2026-12-21T11:15:15Z",
+   "category": "appearance",
+   "members": [
+    "清宮レイ"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 536,
+   "likes": 5,
+   "comments": 0,
+   "stats_at": "2026-12-21T23:58:38.247547+09:00",
+   "oar": null,
+   "is_short": false
   },
   {
    "video_id": "B29riS1mFDQ",
@@ -124,6 +271,51 @@
    "is_short": true
   },
   {
+   "video_id": "5LecfLUpl48",
+   "title": "「大人になる」って、どういうこと？ 💭",
+   "url": "https://www.youtube.com/watch?v=5LecfLUpl48",
+   "thumbnail": "https://i.ytimg.com/vi/5LecfLUpl48/mqdefault.jpg",
+   "channel_id": "UCibcCKODsjYLMYjKVs145Cg",
+   "channel_title": "CanCam",
+   "published_at": "2026-12-21T11:00:17Z",
+   "category": "appearance",
+   "members": [
+    "山下美月"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 1431,
+   "likes": 100,
+   "comments": 3,
+   "stats_at": "2026-12-21T23:58:38.247547+09:00",
+   "oar": [
+    720,
+    1280
+   ],
+   "is_short": true
+  },
+  {
+   "video_id": "4WZgBybPjHI",
+   "title": "池内博之、窪塚愛流に本音ぶっちゃけ「さすがキングの息子」親子2代で共演に感激",
+   "url": "https://www.youtube.com/watch?v=4WZgBybPjHI",
+   "thumbnail": "https://i.ytimg.com/vi/4WZgBybPjHI/mqdefault.jpg",
+   "channel_id": "UCD0CcyMnVhEeAV5tNVM04cg",
+   "channel_title": "マイナビニュース【エンタメ・ホビー】",
+   "published_at": "2026-12-21T10:47:47Z",
+   "category": "appearance",
+   "members": [
+    "清宮レイ"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 2024,
+   "likes": 11,
+   "comments": 0,
+   "stats_at": "2026-12-21T23:58:38.247547+09:00",
+   "oar": null,
+   "is_short": false
+  },
+  {
    "video_id": "WsIELHUnGvc",
    "title": "青学アナウンス研究会・佐藤楓さん、寺田桃花さんクリスマスハイタッチフェスタをレポート！",
    "url": "https://www.youtube.com/watch?v=WsIELHUnGvc",
@@ -139,6 +331,27 @@
    "scheduled_start_time": null,
    "views": 230,
    "likes": 3,
+   "comments": 0,
+   "stats_at": "2026-12-21T23:58:38.247547+09:00",
+   "oar": null,
+   "is_short": false
+  },
+  {
+   "video_id": "JelOoBcjxrY",
+   "title": "2026年12月20日(日)土田晃之 日曜のへそ",
+   "url": "https://www.youtube.com/watch?v=JelOoBcjxrY",
+   "thumbnail": "https://i.ytimg.com/vi/JelOoBcjxrY/mqdefault.jpg",
+   "channel_id": "UCYAyn8wOO_JIsIDtnnqgvGw",
+   "channel_title": "ニッポン放送PODCAST STATION",
+   "published_at": "2026-12-21T10:07:51Z",
+   "category": "appearance",
+   "members": [
+    "新内眞衣"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 272,
+   "likes": 1,
    "comments": 0,
    "stats_at": "2026-12-21T23:58:38.247547+09:00",
    "oar": null,
@@ -185,6 +398,27 @@
    "views": 4492,
    "likes": 237,
    "comments": 5,
+   "stats_at": "2026-12-21T23:58:38.247547+09:00",
+   "oar": null,
+   "is_short": false
+  },
+  {
+   "video_id": "RWa5Tkto3qA",
+   "title": "年齢確認でまさかの展開にww『アナザーゾーン~リリスの世界へようこそ~』異世界に迷い込んでしまった人たちの行く末を見届ける ｜ABEMAで無料放送中！#ジェラードン",
+   "url": "https://www.youtube.com/watch?v=RWa5Tkto3qA",
+   "thumbnail": "https://i.ytimg.com/vi/RWa5Tkto3qA/mqdefault.jpg",
+   "channel_id": "UC9OvLVXb-okaVtoK9V8Biwg",
+   "channel_title": "ABEMA バラエティ【公式】",
+   "published_at": "2026-12-21T10:00:12Z",
+   "category": "appearance",
+   "members": [
+    "白石麻衣"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 9141,
+   "likes": 62,
+   "comments": 0,
    "stats_at": "2026-12-21T23:58:38.247547+09:00",
    "oar": null,
    "is_short": false
@@ -254,6 +488,27 @@
    "is_short": false
   },
   {
+   "video_id": "ncN0VoHvUlE",
+   "title": "セレスティアさんと並んだら身長差50cm!?👠😳",
+   "url": "https://www.youtube.com/watch?v=ncN0VoHvUlE",
+   "thumbnail": "https://i.ytimg.com/vi/ncN0VoHvUlE/mqdefault.jpg",
+   "channel_id": "UCnlDkBwhO4LRVu6_ylsNfTQ",
+   "channel_title": "Glow Bal",
+   "published_at": "2026-12-21T09:00:11Z",
+   "category": "appearance",
+   "members": [
+    "清宮レイ"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 1142,
+   "likes": 13,
+   "comments": 0,
+   "stats_at": "2026-12-21T23:58:38.247547+09:00",
+   "oar": null,
+   "is_short": true
+  },
+  {
    "video_id": "mkfrTXE5PIA",
    "title": "【12/23(水) 21:00～】チーム対抗！オリジナルお菓子の家作りに挑戦！🍪【生配信】",
    "url": "https://www.youtube.com/watch?v=mkfrTXE5PIA",
@@ -297,6 +552,27 @@
    "stats_at": "2026-12-21T23:58:38.247547+09:00",
    "oar": null,
    "is_short": true
+  },
+  {
+   "video_id": "rPwUFYerInI",
+   "title": "#ダレハナアーカイブ ~ゲスト 大塚愛さん ~(2026年12月14日)",
+   "url": "https://www.youtube.com/watch?v=rPwUFYerInI",
+   "thumbnail": "https://i.ytimg.com/vi/rPwUFYerInI/mqdefault.jpg",
+   "channel_id": "UCEfb_QMfEb3p0pnAUAqsN2A",
+   "channel_title": "TOKYO FM Podcasts",
+   "published_at": "2026-12-21T06:08:53Z",
+   "category": "appearance",
+   "members": [
+    "山崎怜奈"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 195,
+   "likes": 0,
+   "comments": 0,
+   "stats_at": "2026-12-21T23:58:38.247547+09:00",
+   "oar": null,
+   "is_short": false
   },
   {
    "video_id": "4pJjLx-N5Tw",
