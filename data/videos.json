@@ -2,13 +2,34 @@
  "meta": {
   "collected_total": 15890,
   "official": 74,
-  "appearance": 613,
+  "appearance": 623,
   "excluded_not_legit_or_noise": 15090,
-  "excluded_user": 101,
-  "held_no_member_match": 12,
-  "updated_at": "2026-12-23T00:08:56.780608+09:00"
+  "excluded_user": 103,
+  "held_no_member_match": 0,
+  "updated_at": "2026-12-23T00:16:53.631822+09:00"
  },
  "videos": [
+  {
+   "video_id": "pCzeG6z4mRU",
+   "title": "【麻雀】第４期紅龍戦Ａ卓決勝２回戦",
+   "url": "https://www.youtube.com/watch?v=pCzeG6z4mRU",
+   "thumbnail": "https://i.ytimg.com/vi/pCzeG6z4mRU/mqdefault.jpg",
+   "channel_id": "UCqHDeUer8bgaqswSuFP7FxQ",
+   "channel_title": "日本プロ麻雀連盟",
+   "published_at": "2026-12-22T12:00:08Z",
+   "category": "appearance",
+   "members": [
+    "中田花奈"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 2625,
+   "likes": 14,
+   "comments": 0,
+   "stats_at": "2026-12-22T23:58:21.880884+09:00",
+   "oar": null,
+   "is_short": false
+  },
   {
    "video_id": "DAs0R6JJ4iU",
    "title": "ひとり旅は気ままだからいい。夏の長崎ひとり旅。",
@@ -74,6 +95,93 @@
    "stats_at": "2026-12-22T23:58:21.880884+09:00",
    "oar": null,
    "is_short": false
+  },
+  {
+   "video_id": "NJe8iq5jBLA",
+   "title": "サトミツよ、ボケるな",
+   "url": "https://www.youtube.com/watch?v=NJe8iq5jBLA",
+   "thumbnail": "https://i.ytimg.com/vi/NJe8iq5jBLA/mqdefault.jpg",
+   "channel_id": "UCYAyn8wOO_JIsIDtnnqgvGw",
+   "channel_title": "ニッポン放送PODCAST STATION",
+   "published_at": "2026-12-22T11:00:01Z",
+   "category": "appearance",
+   "members": [
+    "富田鈴花"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 2093,
+   "likes": 58,
+   "comments": 1,
+   "stats_at": "2026-12-22T23:58:21.880884+09:00",
+   "oar": null,
+   "is_short": true
+  },
+  {
+   "video_id": "NiVfp7FMZP4",
+   "title": "【ViViモデル集合】表紙撮影を末っ子モデル・有坂心花がレポートしたら、初出しケミが爆誕しました",
+   "url": "https://www.youtube.com/watch?v=NiVfp7FMZP4",
+   "thumbnail": "https://i.ytimg.com/vi/NiVfp7FMZP4/mqdefault.jpg",
+   "channel_id": "UCphXm7TyJKC1IQWrSed8C2w",
+   "channel_title": "ViVi channel",
+   "published_at": "2026-12-22T10:00:34Z",
+   "category": "appearance",
+   "members": [
+    "山﨑天"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 2262,
+   "likes": 86,
+   "comments": 10,
+   "stats_at": "2026-12-22T23:58:21.880884+09:00",
+   "oar": null,
+   "is_short": false
+  },
+  {
+   "video_id": "YpQkU2R-C94",
+   "title": "小学生かと思ったら、童顔すぎるおっさんだった【ジェラードン】｜『アナザーゾーン』ABEMAで無料配信中",
+   "url": "https://www.youtube.com/watch?v=YpQkU2R-C94",
+   "thumbnail": "https://i.ytimg.com/vi/YpQkU2R-C94/mqdefault.jpg",
+   "channel_id": "UC9OvLVXb-okaVtoK9V8Biwg",
+   "channel_title": "ABEMA バラエティ【公式】",
+   "published_at": "2026-12-22T10:00:27Z",
+   "category": "appearance",
+   "members": [
+    "白石麻衣"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 9902,
+   "likes": 45,
+   "comments": 8,
+   "stats_at": "2026-12-22T23:58:21.880884+09:00",
+   "oar": null,
+   "is_short": false
+  },
+  {
+   "video_id": "mnQMMrFoKD0",
+   "title": "ジェラードンを完全に子ども扱いするスタッフww｜アナザーゾーン~リリスの世界へようこそ~』異世界に迷い込んでしまった人たちの行く末を見届ける ｜ABEMAで無料放送中！#ジェラードン",
+   "url": "https://www.youtube.com/watch?v=mnQMMrFoKD0",
+   "thumbnail": "https://i.ytimg.com/vi/mnQMMrFoKD0/mqdefault.jpg",
+   "channel_id": "UC9OvLVXb-okaVtoK9V8Biwg",
+   "channel_title": "ABEMA バラエティ【公式】",
+   "published_at": "2026-12-22T10:00:27Z",
+   "category": "appearance",
+   "members": [
+    "白石麻衣"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 7846,
+   "likes": 89,
+   "comments": 0,
+   "stats_at": "2026-12-22T23:58:21.880884+09:00",
+   "oar": [
+    1080,
+    1920
+   ],
+   "is_short": true
   },
   {
    "video_id": "tOXFbKI5itU",
@@ -181,6 +289,48 @@
    "is_short": false
   },
   {
+   "video_id": "C2NClFwu1HE",
+   "title": "まさかのカップ麺早食い!?ドラァグクイーンのショーとは？🍜😂",
+   "url": "https://www.youtube.com/watch?v=C2NClFwu1HE",
+   "thumbnail": "https://i.ytimg.com/vi/C2NClFwu1HE/mqdefault.jpg",
+   "channel_id": "UCnlDkBwhO4LRVu6_ylsNfTQ",
+   "channel_title": "Glow Bal",
+   "published_at": "2026-12-22T09:00:34Z",
+   "category": "appearance",
+   "members": [
+    "清宮レイ"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 1127,
+   "likes": 10,
+   "comments": 0,
+   "stats_at": "2026-12-22T23:58:21.880884+09:00",
+   "oar": null,
+   "is_short": true
+  },
+  {
+   "video_id": "3q_d0my3lcs",
+   "title": "#6 忘れんなよ、今もだぞ！",
+   "url": "https://www.youtube.com/watch?v=3q_d0my3lcs",
+   "thumbnail": "https://i.ytimg.com/vi/3q_d0my3lcs/mqdefault.jpg",
+   "channel_id": "UCYAyn8wOO_JIsIDtnnqgvGw",
+   "channel_title": "ニッポン放送PODCAST STATION",
+   "published_at": "2026-12-22T09:00:06Z",
+   "category": "appearance",
+   "members": [
+    "富田鈴花"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 5911,
+   "likes": 269,
+   "comments": 7,
+   "stats_at": "2026-12-22T23:58:21.880884+09:00",
+   "oar": null,
+   "is_short": false
+  },
+  {
    "video_id": "wAkHfNbx3cA",
    "title": "【富田鈴花】パン作り作業【すーじーと街パン巡り】02＃街パンと彼女。",
    "url": "https://www.youtube.com/watch?v=wAkHfNbx3cA",
@@ -226,6 +376,27 @@
    "is_short": false
   },
   {
+   "video_id": "NR4dIs6BROs",
+   "title": "#125　ぜんしゃり",
+   "url": "https://www.youtube.com/watch?v=NR4dIs6BROs",
+   "thumbnail": "https://i.ytimg.com/vi/NR4dIs6BROs/mqdefault.jpg",
+   "channel_id": "UCYAyn8wOO_JIsIDtnnqgvGw",
+   "channel_title": "ニッポン放送PODCAST STATION",
+   "published_at": "2026-12-22T07:55:56Z",
+   "category": "appearance",
+   "members": [
+    "新内眞衣"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 2277,
+   "likes": 66,
+   "comments": 3,
+   "stats_at": "2026-12-22T23:58:21.880884+09:00",
+   "oar": null,
+   "is_short": false
+  },
+  {
    "video_id": "PLb5ai8yQlM",
    "title": "滞在10時間の日帰り韓国美容旅🇰🇷🤍",
    "url": "https://www.youtube.com/watch?v=PLb5ai8yQlM",
@@ -248,6 +419,27 @@
     1920
    ],
    "is_short": true
+  },
+  {
+   "video_id": "yvf_rnbUqNM",
+   "title": "#ダレハナアーカイブ ~ゲスト　IMP.の佐藤新さん、影山拓也さん~(2026年12月15日)",
+   "url": "https://www.youtube.com/watch?v=yvf_rnbUqNM",
+   "thumbnail": "https://i.ytimg.com/vi/yvf_rnbUqNM/mqdefault.jpg",
+   "channel_id": "UCEfb_QMfEb3p0pnAUAqsN2A",
+   "channel_title": "TOKYO FM Podcasts",
+   "published_at": "2026-12-22T06:06:22Z",
+   "category": "appearance",
+   "members": [
+    "山崎怜奈"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 2559,
+   "likes": 151,
+   "comments": 0,
+   "stats_at": "2026-12-22T23:58:21.880884+09:00",
+   "oar": null,
+   "is_short": false
   },
   {
    "video_id": "ssK0qNG9yPw",
@@ -290,6 +482,27 @@
    "stats_at": "2026-12-22T23:58:21.880884+09:00",
    "oar": null,
    "is_short": true
+  },
+  {
+   "video_id": "fWUueldr4LQ",
+   "title": "シャネル×是枝裕和監督「CHANEL AND CINEMA ー TOKYO LIGHTS」から誕生した3本の短編映画、ユーロスペースで上映決定【2027年1月16日より2週間限定】",
+   "url": "https://www.youtube.com/watch?v=fWUueldr4LQ",
+   "thumbnail": "https://i.ytimg.com/vi/fWUueldr4LQ/mqdefault.jpg",
+   "channel_id": "UCYFuqPMLxH6DenFAlLeY58A",
+   "channel_title": "オリコン洋画館 ORICON NEWS",
+   "published_at": "2026-12-22T03:33:12Z",
+   "category": "appearance",
+   "members": [
+    "深川麻衣"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 362,
+   "likes": 4,
+   "comments": 0,
+   "stats_at": "2026-12-22T23:58:21.880884+09:00",
+   "oar": null,
+   "is_short": false
   },
   {
    "video_id": "vBd17gcXR0E",
