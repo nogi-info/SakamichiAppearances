@@ -2,13 +2,32 @@
  "meta": {
   "collected_total": 16421,
   "official": 75,
-  "appearance": 647,
+  "appearance": 658,
   "excluded_not_legit_or_noise": 15581,
-  "excluded_user": 103,
-  "held_no_member_match": 15,
-  "updated_at": "2026-12-24T00:08:21.904111+09:00"
+  "excluded_user": 107,
+  "held_no_member_match": 0,
+  "updated_at": "2026-12-24T00:17:20.969423+09:00"
  },
  "videos": [
+  {
+   "video_id": "KGQG4nYCxbo",
+   "title": "【#NHK紅白】期間限定公開｜「君ロス」／乃木坂46  （Venue101 2026/12/12放送）｜紅白歌合戦｜NHK",
+   "url": "https://www.youtube.com/watch?v=KGQG4nYCxbo",
+   "thumbnail": "https://i.ytimg.com/vi/KGQG4nYCxbo/mqdefault.jpg",
+   "channel_id": "UC8T8_deSUS97DWZeKO_TL9Q",
+   "channel_title": "NHK MUSIC",
+   "published_at": "2026-12-23T14:37:56Z",
+   "category": "appearance",
+   "members": [],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 116,
+   "likes": 3,
+   "comments": null,
+   "stats_at": "2026-12-23T23:58:21.160082+09:00",
+   "oar": null,
+   "is_short": false
+  },
   {
    "video_id": "-4d-0dNywHs",
    "title": "1stEP 『YONAKA』収録「YONAKA」巻き戻せないって分かってるのに。あなたは、戻りたい夜がありますか？",
@@ -79,6 +98,72 @@
    "is_short": true
   },
   {
+   "video_id": "XecPIh9xCWw",
+   "title": "【1話フル】\"ラップ＝言葉\"を武器に、巨大な悪に立ち向かう | 般若×Pxrge Trxxxper W主演 ドラマ『警視庁麻薬取締課 MOGURA ー黒トクリュウ潜入捜査ー』",
+   "url": "https://www.youtube.com/watch?v=XecPIh9xCWw",
+   "thumbnail": "https://i.ytimg.com/vi/XecPIh9xCWw/mqdefault.jpg",
+   "channel_id": "UCqqGoWAZPC0D9HgZnnngb6g",
+   "channel_title": "ABEMA ドラマ【公式】",
+   "published_at": "2026-12-23T12:00:08Z",
+   "category": "appearance",
+   "members": [
+    "清宮レイ"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": "2026-12-23T12:00:00Z",
+   "views": 3402,
+   "likes": 115,
+   "comments": 7,
+   "stats_at": "2026-12-23T23:58:21.160082+09:00",
+   "oar": null,
+   "is_short": false
+  },
+  {
+   "video_id": "VjTqFe8QmoU",
+   "title": "【浦島太郎伝説】「時が早く進む世界」とは...!? ナオキマンが長野の集落の秘密に迫る👁️｜『アナザーゾーン』ABEMAで無料配信中",
+   "url": "https://www.youtube.com/watch?v=VjTqFe8QmoU",
+   "thumbnail": "https://i.ytimg.com/vi/VjTqFe8QmoU/mqdefault.jpg",
+   "channel_id": "UC9OvLVXb-okaVtoK9V8Biwg",
+   "channel_title": "ABEMA バラエティ【公式】",
+   "published_at": "2026-12-23T12:00:08Z",
+   "category": "appearance",
+   "members": [
+    "白石麻衣"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 14195,
+   "likes": 191,
+   "comments": 7,
+   "stats_at": "2026-12-23T23:58:21.160082+09:00",
+   "oar": null,
+   "is_short": false
+  },
+  {
+   "video_id": "0QsRcuGrg7E",
+   "title": "ViViモデルズが約1年ぶりに表紙に大集合🐏💞 みんなの推しは誰？ #shorts",
+   "url": "https://www.youtube.com/watch?v=0QsRcuGrg7E",
+   "thumbnail": "https://i.ytimg.com/vi/0QsRcuGrg7E/mqdefault.jpg",
+   "channel_id": "UCphXm7TyJKC1IQWrSed8C2w",
+   "channel_title": "ViVi channel",
+   "published_at": "2026-12-23T12:00:06Z",
+   "category": "appearance",
+   "members": [
+    "山﨑天"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 1662,
+   "likes": 33,
+   "comments": 0,
+   "stats_at": "2026-12-23T23:58:21.160082+09:00",
+   "oar": [
+    1215,
+    2160
+   ],
+   "is_short": true
+  },
+  {
    "video_id": "WCT9XHfcopA",
    "title": "眉毛、眉頭からがっつり描くのNG❌垢抜け眉メイクのコツ！【乃木坂46・瀬戸口心月】 #shorts",
    "url": "https://www.youtube.com/watch?v=WCT9XHfcopA",
@@ -95,6 +180,30 @@
    "views": 2681,
    "likes": 80,
    "comments": 1,
+   "stats_at": "2026-12-23T23:58:21.160082+09:00",
+   "oar": [
+    1215,
+    2160
+   ],
+   "is_short": true
+  },
+  {
+   "video_id": "J4Y-NQN_ql8",
+   "title": "「エモパ美容」って知ってる？🪞🫧",
+   "url": "https://www.youtube.com/watch?v=J4Y-NQN_ql8",
+   "thumbnail": "https://i.ytimg.com/vi/J4Y-NQN_ql8/mqdefault.jpg",
+   "channel_id": "UCibcCKODsjYLMYjKVs145Cg",
+   "channel_title": "CanCam",
+   "published_at": "2026-12-23T11:00:24Z",
+   "category": "appearance",
+   "members": [
+    "大野愛実"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 525,
+   "likes": 45,
+   "comments": 2,
    "stats_at": "2026-12-23T23:58:21.160082+09:00",
    "oar": [
     1215,
@@ -214,6 +323,30 @@
    "is_short": false
   },
   {
+   "video_id": "a_wtmNKENQI",
+   "title": "カメラに向かってアピール😎✨ #ミュージカルアーモンド 𝟚𝟘𝟚𝟟年𝟚月上演🌟",
+   "url": "https://www.youtube.com/watch?v=a_wtmNKENQI",
+   "thumbnail": "https://i.ytimg.com/vi/a_wtmNKENQI/mqdefault.jpg",
+   "channel_id": "UCuXI4zqsFnMSzC8fX5Cbbmg",
+   "channel_title": "EXシアター有明",
+   "published_at": "2026-12-23T09:00:38Z",
+   "category": "appearance",
+   "members": [
+    "富田鈴花"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 188,
+   "likes": 5,
+   "comments": 0,
+   "stats_at": "2026-12-23T23:58:21.160082+09:00",
+   "oar": [
+    1080,
+    1920
+   ],
+   "is_short": true
+  },
+  {
    "video_id": "lbO_y2b2k2k",
    "title": "【新・与田祐希メイク】透明感と輝きを宿す魔法のアイメイクが可愛すぎる…✨🪄",
    "url": "https://www.youtube.com/watch?v=lbO_y2b2k2k",
@@ -254,6 +387,37 @@
    "stats_at": "2026-12-23T23:58:21.160082+09:00",
    "oar": null,
    "is_short": true
+  },
+  {
+   "video_id": "2O5fFPJTMVg",
+   "title": "【日向坂46】4期生“クセつよ”11人の卒業旅行が始まる！ 映画『ゼンブ・オブ・ワールド』本予告映像",
+   "url": "https://www.youtube.com/watch?v=2O5fFPJTMVg",
+   "thumbnail": "https://i.ytimg.com/vi/2O5fFPJTMVg/mqdefault.jpg",
+   "channel_id": "UCnittT9IvOYhrIgpsaeeClg",
+   "channel_title": "ザテレビジョン",
+   "published_at": "2026-12-23T09:00:08Z",
+   "category": "appearance",
+   "members": [
+    "石塚瑶季",
+    "小西夏菜実",
+    "清水理央",
+    "正源司陽子",
+    "竹内希来里",
+    "平尾帆夏",
+    "平岡海月",
+    "藤嶌果歩",
+    "宮地すみれ",
+    "山下葉留花",
+    "渡辺莉奈"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 238,
+   "likes": 3,
+   "comments": 0,
+   "stats_at": "2026-12-23T23:58:21.160082+09:00",
+   "oar": null,
+   "is_short": false
   },
   {
    "video_id": "CyRrADGuYlc",
@@ -368,6 +532,27 @@
    "is_short": false
   },
   {
+   "video_id": "tFrpgxysJY4",
+   "title": "#ダレハナアーカイブ ~  ジョイマン ~(2026年12月16日)",
+   "url": "https://www.youtube.com/watch?v=tFrpgxysJY4",
+   "thumbnail": "https://i.ytimg.com/vi/tFrpgxysJY4/mqdefault.jpg",
+   "channel_id": "UCEfb_QMfEb3p0pnAUAqsN2A",
+   "channel_title": "TOKYO FM Podcasts",
+   "published_at": "2026-12-23T06:05:01Z",
+   "category": "appearance",
+   "members": [
+    "潮紗理菜"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 196,
+   "likes": 3,
+   "comments": 0,
+   "stats_at": "2026-12-23T23:58:21.160082+09:00",
+   "oar": null,
+   "is_short": false
+  },
+  {
    "video_id": "1qL0jEFJLvU",
    "title": "長濱ねるさんが新上五島町の観光物産大使に就任　「大好きな新上五島町への恩返しの思いを胸に…」",
    "url": "https://www.youtube.com/watch?v=1qL0jEFJLvU",
@@ -429,6 +614,78 @@
    "stats_at": "2026-12-23T23:58:21.160082+09:00",
    "oar": null,
    "is_short": false
+  },
+  {
+   "video_id": "X4u3djmAIuk",
+   "title": "ドラマ動画『凝縮版』を【TVer配信】致します。　配信開始：12月27日（日） 午前2時〜",
+   "url": "https://www.youtube.com/watch?v=X4u3djmAIuk",
+   "thumbnail": "https://i.ytimg.com/vi/X4u3djmAIuk/mqdefault.jpg",
+   "channel_id": "UCSsUl0SEpjoqNz0Tg5L4W8g",
+   "channel_title": "地域活性ドラマ「超電導🖤 恋する旅ロケ」",
+   "published_at": "2026-12-23T03:00:28Z",
+   "category": "appearance",
+   "members": [
+    "生駒里奈"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 970,
+   "likes": 16,
+   "comments": 1,
+   "stats_at": "2026-12-23T23:58:21.160082+09:00",
+   "oar": [
+    1920,
+    1080
+   ],
+   "is_short": false
+  },
+  {
+   "video_id": "eyaRyz7OT-A",
+   "title": "NFTはもう放送禁止用語!? 海外でイメージが悪くなった理由",
+   "url": "https://www.youtube.com/watch?v=eyaRyz7OT-A",
+   "thumbnail": "https://i.ytimg.com/vi/eyaRyz7OT-A/mqdefault.jpg",
+   "channel_id": "UCRCI6zdxPdDyBLKNH0q3vug",
+   "channel_title": "mynt  公式チャンネル",
+   "published_at": "2026-12-23T03:00:13Z",
+   "category": "appearance",
+   "members": [
+    "高山一実"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 1232,
+   "likes": 5,
+   "comments": 0,
+   "stats_at": "2026-12-23T23:58:21.160082+09:00",
+   "oar": [
+    1080,
+    1920
+   ],
+   "is_short": true
+  },
+  {
+   "video_id": "ornFHlpZ3og",
+   "title": "ViViモデルズがもこもこひつじちゃんに変身🐏♡ ViVi2月号本日発売！ #shorts",
+   "url": "https://www.youtube.com/watch?v=ornFHlpZ3og",
+   "thumbnail": "https://i.ytimg.com/vi/ornFHlpZ3og/mqdefault.jpg",
+   "channel_id": "UCphXm7TyJKC1IQWrSed8C2w",
+   "channel_title": "ViVi channel",
+   "published_at": "2026-12-23T02:26:08Z",
+   "category": "appearance",
+   "members": [
+    "山﨑天"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 13095,
+   "likes": 131,
+   "comments": 1,
+   "stats_at": "2026-12-23T23:58:21.160082+09:00",
+   "oar": [
+    1215,
+    2160
+   ],
+   "is_short": true
   },
   {
    "video_id": "iqFkCEQoy5k",
