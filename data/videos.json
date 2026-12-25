@@ -2,11 +2,11 @@
  "meta": {
   "collected_total": 17673,
   "official": 79,
-  "appearance": 713,
+  "appearance": 722,
   "excluded_not_legit_or_noise": 16753,
-  "excluded_user": 116,
-  "held_no_member_match": 12,
-  "updated_at": "2026-12-26T00:12:33.230734+09:00"
+  "excluded_user": 119,
+  "held_no_member_match": 0,
+  "updated_at": "2026-12-26T00:21:46.391071+09:00"
  },
  "videos": [
   {
@@ -82,6 +82,68 @@
    "is_short": true
   },
   {
+   "video_id": "gqjM0XgDHYQ",
+   "title": "【日向坂46】四期生 11名全員出演の“卒業旅行”／映画『ゼンブ・オブ・ワールド』予告編",
+   "url": "https://www.youtube.com/watch?v=gqjM0XgDHYQ",
+   "thumbnail": "https://i.ytimg.com/vi/gqjM0XgDHYQ/mqdefault.jpg",
+   "channel_id": "UCDHBN6c7uHLyjZcxGdChZWA",
+   "channel_title": "moviecollectionjp",
+   "published_at": "2026-12-25T12:00:01Z",
+   "category": "appearance",
+   "members": [
+    "正源司陽子",
+    "渡辺莉奈",
+    "石塚瑶季",
+    "小西夏菜実",
+    "清水理央",
+    "竹内希来里",
+    "平尾帆夏",
+    "平岡海月",
+    "藤嶌果歩",
+    "宮地すみれ",
+    "山下葉留花"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 171,
+   "likes": 0,
+   "comments": 0,
+   "stats_at": "2026-12-26T00:00:45.066633+09:00",
+   "oar": null,
+   "is_short": false
+  },
+  {
+   "video_id": "OZKtIlZBeMM",
+   "title": "日向坂46四期生11人が再集結！映画『ゼンブ・オブ・ワールド』予告編",
+   "url": "https://www.youtube.com/watch?v=OZKtIlZBeMM",
+   "thumbnail": "https://i.ytimg.com/vi/OZKtIlZBeMM/mqdefault.jpg",
+   "channel_id": "UCRxDTCmIjgli-Xgh2KPE9dA",
+   "channel_title": "シネマトゥデイ",
+   "published_at": "2026-12-25T11:36:20Z",
+   "category": "appearance",
+   "members": [
+    "石塚瑶季",
+    "小西夏菜実",
+    "清水理央",
+    "正源司陽子",
+    "竹内希来里",
+    "平尾帆夏",
+    "平岡海月",
+    "藤嶌果歩",
+    "宮地すみれ",
+    "山下葉留花",
+    "渡辺莉奈"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 1563,
+   "likes": 43,
+   "comments": 3,
+   "stats_at": "2026-12-26T00:00:45.066633+09:00",
+   "oar": null,
+   "is_short": false
+  },
+  {
    "video_id": "ucd6ao6jtXU",
    "title": "アニメ『HUNTER×HUNTER』の発見",
    "url": "https://www.youtube.com/watch?v=ucd6ao6jtXU",
@@ -104,6 +166,59 @@
     1920
    ],
    "is_short": true
+  },
+  {
+   "video_id": "GKa7BRgiZh4",
+   "title": "日向坂46、四期生11人の“クセつよ”卒業旅行が始まる！映画『ゼンブ・オブ・ワールド』本予告",
+   "url": "https://www.youtube.com/watch?v=GKa7BRgiZh4",
+   "thumbnail": "https://i.ytimg.com/vi/GKa7BRgiZh4/mqdefault.jpg",
+   "channel_id": "UCbZvkG2uAgr6Oiva4FytscQ",
+   "channel_title": "oricon",
+   "published_at": "2026-12-25T11:19:18Z",
+   "category": "appearance",
+   "members": [
+    "松田好花",
+    "石塚瑶季",
+    "小西夏菜実",
+    "清水理央",
+    "正源司陽子",
+    "竹内希来里",
+    "平尾帆夏",
+    "平岡海月",
+    "藤嶌果歩",
+    "宮地すみれ",
+    "山下葉留花",
+    "渡辺莉奈"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 2475,
+   "likes": 117,
+   "comments": 3,
+   "stats_at": "2026-12-26T00:00:45.066633+09:00",
+   "oar": null,
+   "is_short": false
+  },
+  {
+   "video_id": "kcOpNGencqE",
+   "title": "【密着】RAPSTAR優勝、その後のPxrge Trxxxper。19歳が挑んだ未知の世界｜BEYOND REVENGE 前編【MOGURA】ドラマの舞台裏",
+   "url": "https://www.youtube.com/watch?v=kcOpNGencqE",
+   "thumbnail": "https://i.ytimg.com/vi/kcOpNGencqE/mqdefault.jpg",
+   "channel_id": "UCqqGoWAZPC0D9HgZnnngb6g",
+   "channel_title": "ABEMA ドラマ【公式】",
+   "published_at": "2026-12-25T11:05:17Z",
+   "category": "appearance",
+   "members": [
+    "清宮レイ"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 7642,
+   "likes": 113,
+   "comments": 15,
+   "stats_at": "2026-12-26T00:00:45.066633+09:00",
+   "oar": null,
+   "is_short": false
   },
   {
    "video_id": "vH70-_HkZxI",
@@ -129,6 +244,27 @@
    "is_short": false
   },
   {
+   "video_id": "C0dAiMSYPP4",
+   "title": "AI頼みな女優",
+   "url": "https://www.youtube.com/watch?v=C0dAiMSYPP4",
+   "thumbnail": "https://i.ytimg.com/vi/C0dAiMSYPP4/mqdefault.jpg",
+   "channel_id": "UCYAyn8wOO_JIsIDtnnqgvGw",
+   "channel_title": "ニッポン放送PODCAST STATION",
+   "published_at": "2026-12-25T11:00:17Z",
+   "category": "appearance",
+   "members": [
+    "富田鈴花"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 1833,
+   "likes": 53,
+   "comments": 2,
+   "stats_at": "2026-12-26T00:00:45.066633+09:00",
+   "oar": null,
+   "is_short": true
+  },
+  {
    "video_id": "PgM8-ZS7Uh0",
    "title": "住民の実年齢を知って思わず絶句…『アナザーゾーン~リリスの世界へようこそ~』異世界に迷い込んでしまった人たちの行く末を見届ける ｜ABEMAで無料放送中！#SWEETSTEADY #ナオキマン",
    "url": "https://www.youtube.com/watch?v=PgM8-ZS7Uh0",
@@ -151,6 +287,27 @@
     1920
    ],
    "is_short": true
+  },
+  {
+   "video_id": "FQU5Fom64tI",
+   "title": "【本場の強豪に挑む！】土方選手VSペイ・ファシア選手",
+   "url": "https://www.youtube.com/watch?v=FQU5Fom64tI",
+   "thumbnail": "https://i.ytimg.com/vi/FQU5Fom64tI/mqdefault.jpg",
+   "channel_id": "UCBWjxIznnh-7KX24CXTyKAQ",
+   "channel_title": "HEYBALLJAPAN",
+   "published_at": "2026-12-25T10:00:16Z",
+   "category": "appearance",
+   "members": [
+    "宮澤成良"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 2474,
+   "likes": 43,
+   "comments": 1,
+   "stats_at": "2026-12-26T00:00:45.066633+09:00",
+   "oar": null,
+   "is_short": false
   },
   {
    "video_id": "q-QAoG4hy-U",
@@ -262,6 +419,48 @@
     1920
    ],
    "is_short": true
+  },
+  {
+   "video_id": "Cv1EVNKxOwI",
+   "title": "【美絽×稲葉通陽W主演】幼なじみのふたりが解き明かす30年前の謎／映画『17歳のプルーフ』特別映像",
+   "url": "https://www.youtube.com/watch?v=Cv1EVNKxOwI",
+   "thumbnail": "https://i.ytimg.com/vi/Cv1EVNKxOwI/mqdefault.jpg",
+   "channel_id": "UCDHBN6c7uHLyjZcxGdChZWA",
+   "channel_title": "moviecollectionjp",
+   "published_at": "2026-12-25T08:00:29Z",
+   "category": "appearance",
+   "members": [
+    "深川麻衣"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 636,
+   "likes": 11,
+   "comments": 0,
+   "stats_at": "2026-12-26T00:00:45.066633+09:00",
+   "oar": null,
+   "is_short": false
+  },
+  {
+   "video_id": "CiR6xXsSj0Q",
+   "title": "美絽×稲葉通陽（B&ZAI）、変わり始める幼馴染みの関係――「17歳のプルーフ」主題歌特別映像｜",
+   "url": "https://www.youtube.com/watch?v=CiR6xXsSj0Q",
+   "thumbnail": "https://i.ytimg.com/vi/CiR6xXsSj0Q/mqdefault.jpg",
+   "channel_id": "UCB3WcQCmf6OnF6YHctpe-NA",
+   "channel_title": "【公式】キネマ旬報",
+   "published_at": "2026-12-25T08:00:16Z",
+   "category": "appearance",
+   "members": [
+    "深川麻衣"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 190,
+   "likes": 25,
+   "comments": 0,
+   "stats_at": "2026-12-26T00:00:45.066633+09:00",
+   "oar": null,
+   "is_short": false
   },
   {
    "video_id": "iF9aSmFtUhI",
@@ -696,6 +895,41 @@
     1920
    ],
    "is_short": true
+  },
+  {
+   "video_id": "5SQWx5x6-XA",
+   "title": "映画『ゼンブ・オブ・ワールド』予告編【2027年2月26日(金)全国公開】",
+   "url": "https://www.youtube.com/watch?v=5SQWx5x6-XA",
+   "thumbnail": "https://i.ytimg.com/vi/5SQWx5x6-XA/mqdefault.jpg",
+   "channel_id": "UCaPosffCG5qIORTZUcx-IKg",
+   "channel_title": "ギャガ公式チャンネル",
+   "published_at": "2026-12-24T23:00:30Z",
+   "category": "appearance",
+   "members": [
+    "小坂菜緒",
+    "上村ひなの",
+    "石塚瑶季",
+    "小西夏菜実",
+    "清水理央",
+    "正源司陽子",
+    "竹内希来里",
+    "平尾帆夏",
+    "平岡海月",
+    "藤嶌果歩",
+    "宮地すみれ",
+    "山下葉留花",
+    "渡辺莉奈",
+    "大田美月",
+    "下田衣珠季"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 13479,
+   "likes": 525,
+   "comments": 6,
+   "stats_at": "2026-12-26T00:00:45.066633+09:00",
+   "oar": null,
+   "is_short": false
   },
   {
    "video_id": "aX1FRnQpHz4",
