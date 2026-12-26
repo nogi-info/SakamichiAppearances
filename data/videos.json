@@ -2,11 +2,11 @@
  "meta": {
   "collected_total": 18271,
   "official": 82,
-  "appearance": 748,
+  "appearance": 750,
   "excluded_not_legit_or_noise": 17314,
-  "excluded_user": 124,
-  "held_no_member_match": 3,
-  "updated_at": "2026-12-27T00:11:41.524819+09:00"
+  "excluded_user": 125,
+  "held_no_member_match": 0,
+  "updated_at": "2026-12-27T00:18:40.916843+09:00"
  },
  "videos": [
   {
@@ -425,6 +425,27 @@
    "is_short": true
   },
   {
+   "video_id": "TfRKg9kShLk",
+   "title": "いま話題のあのダンスに挑戦🕺💃🎵  #ミュージカルアーモンド 𝟚𝟘𝟚𝟟年𝟚月上演🌟",
+   "url": "https://www.youtube.com/watch?v=TfRKg9kShLk",
+   "thumbnail": "https://i.ytimg.com/vi/TfRKg9kShLk/mqdefault.jpg",
+   "channel_id": "UCuXI4zqsFnMSzC8fX5Cbbmg",
+   "channel_title": "EXシアター有明",
+   "published_at": "2026-12-26T09:00:14Z",
+   "category": "appearance",
+   "members": [
+    "富田鈴花"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 52,
+   "likes": 3,
+   "comments": 0,
+   "stats_at": "2026-12-26T23:58:38.415159+09:00",
+   "oar": null,
+   "is_short": true
+  },
+  {
    "video_id": "_8AB5A_iLuo",
    "title": "後輩の卒業セレモニーを見た話と野球とパジャマの話-文化部特派員「宮田愛萌」#69",
    "url": "https://www.youtube.com/watch?v=_8AB5A_iLuo",
@@ -645,6 +666,27 @@
    "views": 37059,
    "likes": 325,
    "comments": 12,
+   "stats_at": "2026-12-26T23:58:38.415159+09:00",
+   "oar": null,
+   "is_short": false
+  },
+  {
+   "video_id": "ERgTwft08v8",
+   "title": "#ダレハナアーカイブ ~ゲスト  ベッキーさん~(2026年12月17日)",
+   "url": "https://www.youtube.com/watch?v=ERgTwft08v8",
+   "thumbnail": "https://i.ytimg.com/vi/ERgTwft08v8/mqdefault.jpg",
+   "channel_id": "UCEfb_QMfEb3p0pnAUAqsN2A",
+   "channel_title": "TOKYO FM Podcasts",
+   "published_at": "2026-12-25T16:30:45Z",
+   "category": "appearance",
+   "members": [
+    "潮紗理菜"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 236,
+   "likes": 2,
+   "comments": 0,
    "stats_at": "2026-12-26T23:58:38.415159+09:00",
    "oar": null,
    "is_short": false
