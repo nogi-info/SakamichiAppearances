@@ -2,11 +2,11 @@
  "meta": {
   "collected_total": 18807,
   "official": 82,
-  "appearance": 764,
-  "excluded_not_legit_or_noise": 17832,
+  "appearance": 763,
+  "excluded_not_legit_or_noise": 17833,
   "excluded_user": 129,
   "held_no_member_match": 0,
-  "updated_at": "2026-12-28T08:48:42.855860+09:00"
+  "updated_at": "2026-12-28T08:50:43.708929+09:00"
  },
  "videos": [
   {
@@ -14489,30 +14489,6 @@
    "views": 997482,
    "likes": 17489,
    "comments": 1996,
-   "stats_at": "2026-12-27T23:58:35.049195+09:00",
-   "oar": null,
-   "is_short": false
-  },
-  {
-   "video_id": "-O8UVhcAobU",
-   "title": "2026.11.25 櫻坂46 浅井恋乃未、森田ひかる、守屋麗奈、中嶋優月『MUSIC EXPO LIVE 2026 in TAIPEI』イベント 挨拶",
-   "url": "https://www.youtube.com/watch?v=-O8UVhcAobU",
-   "thumbnail": "https://i.ytimg.com/vi/-O8UVhcAobU/mqdefault.jpg",
-   "channel_id": "UClQB6ScDh4FNnHbiaPPev6w",
-   "channel_title": "ATC Taiwan",
-   "published_at": "2026-11-29T14:49:49Z",
-   "category": "appearance",
-   "members": [
-    "森田ひかる",
-    "守屋麗奈",
-    "中嶋優月",
-    "浅井恋乃未"
-   ],
-   "broadcast_content": "none",
-   "scheduled_start_time": null,
-   "views": 13364,
-   "likes": 286,
-   "comments": 1,
    "stats_at": "2026-12-27T23:58:35.049195+09:00",
    "oar": null,
    "is_short": false
