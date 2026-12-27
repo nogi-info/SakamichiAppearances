@@ -2,11 +2,11 @@
  "meta": {
   "collected_total": 18807,
   "official": 82,
-  "appearance": 765,
-  "excluded_not_legit_or_noise": 17831,
+  "appearance": 764,
+  "excluded_not_legit_or_noise": 17832,
   "excluded_user": 129,
   "held_no_member_match": 0,
-  "updated_at": "2026-12-28T00:28:39.909885+09:00"
+  "updated_at": "2026-12-28T08:48:42.855860+09:00"
  },
  "videos": [
   {
@@ -259,27 +259,6 @@
    "scheduled_start_time": null,
    "views": 5756,
    "likes": 41,
-   "comments": 0,
-   "stats_at": "2026-12-27T23:58:35.049195+09:00",
-   "oar": null,
-   "is_short": false
-  },
-  {
-   "video_id": "RetaPE5hmXY",
-   "title": "松坂桃李偕井上和合作新廣告 兩人公開私下愛好嚇人一跳",
-   "url": "https://www.youtube.com/watch?v=RetaPE5hmXY",
-   "thumbnail": "https://i.ytimg.com/vi/RetaPE5hmXY/mqdefault.jpg",
-   "channel_id": "UC5dp6FxyIJmXLQv-9RYOTfA",
-   "channel_title": "TVB 娛樂新聞台",
-   "published_at": "2026-12-27T03:30:28Z",
-   "category": "appearance",
-   "members": [
-    "井上和"
-   ],
-   "broadcast_content": "none",
-   "scheduled_start_time": null,
-   "views": 862,
-   "likes": 8,
    "comments": 0,
    "stats_at": "2026-12-27T23:58:35.049195+09:00",
    "oar": null,
