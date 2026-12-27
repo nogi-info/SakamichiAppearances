@@ -2,11 +2,11 @@
  "meta": {
   "collected_total": 18807,
   "official": 82,
-  "appearance": 764,
+  "appearance": 765,
   "excluded_not_legit_or_noise": 17831,
-  "excluded_user": 128,
-  "held_no_member_match": 2,
-  "updated_at": "2026-12-28T00:11:47.325451+09:00"
+  "excluded_user": 129,
+  "held_no_member_match": 0,
+  "updated_at": "2026-12-28T00:28:39.909885+09:00"
  },
  "videos": [
   {
@@ -308,6 +308,27 @@
     1920
    ],
    "is_short": true
+  },
+  {
+   "video_id": "0AZ3lfHlAD4",
+   "title": "まなびより Vol.143 【その「困った」に188番！消費者ホットライン】",
+   "url": "https://www.youtube.com/watch?v=0AZ3lfHlAD4",
+   "thumbnail": "https://i.ytimg.com/vi/0AZ3lfHlAD4/mqdefault.jpg",
+   "channel_id": "UCEfb_QMfEb3p0pnAUAqsN2A",
+   "channel_title": "TOKYO FM Podcasts",
+   "published_at": "2026-12-27T01:08:17Z",
+   "category": "appearance",
+   "members": [
+    "松井玲奈"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 177,
+   "likes": 2,
+   "comments": 1,
+   "stats_at": "2026-12-27T23:58:35.049195+09:00",
+   "oar": null,
+   "is_short": false
   },
   {
    "video_id": "14xoSfNROc0",
