@@ -2,11 +2,11 @@
  "meta": {
   "collected_total": 19344,
   "official": 89,
-  "appearance": 788,
+  "appearance": 789,
   "excluded_not_legit_or_noise": 18331,
-  "excluded_user": 131,
-  "held_no_member_match": 5,
-  "updated_at": "2026-12-29T00:13:26.791102+09:00"
+  "excluded_user": 135,
+  "held_no_member_match": 0,
+  "updated_at": "2026-12-29T00:22:10.589982+09:00"
  },
  "videos": [
   {
@@ -642,6 +642,37 @@
    "stats_at": "2026-12-28T23:58:26.858817+09:00",
    "oar": null,
    "is_short": true
+  },
+  {
+   "video_id": "JVMbFg9yrb0",
+   "title": "日向坂46、4期生出演　“クセつよ”11人の卒業旅行！？　映画「ゼンブ・オブ・ワールド」本予告",
+   "url": "https://www.youtube.com/watch?v=JVMbFg9yrb0",
+   "thumbnail": "https://i.ytimg.com/vi/JVMbFg9yrb0/mqdefault.jpg",
+   "channel_id": "UCDE_gujqIP9wEBZy0lVH_8Q",
+   "channel_title": "MANTAN TV",
+   "published_at": "2026-12-28T03:28:17Z",
+   "category": "appearance",
+   "members": [
+    "石塚瑶季",
+    "小西夏菜実",
+    "清水理央",
+    "正源司陽子",
+    "竹内希来里",
+    "平尾帆夏",
+    "平岡海月",
+    "藤嶌果歩",
+    "宮地すみれ",
+    "山下葉留花",
+    "渡辺莉奈"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 2158,
+   "likes": 68,
+   "comments": 1,
+   "stats_at": "2026-12-28T23:58:26.858817+09:00",
+   "oar": null,
+   "is_short": false
   },
   {
    "video_id": "qFpYJmxiNgg",
