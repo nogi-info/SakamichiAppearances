@@ -2,11 +2,11 @@
  "meta": {
   "collected_total": 20425,
   "official": 93,
-  "appearance": 849,
+  "appearance": 850,
   "excluded_not_legit_or_noise": 19329,
-  "excluded_user": 147,
-  "held_no_member_match": 7,
-  "updated_at": "2026-12-31T00:11:50.247810+09:00"
+  "excluded_user": 153,
+  "held_no_member_match": 0,
+  "updated_at": "2026-12-31T08:21:48.546893+09:00"
  },
  "videos": [
   {
@@ -272,6 +272,27 @@
    "views": 2666,
    "likes": 106,
    "comments": 8,
+   "stats_at": "2026-12-30T23:58:22.998076+09:00",
+   "oar": null,
+   "is_short": false
+  },
+  {
+   "video_id": "c1ebBLoXLVI",
+   "title": "#ダレハナアーカイブ ~  EXILE 世界さん ~(2026年12月23日)",
+   "url": "https://www.youtube.com/watch?v=c1ebBLoXLVI",
+   "thumbnail": "https://i.ytimg.com/vi/c1ebBLoXLVI/mqdefault.jpg",
+   "channel_id": "UCEfb_QMfEb3p0pnAUAqsN2A",
+   "channel_title": "TOKYO FM Podcasts",
+   "published_at": "2026-12-30T06:10:51Z",
+   "category": "appearance",
+   "members": [
+    "潮紗理菜"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 226,
+   "likes": 5,
+   "comments": 0,
    "stats_at": "2026-12-30T23:58:22.998076+09:00",
    "oar": null,
    "is_short": false
