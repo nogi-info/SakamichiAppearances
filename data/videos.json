@@ -2,11 +2,11 @@
  "meta": {
   "collected_total": 21061,
   "official": 95,
-  "appearance": 867,
+  "appearance": 870,
   "excluded_not_legit_or_noise": 19939,
-  "excluded_user": 156,
-  "held_no_member_match": 4,
-  "updated_at": "2027-01-01T00:11:20.603047+09:00"
+  "excluded_user": 157,
+  "held_no_member_match": 0,
+  "updated_at": "2027-01-01T00:17:40.782662+09:00"
  },
  "videos": [
   {
@@ -179,6 +179,54 @@
    "oar": [
     720,
     1280
+   ],
+   "is_short": true
+  },
+  {
+   "video_id": "ubugn18cDio",
+   "title": "ViViモデルズに聞いた！2027年、最初に何したい？🎍まさかの回答も🤣 #shorts",
+   "url": "https://www.youtube.com/watch?v=ubugn18cDio",
+   "thumbnail": "https://i.ytimg.com/vi/ubugn18cDio/mqdefault.jpg",
+   "channel_id": "UCphXm7TyJKC1IQWrSed8C2w",
+   "channel_title": "ViVi channel",
+   "published_at": "2026-12-31T10:13:37Z",
+   "category": "appearance",
+   "members": [
+    "山﨑天"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 828,
+   "likes": 27,
+   "comments": 0,
+   "stats_at": "2026-12-31T23:58:25.526229+09:00",
+   "oar": [
+    1215,
+    2160
+   ],
+   "is_short": true
+  },
+  {
+   "video_id": "NrzeUp3FeCk",
+   "title": "村の独特すぎる文化にアイドル困惑｜『アナザーゾーン~リリスの世界へようこそ~』異世界に迷い込んでしまった人たちの行く末を見届ける ｜ABEMAで無料放送中！#SWEETSTEADY",
+   "url": "https://www.youtube.com/watch?v=NrzeUp3FeCk",
+   "thumbnail": "https://i.ytimg.com/vi/NrzeUp3FeCk/mqdefault.jpg",
+   "channel_id": "UC9OvLVXb-okaVtoK9V8Biwg",
+   "channel_title": "ABEMA バラエティ【公式】",
+   "published_at": "2026-12-31T10:00:38Z",
+   "category": "appearance",
+   "members": [
+    "白石麻衣"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 2191,
+   "likes": 24,
+   "comments": 4,
+   "stats_at": "2026-12-31T23:58:25.526229+09:00",
+   "oar": [
+    1080,
+    1920
    ],
    "is_short": true
   },
@@ -442,6 +490,27 @@
     1280
    ],
    "is_short": true
+  },
+  {
+   "video_id": "71VBPixGSGY",
+   "title": "AFTER MOVIE｜SBI GROUP presents TGC 富山 2026",
+   "url": "https://www.youtube.com/watch?v=71VBPixGSGY",
+   "thumbnail": "https://i.ytimg.com/vi/71VBPixGSGY/mqdefault.jpg",
+   "channel_id": "UCTfEtX6t1sFquTY1HyRXqKw",
+   "channel_title": "TOKYO GIRLS COLLECTION",
+   "published_at": "2026-12-31T01:09:30Z",
+   "category": "appearance",
+   "members": [
+    "小林由依"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 704,
+   "likes": 8,
+   "comments": 0,
+   "stats_at": "2026-12-31T23:58:25.526229+09:00",
+   "oar": null,
+   "is_short": false
   },
   {
    "video_id": "brWeUTFp5dM",
