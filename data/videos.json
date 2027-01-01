@@ -2,13 +2,34 @@
  "meta": {
   "collected_total": 21729,
   "official": 101,
-  "appearance": 889,
+  "appearance": 891,
   "excluded_not_legit_or_noise": 20573,
-  "excluded_user": 159,
-  "held_no_member_match": 7,
-  "updated_at": "2027-01-02T00:10:21.320675+09:00"
+  "excluded_user": 164,
+  "held_no_member_match": 0,
+  "updated_at": "2027-01-02T08:05:38.622994+09:00"
  },
  "videos": [
+  {
+   "video_id": "ba2-4gSs4bg",
+   "title": "「ラーメンを食べる。ひつじ年！うメェ～1杯で麺始めSP」1/1(金)よる10時～新春2時間SP！2027年注目のラーメン店が続々登場！高岡早紀・矢吹奈子らが珠玉の一杯を味わう",
+   "url": "https://www.youtube.com/watch?v=ba2-4gSs4bg",
+   "thumbnail": "https://i.ytimg.com/vi/ba2-4gSs4bg/mqdefault.jpg",
+   "channel_id": "UChoziCRbOWoPlliSL8h6QTA",
+   "channel_title": "BS-TBS公式チャンネル",
+   "published_at": "2027-01-01T12:45:51Z",
+   "category": "appearance",
+   "members": [
+    "松村沙友理"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 229,
+   "likes": 11,
+   "comments": 0,
+   "stats_at": "2027-01-01T23:58:35.127759+09:00",
+   "oar": null,
+   "is_short": false
+  },
   {
    "video_id": "PJL8dr9ODro",
    "title": "埼玉出身だよね？",
@@ -125,6 +146,27 @@
     1920
    ],
    "is_short": true
+  },
+  {
+   "video_id": "wwZNU_-p8eA",
+   "title": "新春一発目の運試し！有田みかんでおみくじ🍊 2027年の真夏さんの今年の運勢は！？",
+   "url": "https://www.youtube.com/watch?v=wwZNU_-p8eA",
+   "thumbnail": "https://i.ytimg.com/vi/wwZNU_-p8eA/mqdefault.jpg",
+   "channel_id": "UCnYJK7R2UXQtdyA0rdqOpXA",
+   "channel_title": "ゆるふわちゃんねる",
+   "published_at": "2027-01-01T09:00:29Z",
+   "category": "appearance",
+   "members": [
+    "秋元真夏"
+   ],
+   "broadcast_content": "none",
+   "scheduled_start_time": null,
+   "views": 7400,
+   "likes": 501,
+   "comments": 46,
+   "stats_at": "2027-01-01T23:58:35.127759+09:00",
+   "oar": null,
+   "is_short": false
   },
   {
    "video_id": "hPFzAlE7WAQ",
